@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Station Shift: a co-operative game for phones. A small crew keeps a space station running through a shift.">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0b111b">
+<title>Jobs · Station Shift</title>
+<link rel="alternate" hreflang="en" href="https://pamirus.github.io/station-shift/jobs.html">
+<link rel="alternate" hreflang="tr" href="https://pamirus.github.io/station-shift/tr/jobs.html">
+<link rel="alternate" hreflang="x-default" href="https://pamirus.github.io/station-shift/jobs.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Station Shift">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Jobs · Station Shift">
+<meta property="og:description" content="A short-shift station crew game for phones. The sea rose, the Tidal Directorate keeps the stations running, and somebody has to be aboard.">
+<meta property="og:url" content="https://pamirus.github.io/station-shift/jobs.html">
+<meta property="og:image" content="https://pamirus.github.io/station-shift/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Millrace Station seen from the sea: a low, rusting arcology of three decks on the drowned shelf under grey-green water, its window rows sodium yellow, floodlight cones in the murk, lit cabins and rotor frames on the seabed beside it, and in the distance the tops of drowned city towers breaking the surface in the rain.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jobs · Station Shift">
+<meta name="twitter:description" content="A short-shift station crew game for phones. The sea rose, the Tidal Directorate keeps the stations running, and somebody has to be aboard.">
+<meta name="twitter:image" content="https://pamirus.github.io/station-shift/og.jpg">
+<link rel="icon" type="image/png" sizes="512x512" href="img/icon-512.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header><a class="brand" href="index.html"><svg class="seal" viewBox="-52 -52 104 104" width="34" height="34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span lang="en">Station Shift</span></a><div class="lang" role="group" aria-label="Language / Dil"><span lang="en" aria-current="true">EN</span><span aria-hidden="true">|</span><a href="tr/jobs.html" hreflang="tr" lang="tr" title="Türkçe">TR</a></div><nav aria-label="Pages"><a href="index.html">Home</a><a href="guide.html">How to play</a><a href="jobs.html" aria-current="page">Jobs</a><a href="items.html">Items</a><a href="maps.html">Maps</a><a href="incidents.html">Incidents</a><a href="law.html">Law &amp; Standing Orders</a><a href="credits.html">Credits</a><a href="privacy.html">Privacy</a></nav></header>
+<main id="main">
+<h1>Jobs</h1>
+<p class="lead">Everybody can do everything. A job decides what you start with, where you start, and what you do twice as fast.</p>
+<p>New to the Station Engineer? The <a href="#engineer-guide">Engineer guide</a> goes station by station: Heron, Millrace and Cairn.</p>
+<ul class="jobstrip" aria-label="Jump to a job">
+<li><a href="#captain"><img class="spr" src="img/jobs/captain.png" width="40" height="40" alt="" loading="lazy"><span>Station Master</span></a></li>
+<li><a href="#hop"><img class="spr" src="img/jobs/hop.png" width="40" height="40" alt="" loading="lazy"><span>Registrar</span></a></li>
+<li><a href="#security"><img class="spr" src="img/jobs/security.png" width="40" height="40" alt="" loading="lazy"><span>Watch Officer</span></a></li>
+<li><a href="#lawyer"><img class="spr" src="img/jobs/lawyer.png" width="40" height="40" alt="" loading="lazy"><span>Advocate</span></a></li>
+<li><a href="#engineer"><img class="spr" src="img/jobs/engineer.png" width="40" height="40" alt="" loading="lazy"><span>Station Engineer</span></a></li>
+<li><a href="#medic"><img class="spr" src="img/jobs/medic.png" width="40" height="40" alt="" loading="lazy"><span>Medical Doctor</span></a></li>
+<li><a href="#scientist"><img class="spr" src="img/jobs/scientist.png" width="40" height="40" alt="" loading="lazy"><span>Scientist</span></a></li>
+<li><a href="#logistics"><img class="spr" src="img/jobs/logistics.png" width="40" height="40" alt="" loading="lazy"><span>Storekeeper</span></a></li>
+<li><a href="#botanist"><img class="spr" src="img/jobs/botanist.png" width="40" height="40" alt="" loading="lazy"><span>Botanist</span></a></li>
+<li><a href="#chef"><img class="spr" src="img/jobs/chef.png" width="40" height="40" alt="" loading="lazy"><span>Chef</span></a></li>
+<li><a href="#bartender"><img class="spr" src="img/jobs/bartender.png" width="40" height="40" alt="" loading="lazy"><span>Bartender</span></a></li>
+<li><a href="#miner"><img class="spr" src="img/jobs/miner.png" width="40" height="40" alt="" loading="lazy"><span>Miner</span></a></li>
+<li><a href="#janitor"><img class="spr" src="img/jobs/janitor.png" width="40" height="40" alt="" loading="lazy"><span>Caretaker</span></a></li>
+<li><a href="#chaplain"><img class="spr" src="img/jobs/chaplain.png" width="40" height="40" alt="" loading="lazy"><span>Chaplain</span></a></li>
+<li><a href="#crew"><img class="spr" src="img/jobs/crew.png" width="40" height="40" alt="" loading="lazy"><span>Hand</span></a></li>
+</ul>
+<section class="card job" id="captain" aria-labelledby="h-captain">
+<h2 id="h-captain"><img class="spr jobicon" src="img/jobs/captain.png" width="40" height="40" alt="Station Master icon"> Station Master <img class="spr crew" src="img/jobs/captain-crew.png" width="48" height="80" alt="Station Master in uniform" loading="lazy"></h2>
+<p>The Station Master runs the shift from the Bridge. Their ID card opens every door.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/sopbook.png" width="24" height="24" alt="" loading="lazy"> Standing Orders</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/fancyshoes.png" width="24" height="24" alt="" loading="lazy"> Fancy shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/flashlight.png" width="24" height="24" alt="" loading="lazy"> Flashlight</span> <span class="chip"><img class="spr" src="img/items/pen.png" width="24" height="24" alt="" loading="lazy"> Pen</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: all areas. Starts in the <b>Station Master's Office</b>. Their ID card opens the <b>Back Bar</b> (bar staff), the <b>Botanics</b> (botanics), the <b>Bridge</b> (command), the <b>Station Master's Office</b> (command), the <b>Registrar's Office</b> (command), the <b>Registrar's Berth</b> (command), the <b>Infirmary</b> (medical), the <b>Surgery</b> (medical), the <b>Chemistry</b> (medical), the <b>Research and Development</b> (science), the <b>Robotics</b> (science), the <b>Genetics</b> (science), the <b>Watch Office</b> (watch), the <b>Holding</b> (watch), the <b>Stores Counter</b> (stores), the <b>Stores Bay</b> (stores), the <b>Mining Dock</b> (stores), the <b>Caretaker's Store</b> (maintenance), the <b>Air Works</b> (engineering), the <b>Machine Workshop</b> (engineering), the <b>Electrical Workshop</b> (engineering), the <b>Construction Workshop</b> (engineering), the <b>Battery Room</b> (engineering), the <b>Inverter Room</b> (engineering), the <b>Transformer Room</b> (engineering), the <b>Solar Control</b> (engineering), the <b>EVA Airlock</b> (engineering), the <b>Cell 1</b> (watch), the <b>Kitchen</b> (kitchen), the <b>Morgue</b> (medical), the <b>EVA Airlock 2</b> (maintenance), the <b>EVA Pod</b> (engineering), the <b>High-Voltage Kiosk</b> (engineering), the <b>Station Master's Berth</b> (command), the <b>Station Master's Washroom</b> (command), the <b>Toxins Laboratory</b> (science), the crawlways and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Watch the station on the Bridge's screens and decide what matters most.</li>
+<li>Pick the sentence for a Class 3 offence and hear the Registrar's reports.</li>
+<li>Lock and release cells with the all-areas card, and watch the station's cameras.</li>
+<li>Call the crew's departure vehicle (Heron's shuttle, Millrace's sub, Cairn's plane) when the shift should end (the crew votes first), or early with an order once the shift has run a while.</li>
+<li>Set the alert level (Calm, Swell or Gale) at the Bridge's tactical table: it changes what the Watch's cards open and who opens the armory.</li>
+<li>Give the orders on the same list: lock down Holding, open the armory in an alert, call the departure vehicle early and, on Cairn, close all Windlocks (only your card opens the doors to the ice). Each has a cooldown.</li>
+</ul>
+<h3>Works with</h3><p>The Registrar (right hand), Watch and the Advocate.</p>
+<h3>Tips</h3><ul>
+<li>Ask on the radio before you decide: you see the whole station, but others see the problem.</li>
+<li>Do not wander off with the all-areas card: lost cards stay lost.</li>
+</ul>
+<figure class="inline"><a href="img/shots/captain_office.png"><img src="img/shots/captain_office.png" width="1280" height="720" alt="An office divided by a desk and a bookshelf." loading="lazy"></a><figcaption>The Station Master's office, next to the Bridge.</figcaption></figure>
+<figure class="inline"><a href="img/shots/orders_console.png"><img src="img/shots/orders_console.png" width="1280" height="720" alt="A list headed Alert level BLUE with Declare Gale, Declare Calm and three orders." loading="lazy"></a><figcaption>The Bridge console: the alert level, the levels the Station Master may declare and the Station Master's orders with their cooldowns, over the tactical read-out.</figcaption></figure>
+<figure class="inline"><a href="img/shots/orders_alert_strip.png"><img src="img/shots/orders_alert_strip.png" width="1280" height="720" alt="A game screen with a red strip along the top edge." loading="lazy"></a><figcaption>A Gale alert: a red strip runs along the top of everyone's screen, and the status line says so.</figcaption></figure>
+<figure class="inline"><a href="img/shots/flag_burning.png"><img src="img/shots/flag_burning.png" width="1280" height="720" alt="A crew member holding a burning flag and a lighter." loading="lazy"></a><figcaption>The Bridge flag carried and lit with a lighter: it burns to ash in a few seconds.</figcaption></figure>
+<figure class="inline"><a href="img/shots/sideboard_open.png"><img src="img/shots/sideboard_open.png" width="1280" height="720" alt="A list of papers, a pen and a stamp from a Bridge closet." loading="lazy"></a><figcaption>The Station Master's sideboard on the Bridge holds papers and a pen.</figcaption></figure>
+</section>
+<section class="card job" id="hop" aria-labelledby="h-hop">
+<h2 id="h-hop"><img class="spr jobicon" src="img/jobs/hop.png" width="40" height="40" alt="Registrar icon"> Registrar <img class="spr crew" src="img/jobs/hop-crew.png" width="48" height="80" alt="Registrar in uniform" loading="lazy"></h2>
+<p>The Registrar looks after the crew's cards and jobs. They keep the offices and the Bridge in order.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/lawbook.png" width="24" height="24" alt="" loading="lazy"> Station Law</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/fancyshoes.png" width="24" height="24" alt="" loading="lazy"> Fancy shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/flashlight.png" width="24" height="24" alt="" loading="lazy"> Flashlight</span> <span class="chip"><img class="spr" src="img/items/pen.png" width="24" height="24" alt="" loading="lazy"> Pen</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: command. Starts in the <b>Registrar's Office</b>. Their ID card opens the <b>Back Bar</b> (bar staff), the <b>Bridge</b> (command), the <b>Station Master's Office</b> (command), the <b>Registrar's Office</b> (command), the <b>Registrar's Berth</b> (command), the <b>Station Master's Berth</b> (command), the <b>Station Master's Washroom</b> (command) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Work the ID console: put a card in and give it another job's name and access (never a command job), as long as the job has a free place.</li>
+<li>Stamp and file the job slip each change prints: it is the desk's paper log.</li>
+<li>Serve the Registrar desk's window and roll its shutter up or down.</li>
+<li>Help the lost: someone without a card cannot open a door.</li>
+<li>Lock a cell with the command card when Watch asks.</li>
+<li>Watch the station's cameras at the Bridge's camera console.</li>
+</ul>
+<h3>Works with</h3><p>The Station Master, the Advocate and the whole crew at the desk.</p>
+<h3>Tips</h3><ul>
+<li>A Hand who wants to train asks you for a Cadet card: pick Promote to the department's Cadet at the console (two at most in each department), or Return to Hand.</li>
+<li>Every card change is logged and told to its owner, so say why on the radio.</li>
+<li>Give the right access, no more: Engineering and Medical doors guard dangerous things.</li>
+</ul>
+<figure class="inline"><a href="img/shots/hop_line.png"><img src="img/shots/hop_line.png" width="1280" height="720" alt="A service window in the wall of a transit tube with a desk, papers and a pen behind it." loading="lazy"></a><figcaption>The Registrar's desk with its window and shutter, seen from the north tube.</figcaption></figure>
+<figure class="inline"><a href="img/shots/orders_job_slip.png"><img src="img/shots/orders_job_slip.png" width="1280" height="720" alt="A list of jobs with their places at the ID console." loading="lazy"></a><figcaption>The ID console's job list names the places of each job; each change prints a job slip.</figcaption></figure>
+</section>
+<section class="card job" id="security" aria-labelledby="h-security">
+<h2 id="h-security"><img class="spr jobicon" src="img/jobs/security.png" width="40" height="40" alt="Watch Officer icon"> Watch Officer <img class="spr crew" src="img/jobs/security-crew.png" width="48" height="80" alt="Watch Officer in uniform" loading="lazy"></h2>
+<p>The Watch Officer keeps the peace and runs the Holding. The Watch belt holds a taser, a baton, a pepper spray, handcuffs and a flashlight, and you start in a Watch vest and helmet (together 25% less brute damage and 30% shorter stuns; spares in the armory closet), used with the least force that works: Station Law and the procedures say when.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Belt</b>: <span class="chip"><img class="spr" src="img/items/securitybelt.png" width="24" height="24" alt="" loading="lazy"> Watch belt</span> holding <span class="chip"><img class="spr" src="img/items/stunner.png" width="24" height="24" alt="" loading="lazy"> Taser</span> <span class="chip"><img class="spr" src="img/items/baton.png" width="24" height="24" alt="" loading="lazy"> Baton</span> <span class="chip"><img class="spr" src="img/items/pepperspray.png" width="24" height="24" alt="" loading="lazy"> Pepper spray</span> <span class="chip"><img class="spr" src="img/items/handcuffs.png" width="24" height="24" alt="" loading="lazy"> Handcuffs</span> <span class="chip"><img class="spr" src="img/items/handcuffs.png" width="24" height="24" alt="" loading="lazy"> Handcuffs</span> <span class="chip"><img class="spr" src="img/items/flashlight.png" width="24" height="24" alt="" loading="lazy"> Flashlight</span></li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span></li>
+<li><b>Wearing</b>: <span class="chip"><img class="spr" src="img/items/securityvest.png" width="24" height="24" alt="" loading="lazy"> Watch vest</span> <span class="chip"><img class="spr" src="img/items/securityhelmet.png" width="24" height="24" alt="" loading="lazy"> Watch helmet</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/workboots.png" width="24" height="24" alt="" loading="lazy"> Work boots</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/pen.png" width="24" height="24" alt="" loading="lazy"> Pen</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: watch. Starts in the <b>Watch Office</b>. Their ID card opens the <b>Watch Office</b> (watch), the <b>Holding</b> (watch), the <b>Cell 1</b> (watch) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Patrol the corridors and answer calls for help; the camera console in the Watch Office shows who is where.</li>
+<li>Stop a danger with the taser from a distance, the pepper spray up close, and the baton only against an attack; never on someone cuffed or down.</li>
+<li>Cuff someone who holds still, then pull them to Holding.</li>
+<li>Pick a sentence at the cell door panel (see Station Law), take their belongings, and release the cell early if the person falls ill or it loses air.</li>
+<li>Write down every detention.</li>
+<li>Patrol by the alert level: alone in Calm, in pairs and asking for ID in Swell, at the Watch Office and in the danger area in Gale (on Cairn: the yard and the Windlock routes, and in a Gale the blizzard shelter). The armory opens to your card in Swell and Gale.</li>
+</ul>
+<h3>Works with</h3><p>The Station Master, the Advocate and the Medical Doctor.</p>
+<h3>Tips</h3><ul>
+<li>Say your reason in one sentence before you stop anyone.</li>
+<li>Read the Law &amp; Standing Orders pages once: the sentences are on a table.</li>
+<li>A Watch Cadet does your work a little slower, never opens the armory closet, and sets a cell's sentence only when no Watch Officer or Station Master is aboard.</li>
+</ul>
+<figure class="inline"><a href="img/shots/cell_timer.png"><img src="img/shots/cell_timer.png" width="1280" height="720" alt="A list of cell sentences in minutes on a door panel." loading="lazy"></a><figcaption>A cell door's panel: the sentence is picked from a list.</figcaption></figure>
+<figure class="inline"><a href="img/shots/armory_door.png"><img src="img/shots/armory_door.png" width="1280" height="720" alt="A watch office with a door in its south-east corner." loading="lazy"></a><figcaption>The Armory's door in the Watch Office: the Watch's card opens it.</figcaption></figure>
+<figure class="inline"><a href="img/shots/orders_armory.png"><img src="img/shots/orders_armory.png" width="1280" height="720" alt="A list of the armory's contents beside a Watch Officer." loading="lazy"></a><figcaption>The armory in the Watch Office opens to a Watch card in a Swell or Gale.</figcaption></figure>
+</section>
+<section class="card job" id="lawyer" aria-labelledby="h-lawyer">
+<h2 id="h-lawyer"><img class="spr jobicon" src="img/jobs/lawyer.png" width="40" height="40" alt="Advocate icon"> Advocate <img class="spr crew" src="img/jobs/lawyer-crew.png" width="48" height="80" alt="Advocate in uniform" loading="lazy"></h2>
+<p>The Advocate sees that the law is followed. They work in the Advocate's Chambers, which every card opens.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/lawbook.png" width="24" height="24" alt="" loading="lazy"> Station Law</span> <span class="chip"><img class="spr" src="img/items/sopbook.png" width="24" height="24" alt="" loading="lazy"> Standing Orders</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/fancyshoes.png" width="24" height="24" alt="" loading="lazy"> Fancy shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/pen.png" width="24" height="24" alt="" loading="lazy"> Pen</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: holding visits. Starts in the <b>Advocate's Chambers</b>. Their ID card opens the <b>Watch Office</b> (watch), the <b>Holding</b> (watch), the <b>Cell 1</b> (watch) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Read both rule books (hold one and tap Read).</li>
+<li>Listen to the detained person, the officer and the witnesses.</li>
+<li>Say whether a charge stands, is lowered or is dropped.</li>
+<li>Tell Watch and the Station Master what the law says.</li>
+</ul>
+<h3>Works with</h3><p>Watch, the Station Master and the Registrar.</p>
+<h3>Tips</h3><ul>
+<li>An Advocate cannot open a cell door: persuade, do not order.</li>
+<li>A petition made in good faith is never an offence.</li>
+<li>An Advocate Cadet does your work: petitions, the fax and the Advocate's actions.</li>
+</ul>
+<figure class="inline"><a href="img/shots/law_office.png"><img src="img/shots/law_office.png" width="1280" height="720" alt="A small office with a desk and bookshelves." loading="lazy"></a><figcaption>The Advocate's Chambers and its shelf of books.</figcaption></figure>
+</section>
+<section class="card job" id="engineer" aria-labelledby="h-engineer">
+<h2 id="h-engineer"><img class="spr jobicon" src="img/jobs/engineer.png" width="40" height="40" alt="Station Engineer icon"> Station Engineer <img class="spr crew" src="img/jobs/engineer-crew.png" width="48" height="80" alt="Station Engineer in uniform" loading="lazy"></h2>
+<p>The Station Engineer keeps the power on and the hull closed. The station goes dark without one.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Belt</b>: <span class="chip"><img class="spr" src="img/items/toolbelt.png" width="24" height="24" alt="" loading="lazy"> Toolbelt</span> holding <span class="chip"><img class="spr" src="img/items/cutters.png" width="24" height="24" alt="" loading="lazy"> Wire cutters</span> <span class="chip"><img class="spr" src="img/items/welder.png" width="24" height="24" alt="" loading="lazy"> Welder</span> <span class="chip"><img class="spr" src="img/items/coil.png" width="24" height="24" alt="" loading="lazy"> Cable coil</span> <span class="chip"><img class="spr" src="img/items/screwdriver.png" width="24" height="24" alt="" loading="lazy"> Screwdriver</span> <span class="chip"><img class="spr" src="img/items/multitool.png" width="24" height="24" alt="" loading="lazy"> Multitool</span> <span class="chip"><img class="spr" src="img/items/crowbar.png" width="24" height="24" alt="" loading="lazy"> Crowbar</span> <span class="chip"><img class="spr" src="img/items/tray.png" width="24" height="24" alt="" loading="lazy"> T-ray scanner</span> <span class="chip"><img class="spr" src="img/items/wrench.png" width="24" height="24" alt="" loading="lazy"> Wrench</span></li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/tank.png" width="24" height="24" alt="" loading="lazy"> Air tank</span></li>
+<li><b>Wearing</b>: <span class="chip"><img class="spr" src="img/items/hazardvest.png" width="24" height="24" alt="" loading="lazy"> Hazard vest</span> <span class="chip"><img class="spr" src="img/items/insgloves.png" width="24" height="24" alt="" loading="lazy"> Insulated gloves</span> <span class="chip"><img class="spr" src="img/items/goggles.png" width="24" height="24" alt="" loading="lazy"> Welding goggles</span> <span class="chip"><img class="spr" src="img/items/hardhat.png" width="24" height="24" alt="" loading="lazy"> Hard hat</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/workboots.png" width="24" height="24" alt="" loading="lazy"> Work boots</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+</ul>
+<h3>Access</h3>
+<p>Card access: engineering, maintenance. Starts in the <b>Machine Workshop</b>. Their ID card opens the <b>Caretaker's Store</b> (maintenance), the <b>Air Works</b> (engineering), the <b>Machine Workshop</b> (engineering), the <b>Electrical Workshop</b> (engineering), the <b>Construction Workshop</b> (engineering), the <b>Battery Room</b> (engineering), the <b>Inverter Room</b> (engineering), the <b>Transformer Room</b> (engineering), the <b>Solar Control</b> (engineering), the <b>EVA Airlock</b> (engineering), the <b>EVA Airlock 2</b> (maintenance), the <b>EVA Pod</b> (engineering), the <b>High-Voltage Kiosk</b> (engineering), the crawlways and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Patch hull breaches and reinforce worn or cracked walls before they open.</li>
+<li>Find the gap in a cut cable and lay cable over it.</li>
+<li>Walk the truss in an EVA suit to clean, tighten and replace solar parts. On Millrace the dive suit and a tank take you into flooded rooms and out to the rotor fields on the seabed.</li>
+<li>Reset charge controllers, swap failing battery cells and inverter modules.</li>
+<li>Make spare parts at the lathe; rewind the transformer when its winding is gone.</li>
+<li>Charge EVA tanks at the manifold in Air Works (wrench the hose on), wrench Stores's gas cylinders onto the port when a store runs low, and press failed parts into plates at the scrap press.</li>
+<li><b>Twice as fast</b> at: patch a breach, open or close a door's panel, lift a floor tile, strip a hull wall's plating, wrench a pipe loose or tight, lay a pipe, cut a pipe and reinforce a worn hull wall.</li>
+</ul>
+<h3>Works with</h3><p>Storekeeper (plates and parts), the Caretaker (tunnels) and Watch (hacked doors).</p>
+<h3>Tips</h3><ul>
+<li>Look at the outer walls on every round: a stain is cheap to fix, a hole is not.</li>
+<li>Hang a lockout tag on every breaker before you touch the transformer.</li>
+</ul>
+<h3 id="engineer-guide">Engineer guide: map by map</h3>
+<p>Three stations, three power plants. On every one nothing is announced: read the consoles first, then repair. Spare parts are made at the lathe in the Machine Workshop from plates. The rules behind each step are on <a href="guide.html#power">How to play</a>.</p>
+<h4 id="engineer-heron">Heron: the solar chain and the walk outside</h4><ul>
+<li><b>Read before you walk.</b> The three consoles of Solar Control show the arrays, the battery bank and the inverters. A part runs hotter, gives less and only then fails, so the amber and red lights on the cabinets are your work list.</li>
+<li><b>Night is part of the orbit.</b> The station circles every 8 minutes and spends the last 2 minutes in shadow, when the bank carries everything. Do not start a job that takes the grid down just before the shadow.</li>
+<li><b>Inside first.</b> A tripped charge controller needs its cause cleared (vents with a screwdriver, terminals with a wrench) and then a Reset with a multitool. Swap a failing battery cell or inverter module for a spare from the lathe.</li>
+<li><b>Going out.</b> Put on the EVA suit and helmet, keep an air tank in the suit's storage, step into an EVA airlock and press the button beside its door. The safety rope never snaps, so walk the whole truss; the only limit is the air in the tank.</li>
+<li><b>On the truss.</b> A squeegee cleans a dusty panel, a new solar panel from the lathe replaces a cracked one, a wrench tightens an array that lags the sun and grease frees a worn tracking joint (tighten the bolts first on a stuck one).</li>
+<li><b>Back in.</b> The same button fills the chamber with air and takes the rope off, and it will not while somebody is still outside. Refill the tank at the filling point of either airlock before the next trip.</li>
+<li><b>The transformer.</b> Before anyone works on its core: open every breaker, hang a lockout tag on each, test the transformer dead with a multitool and put the earthing rod on. The crane refuses to move the core until that is done.</li>
+</ul>
+<h4 id="engineer-millrace">Millrace: the turbines and the dive</h4><ul>
+<li><b>The tide is the clock.</b> Power comes from the seabed turbines, and the tide turns every 8 minutes: slack water, a surge, slack water, a surge. In slack water the battery bank carries the station, so do not let it run low before one.</li>
+<li><b>Read Turbine Control.</b> Its three consoles show every field of rotors, the bank and the inverters. A current surge, a fouled field or a tripped converter shows there first.</li>
+<li><b>Four things wear on the seabed.</b> Marine growth (a rotor brush), a bearing (a new bearing), a seal (a new seal, then reset the converter) and a field's cable (a cable coil). The brush, the bearing and the seal are turned at the lathe from plates.</li>
+<li><b>The dive.</b> Take a dive suit from the Moon Pool on the Keel and keep an air tank in its storage. Stand at the water and tap <i>Dive into the pool</i>: you come out on the seabed on the dive line, which never snaps. At the lit ring tap <i>Climb into the pool</i> to come back up.</li>
+<li><b>Go in pairs.</b> One diver on the seabed, one engineer at the consoles: the diver brushes and re-seals, the engineer resets the converter.</li>
+<li><b>When the sea comes in.</b> A hull seep or a pressure breach floods rooms, the deepest deck first. Patch each cracked wall with a hull plate and the welder, then put the room in Drain at its air alarm; a wrench clears a jammed bilge pump.</li>
+<li><b>The lockout</b> at the transformer is the same as on Heron.</li>
+</ul>
+<h4 id="engineer-cairn">Cairn: heating and power</h4><ul>
+<li><b>Four sources.</b> Four wind masts, a geothermal tap, a diesel genset as the backup and the battery bank. The power console in Power Control shows the wind now and what the next minutes hold.</li>
+<li><b>Rime and crust.</b> Rime builds on the blades all shift: stand on the ice beside the mast in a parka and chip it off by hand. The geothermal heat exchanger grows a crust of minerals: flush it at the wellhead.</li>
+<li><b>The genset.</b> Pour fuel drums into its tank in the Generator Shed (order them at the supply console). On Auto it starts when the bank is low; it will not start with an empty tank or in a shed that is too cold.</li>
+<li><b>Heat is one loop.</b> The boiler in the Boiler Room heats glycol, the pump drives it along the red supply pipe to the radiators and back along the blue return. Read the loop in the Heat tab of the atmos console.</li>
+<li><b>After a blackout bring the boiler back first</b> and thaw from it outwards. Set the pump to Low: on Mid or High it pushes against frozen pipe and bursts it. A heat gun thaws a frozen pipe quickly; a burst pipe needs a new one from the lathe, fitted with a wrench.</li>
+<li><b>Mind the doors.</b> Keep one Windlock door shut while the other is open, and wear the outdoor kit (parka, beanie, warm gloves, boots) for any job on the yard.</li>
+<li><b>The lockout</b> at the transformer in Power Control is the same as on Heron.</li>
+</ul>
+<figure class="inline"><a href="img/shots/electrical_workshop.png"><img src="img/shots/electrical_workshop.png" width="1280" height="720" alt="A workshop with benches, cable spools and tools." loading="lazy"></a><figcaption>The Electrical Workshop.</figcaption></figure>
+<figure class="inline"><a href="img/shots/hull_patching.png"><img src="img/shots/hull_patching.png" width="1280" height="720" alt="A crew member welding a plate onto a cracked wall." loading="lazy"></a><figcaption>Patching a cracked wall with a hull plate and a welder.</figcaption></figure>
+<figure class="inline"><a href="img/shots/array_console.png"><img src="img/shots/array_console.png" width="1280" height="720" alt="A console screen listing the solar arrays and their panels." loading="lazy"></a><figcaption>The array console in Solar Control: every array, its panels and its output.</figcaption></figure>
+<figure class="inline"><a href="img/shots/workshop_manifold.png"><img src="img/shots/workshop_manifold.png" width="1280" height="720" alt="A manifold with four tank cradles and a hose, and a gas cylinder on its port." loading="lazy"></a><figcaption>The tank charging manifold and the gas cylinder port in Air Works.</figcaption></figure>
+<figure class="inline"><a href="img/shots/workshop_survey.png"><img src="img/shots/workshop_survey.png" width="1280" height="720" alt="A list of rooms with worn, cracked and breached wall counts." loading="lazy"></a><figcaption>The hull survey board: the worn walls by room.</figcaption></figure>
+</section>
+<section class="card job" id="medic" aria-labelledby="h-medic">
+<h2 id="h-medic"><img class="spr jobicon" src="img/jobs/medic.png" width="40" height="40" alt="Medical Doctor icon"> Medical Doctor <img class="spr crew" src="img/jobs/medic-crew.png" width="48" height="80" alt="Medical Doctor in uniform" loading="lazy"></h2>
+<p>The Medical Doctor keeps the crew alive. Whoever falls must be treated in time; the dead can be revived for a short while.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Belt</b>: <span class="chip"><img class="spr" src="img/items/medbelt.png" width="24" height="24" alt="" loading="lazy"> Medical belt</span> holding <span class="chip"><img class="spr" src="img/items/defib.png" width="24" height="24" alt="" loading="lazy"> Defibrillator</span> <span class="chip"><img class="spr" src="img/items/analyzer.png" width="24" height="24" alt="" loading="lazy"> Health analyzer</span></li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/medkit.png" width="24" height="24" alt="" loading="lazy"> First aid kit</span> <span class="chip"><img class="spr" src="img/items/tank.png" width="24" height="24" alt="" loading="lazy"> Air tank</span></li>
+<li><b>Wearing</b>: <span class="chip"><img class="spr" src="img/items/labcoat.png" width="24" height="24" alt="" loading="lazy"> Lab coat</span> <span class="chip"><img class="spr" src="img/items/latexgloves.png" width="24" height="24" alt="" loading="lazy"> Latex gloves</span> <span class="chip"><img class="spr" src="img/items/mask.png" width="24" height="24" alt="" loading="lazy"> Sterile mask</span> <span class="chip"><img class="spr" src="img/items/stethoscope.png" width="24" height="24" alt="" loading="lazy"> Stethoscope</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/shoes.png" width="24" height="24" alt="" loading="lazy"> Shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+</ul>
+<h3>Access</h3>
+<p>Card access: medical. Starts in the <b>Infirmary</b>. Their ID card opens the <b>Infirmary</b> (medical), the <b>Surgery</b> (medical), the <b>Chemistry</b> (medical), the <b>Morgue</b> (medical) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Scan people with the health analyzer and treat them with the first aid kit.</li>
+<li>Revive someone with the defibrillator within the revive window.</li>
+<li>Read the crew monitor to see who is hurt and where.</li>
+<li>Treat colds and flu with cold medicine; work in Surgery and the Morgue.</li>
+<li><b>Twice as fast</b> at: treat someone, revive someone and listen to someone.</li>
+</ul>
+<h3>Works with</h3><p>Watch (the detained), the Station Master and everyone who gets hurt.</p>
+<h3>Tips</h3><ul>
+<li>Ask people to set their suit sensors to Vitals or more.</li>
+<li>Carry an air tank: a breached room is where people fall.</li>
+</ul>
+<figure class="inline"><a href="img/shots/surgery.png"><img src="img/shots/surgery.png" width="1280" height="720" alt="An operating room with a table and instruments." loading="lazy"></a><figcaption>Surgery in the Infirmary.</figcaption></figure>
+<figure class="inline"><a href="img/shots/morgue.png"><img src="img/shots/morgue.png" width="1280" height="720" alt="A morgue wall of drawers, one pulled out." loading="lazy"></a><figcaption>The Morgue, with a drawer in use.</figcaption></figure>
+<figure class="inline"><a href="img/shots/drawer_full.png"><img src="img/shots/drawer_full.png" width="1280" height="720" alt="A morgue drawer with a red plate on its handle." loading="lazy"></a><figcaption>A shut morgue drawer with someone inside shows a red FULL plate.</figcaption></figure>
+</section>
+<section class="card job" id="scientist" aria-labelledby="h-scientist">
+<h2 id="h-scientist"><img class="spr jobicon" src="img/jobs/scientist.png" width="40" height="40" alt="Scientist icon"> Scientist <img class="spr crew" src="img/jobs/scientist-crew.png" width="48" height="80" alt="Scientist in uniform" loading="lazy"></h2>
+<p>The Scientist does the station's research with the other Scientists (projects, experiments and the Referee's reviews, in four labs) and also builds and mends the station's four kinds of robot in the Robotics room: one job for research and robotics. Nobody is tied to a bench.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Belt</b>: <span class="chip"><img class="spr" src="img/items/toolbelt.png" width="24" height="24" alt="" loading="lazy"> Toolbelt</span> holding <span class="chip"><img class="spr" src="img/items/multitool.png" width="24" height="24" alt="" loading="lazy"> Multitool</span> <span class="chip"><img class="spr" src="img/items/wrench.png" width="24" height="24" alt="" loading="lazy"> Wrench</span></li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/screwdriver.png" width="24" height="24" alt="" loading="lazy"> Screwdriver</span> <span class="chip"><img class="spr" src="img/items/plate.png" width="24" height="24" alt="" loading="lazy"> Hull plate</span> <span class="chip"><img class="spr" src="img/items/plate.png" width="24" height="24" alt="" loading="lazy"> Hull plate</span> <span class="chip"><img class="spr" src="img/items/plate.png" width="24" height="24" alt="" loading="lazy"> Hull plate</span></li>
+<li><b>Wearing</b>: <span class="chip"><img class="spr" src="img/items/labcoat.png" width="24" height="24" alt="" loading="lazy"> Lab coat</span> <span class="chip"><img class="spr" src="img/items/latexgloves.png" width="24" height="24" alt="" loading="lazy"> Latex gloves</span> <span class="chip"><img class="spr" src="img/items/mask.png" width="24" height="24" alt="" loading="lazy"> Sterile mask</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/shoes.png" width="24" height="24" alt="" loading="lazy"> Shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/pen.png" width="24" height="24" alt="" loading="lazy"> Pen</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: science. Starts in the <b>Research and Development</b>. Their ID card opens the <b>Research and Development</b> (science), the <b>Robotics</b> (science), the <b>Genetics</b> (science), the <b>Toxins Laboratory</b> (science) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Start a project at the R&amp;D console, from a need another job filed or from the list, and plan it: a method and the safety measures.</li>
+<li>Bring or ask for a sample (a crop, ore, a reagent), then run the experiment at the bench, the Toxins lab's vessel or the culture chamber; feed the data sheets to the console and analyse them (30 s). A literature review (45 s) can save a run or the sample. On Millrace the Toxins lab is the Toxins Bay behind R&amp;D's blast door on the Dock deck, with its own gas cylinders, and a stock cabinet in R&amp;D holds copper, plates and reagents for the first projects.</li>
+<li>Submit the finding at the console: the Directorate Review Board's Referee answers in a minute or so (accept, minor or major revisions with a repeat to do, a citation request to comply with or refuse, or a rejection). Withdraw a project that is flagged as unethical, if you must. Then build the prototype at the Robotics bench from plates, copper and reagents bought at the supply console.</li>
+<li>Give the prototype to the department that asked for its field trial; their first use writes a Trial report. Hand a held report in at the console to release the project: the points are paid and the bench makes the item for the shift.</li>
+<li>Answer service tickets: an ore assay (richer smelting), a material test (the thinnest walls), a sample diagnosis (faster medicines), a crop trial (a better crop).</li>
+<li>Robotics: build a medibot, constructionbot, electricianbot or securibot at the robot fabricator from the hull plates in your backpack (only the Scientist can build robots; the work takes half the time for you), set a flat-battery robot right with the screwdriver, and keep plates coming from the Robotics racks, Stores and the Miner.</li>
+</ul>
+<h3>Works with</h3><p>Every job: the Botanist, the Miner and Chemistry bring samples, the Engineer and the Medical Doctor ask for projects, and Watch, the Station Engineer and the Medical Doctor meet the robots.</p>
+<h3>Tips</h3><ul>
+<li>Watch the research budget: the Directorate gives the station about a hundred points at the start of the shift, starting a project spends its cost (10 to 15 for a small one, 30 to 40 for a big one), a good release pays back more, and with no points left no new project starts. The pool also buys rare samples from Stores (an assay copper bar, a reagent set, a sea or ice sample) that make the data better; Storekeeper approves them, and the supply points stay Storekeeper' own.</li>
+<li>A robot is slower than a person and waits half a minute before it mends a hole or a cable: do the urgent work yourself, and check the red-eyed ones.</li>
+<li>Mind the safety measures: the plan with none doubles the chance of an accident.</li>
+<li>A ruptured vessel hurts everyone within two tiles: keep clear, and shut the blast door.</li>
+<li>Alone, the Station Master's stamp pays half.</li>
+<li>About one release a shift is the target: a failed trial sends the project back to its plan with notes, and the next runs are a little better.</li>
+</ul>
+<figure class="inline"><a href="img/shots/science_console.png"><img src="img/shots/science_console.png" width="1280" height="720" alt="A list at the research console with a project and its next steps." loading="lazy"></a><figcaption>The R&amp;D console: the project, its stage and what to do next.</figcaption></figure>
+<figure class="inline"><a href="img/shots/toxins_lab.png"><img src="img/shots/toxins_lab.png" width="1280" height="720" alt="A narrow lab with a steel pressure vessel, a furnace and a gas feed." loading="lazy"></a><figcaption>The Toxins lab: feed, pressure vessel, burn chamber and gas analyser.</figcaption></figure>
+<figure class="inline"><a href="img/shots/science_robobench.png"><img src="img/shots/science_robobench.png" width="1280" height="720" alt="A list at the Robotics bench with a prototype and a parts list." loading="lazy"></a><figcaption>The Robotics bench: the prototype of the project and the parts and released items it makes.</figcaption></figure>
+<figure class="inline"><a href="img/shots/science_trial.png"><img src="img/shots/science_trial.png" width="1280" height="720" alt="A list at the research console with a project in its field trial." loading="lazy"></a><figcaption>A project in its field trial: the prototype is out with the department that asked.</figcaption></figure>
+<figure class="inline"><a href="img/shots/robots_lineup.png"><img src="img/shots/robots_lineup.png" width="1280" height="720" alt="Four small robots, white with a cross, orange, yellow and dark red, in a line in a lab." loading="lazy"></a><figcaption>The four robots: medibot, constructionbot, electricianbot and securibot.</figcaption></figure>
+<figure class="inline"><a href="img/shots/robots_fabricator_list.png"><img src="img/shots/robots_fabricator_list.png" width="1280" height="720" alt="A list of four robots with their plate costs over the Robotics room." loading="lazy"></a><figcaption>The Robotics room's fabricator lists the four robots and the plates each needs.</figcaption></figure>
+</section>
+<section class="card job" id="logistics" aria-labelledby="h-logistics">
+<h2 id="h-logistics"><img class="spr jobicon" src="img/jobs/logistics.png" width="40" height="40" alt="Storekeeper icon"> Storekeeper <img class="spr crew" src="img/jobs/logistics-crew.png" width="48" height="80" alt="Storekeeper in uniform" loading="lazy"></h2>
+<p>Storekeeper runs supply and cargo. They approve orders and load the delivery pad.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/crowbar.png" width="24" height="24" alt="" loading="lazy"> Crowbar</span> <span class="chip"><img class="spr" src="img/items/stamp.png" width="24" height="24" alt="" loading="lazy"> Stores stamp</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/workboots.png" width="24" height="24" alt="" loading="lazy"> Work boots</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/pen.png" width="24" height="24" alt="" loading="lazy"> Pen</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: stores. Starts in the <b>Stores Counter</b>. Their ID card opens the <b>Stores Counter</b> (stores), the <b>Stores Bay</b> (stores), the <b>Mining Dock</b> (stores) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Approve or deny supply requests at the order console: approved orders land on the pad.</li>
+<li>Stamp order forms and file them in the filing cabinet for points.</li>
+<li>Ship the pad's goods away to earn points.</li>
+<li>Force doors open with a crowbar faster than anyone else.</li>
+<li>On Cairn: order frozen rations (they arrive in an insulated crate), read the cold-chain ledger in Supply Reception, check the thermometer board in the Cold Cellar, and haul the supply flight's crate from the yard pad to Stores on the sled (six crates) before it thaws.</li>
+<li><b>Twice as fast</b> at: force a door open, approve a supply order and deny a supply request.</li>
+<li>Orders you approve land in 20 s instead of 40 s.</li>
+</ul>
+<h3>Works with</h3><p>The Station Engineer (plates, parts, fertilizer), the Miner and the Botanist.</p>
+<h3>Tips</h3><ul>
+<li>Points are shared: spend them on what the station needs now.</li>
+<li>Answer the radio: a request waits until someone looks.</li>
+</ul>
+<figure class="inline"><a href="img/shots/cart_with_crates.png"><img src="img/shots/cart_with_crates.png" width="1280" height="720" alt="A cart loaded with crates in the stores bay." loading="lazy"></a><figcaption>A stores cart with crates.</figcaption></figure>
+<figure class="inline"><a href="img/shots/fax_machine.png"><img src="img/shots/fax_machine.png" width="1280" height="720" alt="A fax machine and a list of other offices." loading="lazy"></a><figcaption>The fax machine's list of offices.</figcaption></figure>
+</section>
+<section class="card job" id="botanist" aria-labelledby="h-botanist">
+<h2 id="h-botanist"><img class="spr jobicon" src="img/jobs/botanist.png" width="40" height="40" alt="Botanist icon"> Botanist <img class="spr crew" src="img/jobs/botanist-crew.png" width="48" height="80" alt="Botanist in uniform" loading="lazy"></h2>
+<p>The Botanist grows the crew's food in the greenhouse. They plant, water, weed and harvest, and send the produce to the kitchen.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Belt</b>: <span class="chip"><img class="spr" src="img/items/seedpouch.png" width="24" height="24" alt="" loading="lazy"> Seed pouch</span> holding <span class="chip"><img class="spr" src="img/items/seedwheat.png" width="24" height="24" alt="" loading="lazy"> Wheat seeds</span> <span class="chip"><img class="spr" src="img/items/seedtomato.png" width="24" height="24" alt="" loading="lazy"> Tomato seeds</span> <span class="chip"><img class="spr" src="img/items/seedbean.png" width="24" height="24" alt="" loading="lazy"> Bean seeds</span> <span class="chip"><img class="spr" src="img/items/seedpotato.png" width="24" height="24" alt="" loading="lazy"> Potato seeds</span> <span class="chip"><img class="spr" src="img/items/seedrice.png" width="24" height="24" alt="" loading="lazy"> Rice seeds</span> <span class="chip"><img class="spr" src="img/items/seedcorn.png" width="24" height="24" alt="" loading="lazy"> Corn seeds</span> <span class="chip"><img class="spr" src="img/items/seedcarrot.png" width="24" height="24" alt="" loading="lazy"> Carrot seeds</span> <span class="chip"><img class="spr" src="img/items/seedonion.png" width="24" height="24" alt="" loading="lazy"> Onion seeds</span></li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/can0.png" width="24" height="24" alt="" loading="lazy"> Watering can (empty)</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/shoes.png" width="24" height="24" alt="" loading="lazy"> Shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+</ul>
+<h3>Access</h3>
+<p>Card access: botanics. Starts in the <b>Botanics</b>. Their ID card opens the <b>Botanics</b> (botanics) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Plant a seed in each tray from the seed pouch.</li>
+<li>Water, fertilize and weed the trays; treat sick plants with a spray.</li>
+<li>Harvest ripe plants and drop the produce into the pass-through cabinet.</li>
+<li>Keep an eye on the clock: each crop ripens on its own time.</li>
+<li><b>Twice as fast</b> at: plant a seed, harvest a plant, water a tray, fill a watering can, fertilize a tray, pull the weeds of a tray, treat a sick plant and use the compost bin.</li>
+</ul>
+<h3>Works with</h3><p>The Chef (the cabinet), Storekeeper (fertilizer, sprays, seeds) and the Bartender (fruit).</p>
+<h3>Tips</h3><ul>
+<li>Care work takes the Botanist half the time: do the rounds early.</li>
+<li>Check the tray with one tap: it says water, food, weeds and disease.</li>
+</ul>
+<h3 id="botanist-crops">Crops</h3>
+<p>The greenhouse (Botanics, glass on all sides) has planting trays, a sink, a compost bin and racks of seeds of all 11 crops. The Botanist plants a seed (2 seconds), the plant ripens in 2 minutes to 6 minutes depending on the crop, and a harvest (3 seconds) gives its crop's produce (1 to 3, more when well tended) and the seed back. A few trays start the shift already growing, so the first harvest comes in a minute. Tray care has its own rules: see the Botanics page.</p>
+<p>The seed pouch holds one seed of each crop of the first group; the second group's seeds lie on the greenhouse racks, and Stores sells a seed of any crop.</p>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Crop</th><th scope="col">Group</th><th scope="col">Grows in</th><th scope="col">Water a minute</th><th scope="col">Nutrients a minute</th><th scope="col">Produce</th><th scope="col">Goes into</th></tr></thead>
+<tbody>
+<tr><th scope="row">Wheat</th><td>1</td><td>150 seconds</td><td>20</td><td>12</td><td>2</td><td>Flatbread, Malt tea</td></tr>
+<tr><th scope="row">Tomato</th><td>1</td><td>3 minutes</td><td>24</td><td>16</td><td>2</td><td>Tomato pilaf, Bean stew, Tomato soup, Tomato fizz</td></tr>
+<tr><th scope="row">Bean</th><td>1</td><td>210 seconds</td><td>14</td><td>6</td><td>2</td><td>Protein skillet, Rice bowl, Bean stew</td></tr>
+<tr><th scope="row">Potato</th><td>1</td><td>3 minutes</td><td>16</td><td>16</td><td>3</td><td>Harvest hash, Vegetable stew, Corn chowder, Potato soup, Fried potato strips, Baked potato</td></tr>
+<tr><th scope="row">Rice</th><td>1</td><td>4 minutes</td><td>30</td><td>14</td><td>2</td><td>Tomato pilaf, Rice bowl</td></tr>
+<tr><th scope="row">Corn</th><td>1</td><td>270 seconds</td><td>20</td><td>22</td><td>2</td><td>Corn chowder</td></tr>
+<tr><th scope="row">Carrot</th><td>1</td><td>150 seconds</td><td>14</td><td>10</td><td>3</td><td>Vegetable stew, Carrot salad</td></tr>
+<tr><th scope="row">Onion</th><td>1</td><td>3 minutes</td><td>12</td><td>10</td><td>2</td><td>Harvest hash, Vegetable stew, Corn chowder, Mushroom pan, Potato soup, Onion broth</td></tr>
+<tr><th scope="row">Apple</th><td>2</td><td>6 minutes</td><td>10</td><td>14</td><td>3</td><td>Fruit compote</td></tr>
+<tr><th scope="row">Mushroom</th><td>2</td><td>2 minutes</td><td>12</td><td>8</td><td>1</td><td>Mushroom pan</td></tr>
+<tr><th scope="row">Sugar Beet</th><td>2</td><td>4 minutes</td><td>14</td><td>12</td><td>2</td><td>Beet sugar</td></tr>
+</tbody></table></div>
+<h3 id="botanist-care">Plant care</h3><ul>
+<li>Every planting tray keeps its own state: water (0 to 100), nutrients (0 to 100), weeds (0 to 3) and a disease flag (blight or aphids). Tap a tray (Check tray) for one line, 'Water 60 · Food 40 · Weeds 1 · Healthy', and for the buttons that fit what you hold. Anyone in reach may look: a tray's state is no secret.</li>
+<li>Water falls steadily while a plant grows (each crop has its own thirst) and a plant with none stops growing. It wilts only after 4 minutes with no water, and water brings it back. Fill a watering can at the sink in the greenhouse (Fill can, 3 seconds): it holds 4 waterings, and each Water (3 seconds, half that for the Botanist) adds 50.</li>
+<li>Nutrients fall as a plant eats. With 50 or more it grows 25 percent faster and, fed most of the time, gives one more produce; with none it grows 30 percent slower. A fertilizer sack has 5 uses (Fertilize, 4 seconds, adds 50); Stores orders one for 3 supply points.</li>
+<li>Weeds come to a tray about every 2 minutes and each one slows the plant by 15 percent. Weed (4 seconds, by hand) pulls them all; they lie on the tile as weeds. The compost bin in the greenhouse takes them (Compost weeds): every 6 make one use of fertilizer, which a sack in the hand takes out again (Take fertilizer).</li>
+<li>A disease (blight or aphids) is rare. It slows the plant by 40 percent, shows as spots on the tray, and left alone for 3 minutes it moves to a healthy tray next to it. A plant spray (4 uses, Treat, 5 seconds) cures it; Stores orders one for 2 supply points.</li>
+<li>Care costs time, not the harvest: a plant left dry, weedy, sick or hungry for 90 seconds in all still gives half its produce, and no job's absence starves the station. Weeding, watering, fertilizing and treating take 3 seconds to 5 seconds, half of that for the Botanist.</li>
+</ul>
+<p>What the crops go into is in the <a href="#chef-dishes">Chef's dish list</a>.</p>
+<figure class="inline"><a href="img/shots/greenhouse.png"><img src="img/shots/greenhouse.png" width="1280" height="720" alt="Planting trays with growing crops in a lit greenhouse." loading="lazy"></a><figcaption>The greenhouse beside the kitchen.</figcaption></figure>
+<figure class="inline"><a href="img/shots/tray_status.png"><img src="img/shots/tray_status.png" width="1280" height="720" alt="A planting tray with its status line on screen." loading="lazy"></a><figcaption>One tap on a tray: water, food, weeds and disease.</figcaption></figure>
+</section>
+<section class="card job" id="chef" aria-labelledby="h-chef">
+<h2 id="h-chef"><img class="spr jobicon" src="img/jobs/chef.png" width="40" height="40" alt="Chef icon"> Chef <img class="spr crew" src="img/jobs/chef-crew.png" width="48" height="80" alt="Chef in uniform" loading="lazy"></h2>
+<p>The Chef cooks the crew's food in the kitchen. Without a Chef the ration dispenser feeds the crew, but meagrely.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span></li>
+<li><b>Wearing</b>: <span class="chip"><img class="spr" src="img/items/apron.png" width="24" height="24" alt="" loading="lazy"> Apron</span> <span class="chip"><img class="spr" src="img/items/chefhat.png" width="24" height="24" alt="" loading="lazy"> Chef's hat</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/shoes.png" width="24" height="24" alt="" loading="lazy"> Shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+</ul>
+<h3>Access</h3>
+<p>Card access: kitchen. Starts in the <b>Kitchen</b>. Their ID card opens the <b>Kitchen</b> (kitchen) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Take produce from the pass-through cabinet.</li>
+<li>Pick a dish at the stove from one list that shows what is still missing.</li>
+<li>Put the dishes on the serving counter: anyone may take from it.</li>
+<li>On Cairn: cook a ration stew from frozen rations (a thawed ration makes only a thin stew, a spoiled one nothing): it is the best hot meal against the cold.</li>
+<li><b>Twice as fast</b> at: cook a dish.</li>
+</ul>
+<h3>Works with</h3><p>The Botanist (produce) and the whole crew (hunger).</p>
+<h3>Tips</h3><ul>
+<li>Cook the biggest meals first: they fill the most.</li>
+<li>The hat and apron show on your sprite: spares are in the cabinet.</li>
+</ul>
+<h3 id="chef-dishes">Dishes</h3>
+<p>The Chef cooks at the stove and picks a dish from one list that shows the ingredients still missing. A dish fills the hunger meter by the percentage shown. The bar's drinks and the mixer's recipes are in the <a href="#bartender-drinks">Bartender's drink list</a>.</p>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Makes</th><th scope="col">At</th><th scope="col">Ingredients</th><th scope="col">Fills</th><th scope="col">Takes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Harvest hash</th><td>Stove</td><td>protein block and potatoes and onions</td><td>65%</td><td>12 s</td></tr>
+<tr><th scope="row">Protein skillet</th><td>Stove</td><td>protein block and beans</td><td>60%</td><td>10 s</td></tr>
+<tr><th scope="row">Vegetable stew</th><td>Stove</td><td>carrots and potatoes and onions</td><td>52%</td><td>12 s</td></tr>
+<tr><th scope="row">Corn chowder</th><td>Stove</td><td>corn cobs and potatoes and onions</td><td>56%</td><td>11 s</td></tr>
+<tr><th scope="row">Tomato pilaf</th><td>Stove</td><td>rice and tomatoes</td><td>47%</td><td>9 s</td></tr>
+<tr><th scope="row">Rice bowl</th><td>Stove</td><td>rice and beans</td><td>45%</td><td>9 s</td></tr>
+<tr><th scope="row">Bean stew</th><td>Stove</td><td>beans and tomatoes</td><td>42%</td><td>8 s</td></tr>
+<tr><th scope="row">Mushroom pan</th><td>Stove</td><td>mushrooms and onions</td><td>38%</td><td>8 s</td></tr>
+<tr><th scope="row">Potato soup</th><td>Stove</td><td>potatoes and onions</td><td>40%</td><td>8 s</td></tr>
+<tr><th scope="row">Fried potato strips</th><td>Stove</td><td>2 potatoes</td><td>38%</td><td>7 s</td></tr>
+<tr><th scope="row">Fruit compote</th><td>Stove</td><td>apples and beet sugar</td><td>34%</td><td>8 s</td></tr>
+<tr><th scope="row">Tomato soup</th><td>Stove</td><td>2 tomatoes</td><td>33%</td><td>7 s</td></tr>
+<tr><th scope="row">Flatbread</th><td>Stove</td><td>2 wheat</td><td>30%</td><td>6 s</td></tr>
+<tr><th scope="row">Carrot salad</th><td>Stove</td><td>2 carrots</td><td>25%</td><td>6 s</td></tr>
+<tr><th scope="row">Onion broth</th><td>Stove</td><td>2 onions</td><td>26%</td><td>7 s</td></tr>
+<tr><th scope="row">Baked potato</th><td>Stove</td><td>potatoes</td><td>28%</td><td>10 s</td></tr>
+</tbody></table></div>
+<figure class="inline"><a href="img/shots/recipe_list.png"><img src="img/shots/recipe_list.png" width="1280" height="720" alt="A list of dishes with their ingredients at the stove." loading="lazy"></a><figcaption>The Chef's list shows what is still missing.</figcaption></figure>
+</section>
+<section class="card job" id="bartender" aria-labelledby="h-bartender">
+<h2 id="h-bartender"><img class="spr jobicon" src="img/jobs/bartender.png" width="40" height="40" alt="Bartender icon"> Bartender <img class="spr crew" src="img/jobs/bartender-crew.png" width="48" height="80" alt="Bartender in uniform" loading="lazy"></h2>
+<p>The Bartender makes the bar's drinks and serves them. Several strong ones in a few minutes make the drinker tipsy; soft ones are food and comfort.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/shaker.png" width="24" height="24" alt="" loading="lazy"> Shaker</span></li>
+<li><b>Wearing</b>: <span class="chip"><img class="spr" src="img/items/vest.png" width="24" height="24" alt="" loading="lazy"> Bartender's vest</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/shoes.png" width="24" height="24" alt="" loading="lazy"> Shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+</ul>
+<h3>Access</h3>
+<p>Card access: bar. Starts in the <b>Back Bar</b>. Their ID card opens the <b>Back Bar</b> (bar staff) and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Pour from a bottle or the tap into a glass, add ice, top it up with soda or tonic.</li>
+<li>Shake a drink with the shaker in one hand and a glass in the other, or mix a hot one at the mixer.</li>
+<li>Serve the glass to someone beside you, or set it on the counter.</li>
+<li>Wash used glasses at the sink, refill the ice bucket and restock bottles from the racks or Stores.</li>
+<li>On Cairn: mix a hearth cup or a warm cordial, both warm the core; ice blocks from the yard go into glasses and the bucket.</li>
+<li><b>Twice as fast</b> at: mix a drink, shake a cocktail, wash a glass and freeze ice.</li>
+</ul>
+<h3>Works with</h3><p>The Chef and Botanist (ingredients), the Storekeeper (bottles) and the crew at the counter.</p>
+<h3>Tips</h3><ul>
+<li>Nothing else depends on the bar: use quiet time to help elsewhere.</li>
+</ul>
+<h3 id="bartender-drinks">Drinks and cocktails</h3><ul>
+<li>Every drink ends in a glass in the maker's hand: no table is needed. Serve hands it to someone beside you with a free hand, or put it on a counter.</li>
+<li>Pour: a bottle in one hand and an empty glass in the other, then tap Pour. A bottle holds 6 pours; the empty one is gone, and the spares stand on the bar's racks or are ordered from Stores.</li>
+<li>Tap: hold an empty glass beside the bar's tap and tap Pour from the tap. The tap never runs dry.</li>
+<li>Add ice: hold a glass or a poured drink and tap Add ice, with the ice bucket in your other hand or within reach, or an ice block in your other hand. The bucket holds 6 scoops; the bar's mixer freezes it full again (8 seconds), or an ice block does at once.</li>
+<li>Long drink: hold a poured drink in one hand and a soda or tonic bottle in the other, then tap Pour.</li>
+<li>Shake: the shaker in one hand and a clean glass in the other, then tap Shake and pick one of 8 drinks. Each takes a pour of two or three bottles that you carry or that stand within reach (3 seconds of work, half that for the Bartender).</li>
+<li>Mixer: put the ingredients on the bar's mixer and tap Mix with a clean glass in your hand; hot drinks come from it, and so does sugar from beets (it lands on the mixer).</li>
+<li>Wash: a drunk or spilled drink leaves a used glass. Wash glass at a sink (2 seconds, half that for the Bartender) and put it back on the glass rack.</li>
+<li>3 strong drinks within 4 minutes make the drinker tipsy for a minute or so (see Service jobs); soft drinks never do, and some leave the drinker Comforted for 1 minute.</li>
+</ul>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Drink</th><th scope="col">Method</th><th scope="col">Ingredients</th><th scope="col">Kind</th><th scope="col">Fills</th></tr></thead>
+<tbody>
+<tr><th scope="row">Keel Foam</th><td>Tap</td><td>the bar's tap</td><td>Strong</td><td>8%</td></tr>
+<tr><th scope="row">Zero Point</th><td>Pour</td><td>orbit white</td><td>Strong</td><td>4%</td></tr>
+<tr><th scope="row">Deep Measure</th><td>Pour</td><td>trench dark</td><td>Strong</td><td>4%</td></tr>
+<tr><th scope="row">Orchard Glass</th><td>Pour</td><td>orchard juice</td><td>Soft</td><td>9%</td></tr>
+<tr><th scope="row">Comet Core</th><td>Add ice</td><td>Zero Point and ice</td><td>Strong</td><td>4%</td></tr>
+<tr><th scope="row">Cold Seep</th><td>Add ice</td><td>Deep Measure and ice</td><td>Strong</td><td>4%</td></tr>
+<tr><th scope="row">Moon Pool Chill</th><td>Add ice</td><td>Orchard Glass and ice</td><td>Soft</td><td>10%</td></tr>
+<tr><th scope="row">Long Orbit</th><td>Long drink</td><td>Zero Point and brine tonic</td><td>Strong</td><td>6%</td></tr>
+<tr><th scope="row">Black Tide</th><td>Long drink</td><td>Deep Measure and pressure soda</td><td>Strong</td><td>6%</td></tr>
+<tr><th scope="row">Greenhouse Cooler</th><td>Long drink</td><td>Orchard Glass and pressure soda</td><td>Soft</td><td>12%</td></tr>
+<tr><th scope="row">Solar Spritz</th><td>Shake</td><td>orchard juice and amber ferment</td><td>Strong</td><td>7%</td></tr>
+<tr><th scope="row">Nebula Fizz</th><td>Shake</td><td>amber ferment and sweet syrup</td><td>Strong</td><td>7%</td></tr>
+<tr><th scope="row">Airlock Sour</th><td>Shake</td><td>orchard juice and bitters</td><td>Strong</td><td>6%</td></tr>
+<tr><th scope="row">Dry Dock</th><td>Shake</td><td>amber ferment and bitters</td><td>Strong</td><td>6%</td></tr>
+<tr><th scope="row">Re-entry</th><td>Shake</td><td>orbit white and orchard juice and bitters</td><td>Strong</td><td>7%</td></tr>
+<tr><th scope="row">Pressure Ridge</th><td>Shake</td><td>orbit white and sweet syrup and brine tonic</td><td>Strong</td><td>6%</td></tr>
+<tr><th scope="row">Abyss Glow</th><td>Shake</td><td>trench dark and sweet syrup and bitters</td><td>Strong</td><td>6%</td></tr>
+<tr><th scope="row">Quiet Shift</th><td>Shake</td><td>orchard juice and sweet syrup and pressure soda</td><td>Soft</td><td>13%</td></tr>
+<tr><th scope="row">Tomato fizz</th><td>Mixer</td><td>tomatoes</td><td>Soft</td><td>6%</td></tr>
+<tr><th scope="row">Malt tea</th><td>Mixer</td><td>wheat</td><td>Soft</td><td>5%</td></tr>
+<tr><th scope="row">Hearth cup</th><td>Mixer (Cairn Station)</td><td>malt tea and beet sugar</td><td>Strong</td><td>7%</td></tr>
+<tr><th scope="row">Warm cordial</th><td>Mixer (Cairn Station)</td><td>apples and beet sugar</td><td>Soft</td><td>6%</td></tr>
+<tr><th scope="row">Iced cordial</th><td>Mixer (Cairn Station)</td><td>ice block and apples</td><td>Soft</td><td>9%</td></tr>
+</tbody></table></div>
+<h3 id="bartender-mixer">Mixer recipes</h3>
+<p>At the bar's mixer one list shows every recipe with the ingredients still missing. A drink needs a clean glass in your hand.</p>
+<div class="tablewrap"><table>
+<thead><tr><th scope="col">Makes</th><th scope="col">At</th><th scope="col">Ingredients</th><th scope="col">Fills</th><th scope="col">Takes</th></tr></thead>
+<tbody>
+<tr><th scope="row">Tomato fizz</th><td>Bar mixer</td><td>tomatoes</td><td>6%</td><td>3 s</td></tr>
+<tr><th scope="row">Malt tea</th><td>Bar mixer</td><td>wheat</td><td>5%</td><td>3 s</td></tr>
+<tr><th scope="row">Beet sugar</th><td>Bar mixer</td><td>sugar beets</td><td>—</td><td>3 s</td></tr>
+</tbody></table></div>
+</section>
+<section class="card job" id="miner" aria-labelledby="h-miner">
+<h2 id="h-miner"><img class="spr jobicon" src="img/jobs/miner.png" width="40" height="40" alt="Miner icon"> Miner <img class="spr crew" src="img/jobs/miner-crew.png" width="48" height="80" alt="Miner in uniform" loading="lazy"></h2>
+<p>The Miner works for Stores. Mining is an expedition: on Heron they ride the mining shuttle out into space to an airless field of rock about 60 by 40 tiles, and on Millrace the Mining Sub to the seabed, and bring back ore.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: <span class="chip"><img class="spr" src="img/items/drill.png" width="24" height="24" alt="" loading="lazy"> Hand drill</span></li>
+<li><b>Belt</b>: <span class="chip"><img class="spr" src="img/items/minerbelt.png" width="24" height="24" alt="" loading="lazy"> Miner belt</span> holding <span class="chip"><img class="spr" src="img/items/orebag.png" width="24" height="24" alt="" loading="lazy"> Ore bag</span> <span class="chip"><img class="spr" src="img/items/bandage.png" width="24" height="24" alt="" loading="lazy"> Bandage</span> <span class="chip"><img class="spr" src="img/items/epinephrine.png" width="24" height="24" alt="" loading="lazy"> Epinephrine pen</span></li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/tank.png" width="24" height="24" alt="" loading="lazy"> Air tank</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/workboots.png" width="24" height="24" alt="" loading="lazy"> Work boots</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/flashlight.png" width="24" height="24" alt="" loading="lazy"> Flashlight</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: stores, maintenance. Starts in the <b>Mining Dock</b>. Their ID card opens the <b>Stores Counter</b> (stores), the <b>Stores Bay</b> (stores), the <b>Mining Dock</b> (stores), the <b>Caretaker's Store</b> (maintenance), the <b>EVA Airlock 2</b> (maintenance), the crawlways and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Put on a suit, helmet and tank from the Mining Dock's rack, and board the mining shuttle (call it at the dock console; in the cabin tap Sit and send to the mine). The trip takes a few seconds.</li>
+<li>Drill ore from the deposits into the ore bag on the Miner belt's hook: each holds only two or three digs and none grows back, and the rich ones lie far from the landing.</li>
+<li>Refill the tank at the cabin's filler (six refills a trip), call the shuttle home from the console on the landing, then load the hopper at the refinery and smelt: plates from iron ore, copper bars from copper ore, both from a crystal.</li>
+<li>On Millrace take a dive suit and a tank from the Mining Dock's rack and ride the Mining Sub to the seabed site.</li>
+<li>Hand plates to the Station Engineer.</li>
+<li><b>Twice as fast</b> at: drill ore from the asteroid and smelt ore.</li>
+</ul>
+<h3>Works with</h3><p>Storekeeper and the Station Engineer.</p>
+<h3>Tips</h3><ul>
+<li>The site has no air and no rope: a tank lasts five minutes on Heron (eight in a dive suit on Millrace), so check it before the door opens.</li>
+<li>At the site the shuttle leaves 20 s after somebody steps into its cabin, with those strapped in: the panel counts the seconds in red.</li>
+</ul>
+<figure class="inline"><a href="img/shots/mine_trip.png"><img src="img/shots/mine_trip.png" width="1280" height="720" alt="Stars streaming past the windows of a small cabin, the station a speck behind." loading="lazy"></a><figcaption>The trip: the station falling away behind the cabin's windows.</figcaption></figure>
+<figure class="inline"><a href="img/shots/mine_site.png"><img src="img/shots/mine_site.png" width="1280" height="720" alt="A crew member in an EVA suit on a flat landing with painted markers, rock walls and ore around." loading="lazy"></a><figcaption>The mine site: an airless field of rock far from the station, with a landing flat, walked in a suit.</figcaption></figure>
+<figure class="inline"><a href="img/shots/mine_far.png"><img src="img/shots/mine_far.png" width="1280" height="720" alt="A crew member among bright ore deposits on a rocky field with a canyon beside." loading="lazy"></a><figcaption>A rich cluster far from the landing: crystals and copper between the canyons.</figcaption></figure>
+<figure class="inline"><a href="img/shots/shuttle_cabin.png"><img src="img/shots/shuttle_cabin.png" width="1280" height="720" alt="A small cabin with strap seats, a console and a tank rack." loading="lazy"></a><figcaption>The mining shuttle's cabin: strap seats, the launch panel and the tank filler.</figcaption></figure>
+<figure class="inline"><a href="img/shots/asteroid.png"><img src="img/shots/asteroid.png" width="1280" height="720" alt="A grey rock growing ahead among the stars, seen through the cabin's window." loading="lazy"></a><figcaption>The asteroid ahead, seen from the shuttle's windows on the way out.</figcaption></figure>
+<figure class="inline"><a href="img/shots/refinery.png"><img src="img/shots/refinery.png" width="1280" height="720" alt="A Miner at a service window in a wall, an orange refinery machine behind it and a plate lying on the counter." loading="lazy"></a><figcaption>The refinery in the Mining Dock and its ore counter: what it smelts lands in the window, and anyone in the Stores Entrance may take it.</figcaption></figure>
+<figure class="inline"><a href="img/shots/disposal_line.png"><img src="img/shots/disposal_line.png" width="1280" height="720" alt="A crew member beside a collector drum and a recycler press in a storeroom, with plates and shards on the floor beside it." loading="lazy"></a><figcaption>The waste line in the Stores Bay: the collector and the recycler, which presses scrap into plates and melts glass shards.</figcaption></figure>
+</section>
+<section class="card job" id="janitor" aria-labelledby="h-janitor">
+<h2 id="h-janitor"><img class="spr jobicon" src="img/jobs/janitor.png" width="40" height="40" alt="Caretaker icon"> Caretaker <img class="spr crew" src="img/jobs/janitor-crew.png" width="48" height="80" alt="Caretaker in uniform" loading="lazy"></h2>
+<p>The Caretaker keeps the station clean and lit. Where there is gravity spills make people slip, and dark rooms hide trouble.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Belt</b>: <span class="chip"><img class="spr" src="img/items/janitorbelt.png" width="24" height="24" alt="" loading="lazy"> Caretaker belt</span> holding <span class="chip"><img class="spr" src="img/items/mop.png" width="24" height="24" alt="" loading="lazy"> Mop</span> <span class="chip"><img class="spr" src="img/items/bucket.png" width="24" height="24" alt="" loading="lazy"> Bucket (empty)</span> <span class="chip"><img class="spr" src="img/items/bulbbox.png" width="24" height="24" alt="" loading="lazy"> Box of lightbulbs</span> <span class="chip"><img class="spr" src="img/items/wetsign.png" width="24" height="24" alt="" loading="lazy"> Wet floor sign</span> <span class="chip"><img class="spr" src="img/items/wetsign.png" width="24" height="24" alt="" loading="lazy"> Wet floor sign</span></li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/squeegee.png" width="24" height="24" alt="" loading="lazy"> Squeegee</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/workboots.png" width="24" height="24" alt="" loading="lazy"> Work boots</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/flashlight.png" width="24" height="24" alt="" loading="lazy"> Flashlight</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: maintenance. Starts in the <b>Caretaker's Store</b>. Their ID card opens the <b>Caretaker's Store</b> (maintenance), the <b>EVA Airlock 2</b> (maintenance), the crawlways and every public room.</p>
+<h3>What you do</h3><ul>
+<li>Mop puddles (fill the bucket at a sink first); the tools hang on the Caretaker belt.</li>
+<li>Put a wet floor sign where a puddle waits (stations with gravity only: nobody slips on weightless Heron).</li>
+<li>Replace the bulbs that burn out in the rooms' lamps.</li>
+<li>Clear the waste line's clogged pipes with the plunger.</li>
+<li>Use the crawlways to move around.</li>
+<li>On Cairn: empty the boot mats at the Windlocks, mop the puddles of tracked-in snow and shovel the drifts off the yard's sled lane so the sled can pass.</li>
+<li><b>Twice as fast</b> at: fill a bucket, mop a puddle and replace a lightbulb.</li>
+</ul>
+<h3>Works with</h3><p>The Station Engineer (leaks, cracked walls), the Storekeeper (the sled lane) and everyone who slips.</p>
+<h3>Tips</h3><ul>
+<li>Mopping and bulb work take half the time: do them as you pass.</li>
+<li>A cracked wall that leaks makes a new puddle: tell the engineer.</li>
+</ul>
+<figure class="inline"><a href="img/shots/puddle_mop.png"><img src="img/shots/puddle_mop.png" width="1280" height="720" alt="A crew member mopping a puddle with a wet floor sign." loading="lazy"></a><figcaption>The Caretaker mops a puddle.</figcaption></figure>
+<figure class="inline"><a href="img/shots/disposal_clog.png"><img src="img/shots/disposal_clog.png" width="1280" height="720" alt="A crew member in the hub with a plunger in hand, under a pipe with a brown clog." loading="lazy"></a><figcaption>A clogged pipe hangs from the ceiling; the Caretaker's plunger clears it.</figcaption></figure>
+<figure class="inline"><a href="img/shots/lamps_on.png"><img src="img/shots/lamps_on.png" width="1280" height="720" alt="A lit hub with floor lamps and planters." loading="lazy"></a><figcaption>The hub's floor lamps: each can be switched off, or picked up and carried.</figcaption></figure>
+</section>
+<section class="card job" id="chaplain" aria-labelledby="h-chaplain">
+<h2 id="h-chaplain"><img class="spr jobicon" src="img/jobs/chaplain.png" width="40" height="40" alt="Chaplain icon"> Chaplain <img class="spr crew" src="img/jobs/chaplain-crew.png" width="48" height="80" alt="Chaplain in uniform" loading="lazy"></h2>
+<p>The Chaplain looks after the crew's spirits in the Chapel. A blessing or a service leaves people Comforted, hungry and tired a little more slowly.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span> holding <span class="chip"><img class="spr" src="img/items/hymnal.png" width="24" height="24" alt="" loading="lazy"> Hymnal</span> <span class="chip"><img class="spr" src="img/items/candle.png" width="24" height="24" alt="" loading="lazy"> Candle</span> <span class="chip"><img class="spr" src="img/items/candle.png" width="24" height="24" alt="" loading="lazy"> Candle</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/shoes.png" width="24" height="24" alt="" loading="lazy"> Shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/pen.png" width="24" height="24" alt="" loading="lazy"> Pen</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: none beyond the public rooms. Starts in the <b>Chapel</b>. Their ID card opens every public room.</p>
+<h3>What you do</h3><ul>
+<li>Tap Comfort beside someone, hurt or not, or Pray for yourself: the one blessed is Comforted for a few minutes (longer if they are hurt or down).</li>
+<li>Light the candles on the Chapel's altar, hold the hymnal and tap Conduct a service: everyone in the Chapel is Comforted (longer with two candles lit).</li>
+<li>Sit with the injured while the doctors work, and keep the Chapel open to all.</li>
+</ul>
+<h3>Works with</h3><p>The Medical Doctor (the hurt) and the whole crew.</p>
+<h3>Tips</h3><ul>
+<li>A blessing can be given every 15 seconds, a service every 3 minutes: no need to hurry.</li>
+<li>The Chapel is on Heron beside the hub and on Millrace's Dock.</li>
+</ul>
+<figure class="inline"><a href="img/shots/service_chapel_blessing.png"><img src="img/shots/service_chapel_blessing.png" width="1280" height="720" alt="A Chaplain beside a crew member in a chapel, a golden ring round them." loading="lazy"></a><figcaption>The Chaplain blesses a crew member in the Chapel: a golden ring rises.</figcaption></figure>
+<figure class="inline"><a href="img/shots/service_chapel_service.png"><img src="img/shots/service_chapel_service.png" width="1280" height="720" alt="A chapel with lit candles on the altar and a golden ring over the crew." loading="lazy"></a><figcaption>A service in the Chapel with the candles lit.</figcaption></figure>
+</section>
+<section class="card job" id="crew" aria-labelledby="h-crew">
+<h2 id="h-crew"><img class="spr jobicon" src="img/jobs/crew.png" width="40" height="40" alt="Hand icon"> Hand <img class="spr crew" src="img/jobs/crew-crew.png" width="48" height="80" alt="Hand in uniform" loading="lazy"></h2>
+<p>The Hand is the station's assistant and the job a new player starts as. There is no limit to how many may take it, and no department door opens for the card.</p>
+<h3>You start with</h3><ul class="kit">
+<li><b>In your hands</b>: nothing</li>
+<li><b>Backpack</b>: <span class="chip"><img class="spr" src="img/items/backpack.png" width="24" height="24" alt="" loading="lazy"> Backpack</span></li>
+<li><b>Feet</b>: <span class="chip"><img class="spr" src="img/items/shoes.png" width="24" height="24" alt="" loading="lazy"> Shoes</span> on a station with gravity (Millrace, Cairn); bare feet or socks on weightless Heron.</li>
+<li><b>Pockets</b>: <span class="chip"><img class="spr" src="img/items/flashlight.png" width="24" height="24" alt="" loading="lazy"> Flashlight</span></li>
+</ul>
+<h3>Access</h3>
+<p>Card access: bar. Starts in the <b>Crew Quarters</b>. Their ID card opens every public room.</p>
+<h3>What you do</h3><ul>
+<li>Help whichever department is short of hands: carry crates for Stores, hold the bucket for the Caretaker, bring the hurt to the Infirmary.</li>
+<li>Serve yourself and others from the counter, and sit at the bar.</li>
+<li>Learn the station by trying every room the card opens: the hall, the canteen's counter, the bar, the restrooms, the chapel and the arrivals.</li>
+<li>Ask the Registrar for a trade when you know what you want to do.</li>
+<li>Train in a department: the Registrar can promote you to its Cadet, who does the department's work a little slower than its expert and wears a stripe in its colour.</li>
+</ul>
+<h3>Works with</h3><p>Every department, and the Registrar, who can change the card.</p>
+<h3>Tips</h3><ul>
+<li>Nobody needs a job to be useful: ask on the radio what is needed.</li>
+<li>Your flashlight is in a pocket: tap it to light dark tunnels.</li>
+</ul>
+<figure class="inline"><a href="img/shots/crew_member.png"><img src="img/shots/crew_member.png" width="1280" height="720" alt="A crew member in a grey jumpsuit standing in the hub." loading="lazy"></a><figcaption>A Hand in the plain grey jumpsuit.</figcaption></figure>
+</section>
+<p>The public rooms, which every ID card opens, are: Central Hub, Observation Bay, North Transit Tube, East Transit Tube, South Transit Tube, West Transit Tube, Science Transit Tube, Watch Transit Tube, Power Transit Tube, Quarters Transit Tube, Infirmary Reception, Advocate's Chambers, Stores Entrance, Main Airlock and Docking Port, Engineering Hall, Crew Quarters, Restroom, Library, Chapel, Crew-Transfer Shuttle.</p>
+</main>
+<footer><div class="foot"><svg class="seal" viewBox="-52 -52 104 104" width="26" height="26" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span>Station Shift 0.102.0 · made from the game's own rules and art on 2026-11-29 · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></span></div></footer>
+</body>
+</html>

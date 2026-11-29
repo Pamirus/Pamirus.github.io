@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · Post Bot</title>
+<meta name="description" content="Post Bot gizlilik politikası ve veri silme talimatları.">
+<link rel="stylesheet" href="stil.css">
+</head>
+<body>
+<main>
+  <header>
+    <a class="marka" href="./">Post Bot</a>
+    <h1>Gizlilik politikası</h1>
+    <p class="soluk">Son güncelleme: 29 Kasım 2026</p>
+  </header>
+
+  <p>Bu sayfa, Post Bot'un işletmelerden aldığı verileri neden ve nasıl kullandığını anlatır. Post Bot yalnız hizmet verdiği işletmelerin kayıtlı WhatsApp numaralarından gelen mesajları işler; diğer numaralardan gelen mesajlar işlenmez.</p>
+
+  <h2>Hangi verileri alıyoruz</h2>
+  <ul>
+    <li>İşletmenin WhatsApp numarası ile gönderdiği yazılı mesajlar ve fotoğraflar.</li>
+    <li>Hazırlanan gönderi görselleri ve metni.</li>
+    <li>Onay kaydı: gönderinin hangi mesajla onaylandığı ve paylaşılan dosyaların özeti.</li>
+    <li>Otomatik paylaşım açıksa işletmenin Instagram hesap kimliği ve Meta'nın verdiği erişim anahtarı.</li>
+  </ul>
+
+  <h2>Neden kullanıyoruz</h2>
+  <p>Bu veriler yalnız işletmenin istediği Instagram gönderisini hazırlamak, işletmeye önizlemesini göstermek ve işletme onaylayınca paylaşmak için kullanılır. Verileri satmıyoruz, reklam için kullanmıyoruz.</p>
+
+  <h2>Kimlerle paylaşılıyor</h2>
+  <ul>
+    <li><strong>Meta (WhatsApp ve Instagram):</strong> mesajlaşma ve paylaşım bu hizmetler üzerinden yapılır.</li>
+    <li><strong>Anthropic (Claude API):</strong> mesajlar ve fotoğraflar, ilan bilgilerini çıkarmak ve fotoğrafları seçmek için Anthropic'in yapay zekâ hizmetine gönderilir. Anthropic'in ticari koşullarına göre API üzerinden gönderilen veriler model eğitiminde kullanılmaz.</li>
+    <li><strong>Cloudflare:</strong> Meta'dan gelen bildirimler sunucumuza Cloudflare bağlantısı üzerinden ulaşır.</li>
+  </ul>
+
+  <h2>Fotoğraflardaki kişiler</h2>
+  <p>İnsan, insan yansıması ya da araç plakası görünen fotoğraflar gönderiye konmamak üzere ayıklanır. Gözden kaçan olursa işletme önizlemede görüp çıkartabilir; gönderi onaysız paylaşılmaz. Bu fotoğraflar seçim sırasında yapay zekâ hizmetine gönderilir.</p>
+
+  <h2>Saklama</h2>
+  <p>Veriler, hizmetin işletmecisinin bilgisayarında ya da sunucusunda, işletmeye hizmet verildiği sürece saklanır. İşletme isterse ya da hizmet sona ererse en geç 30 gün içinde silinir. Instagram'da paylaşılan gönderiler işletmenin kendi hesabındadır ve işletme tarafından yönetilir.</p>
+
+  <h2 id="veri-silme">Veri silme</h2>
+  <p>Verilerinizin silinmesini istiyorsanız:</p>
+  <ol>
+    <li><a href="https://github.com/Pamirus/post-bot/issues">github.com/Pamirus/post-bot/issues</a> adresinden ya da hizmeti aldığınız kişiye WhatsApp'tan "verilerimi silin" yazın. Talepte kişisel bilgi paylaşmanız gerekmez; sizinle iletişime geçeriz.</li>
+    <li>Mesajlarınız, fotoğraflarınız, hazırlanan gönderiler ve erişim anahtarınız en geç 30 gün içinde silinir.</li>
+    <li>Instagram erişimini kendiniz de kaldırabilirsiniz: Instagram'da <em>Ayarlar → Uygulamalar ve web siteleri</em> bölümünden Post Bot'u kaldırın.</li>
+  </ol>
+
+  <h2>Haklarınız</h2>
+  <p>Hakkınızda hangi verilerin tutulduğunu öğrenmek, düzeltilmesini ya da silinmesini istemek için bize yazabilirsiniz.</p>
+
+  <section class="en" lang="en">
+    <h2>Summary in English</h2>
+    <p>Post Bot processes WhatsApp messages and photos only from registered business numbers, solely to draft an Instagram post, show the business a preview, and publish it to the business's own Instagram account after explicit approval. Data is shared only with Meta (WhatsApp, Instagram), Anthropic (Claude API, used to read the details and choose photos) and Cloudflare (network transport). We do not sell data or use it for advertising.</p>
+    <p><strong>Data deletion:</strong> request deletion at <a href="https://github.com/Pamirus/post-bot/issues">github.com/Pamirus/post-bot/issues</a> or by WhatsApp; messages, photos, drafts and access tokens are deleted within 30 days. You can also remove Post Bot from Instagram under Settings → Apps and websites.</p>
+  </section>
+
+  <footer>
+    <a href="./">Ana sayfa</a>
+    <a href="#veri-silme">Veri silme</a>
+  </footer>
+</main>
+</body>
+</html>
