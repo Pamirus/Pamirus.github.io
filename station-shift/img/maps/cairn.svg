@@ -226,61 +226,61 @@
 <g transform="translate(24 1440)">
 <g transform="scale(20)">
 <g shape-rendering="crispEdges">
-<path fill="#7d8aa0" d="M12 1h47v1h-47zM12 2h1v23h-1zM58 2h1v23h-1zM14 3h43v1h-43zM14 4h1v9h-1zM24 4h1v8h-1zM36 4h1v8h-1zM45 4h1v8h-1zM52 4h1v3h-1zM56 4h1v9h-1zM52 8h1v4h-1zM15 11h4v1h-4zM20 11h4v1h-4zM25 11h7v1h-7zM33 11h3v1h-3zM37 11h2v1h-2zM40 11h5v1h-5zM46 11h2v1h-2zM49 11h3v1h-3zM53 11h3v1h-3zM14 14h1v9h-1zM56 14h1v9h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h5v1h-5zM25 15h8v1h-8zM34 15h6v1h-6zM41 15h5v1h-5zM47 15h9v1h-9zM20 16h1v1h-1zM30 16h1v7h-1zM37 16h1v7h-1zM44 16h1v7h-1zM49 16h1v3h-1zM20 18h1v5h-1zM49 20h1v3h-1zM15 22h5v1h-5zM21 22h9v1h-9zM31 22h6v1h-6zM38 22h6v1h-6zM45 22h4v1h-4zM50 22h6v1h-6zM13 24h45v1h-45z"/>
-<path fill="#2e2520" d="M13 2h45v1h-45zM13 3h1v21h-1zM57 3h1v21h-1zM14 23h43v1h-43z"/>
-<path fill="#52417c" d="M15 4h9v7h-9zM25 4h11v7h-11zM37 4h8v7h-8z"/>
-<path fill="#757e87" d="M46 4h6v7h-6zM53 4h3v7h-3z"/>
+<path fill="#7d8aa0" d="M12 1h47v1h-47zM12 2h1v23h-1zM58 2h1v23h-1zM14 3h22v1h-22zM37 3h20v1h-20zM14 4h1v9h-1zM25 4h1v8h-1zM35 4h1v8h-1zM37 4h1v8h-1zM44 4h1v8h-1zM52 4h1v3h-1zM56 4h1v9h-1zM52 8h1v4h-1zM15 11h4v1h-4zM20 11h5v1h-5zM26 11h4v1h-4zM31 11h4v1h-4zM38 11h2v1h-2zM41 11h3v1h-3zM45 11h3v1h-3zM49 11h3v1h-3zM53 11h3v1h-3zM14 14h1v9h-1zM56 14h1v9h-1zM15 15h1v1h-1zM17 15h1v1h-1zM19 15h5v1h-5zM25 15h8v1h-8zM34 15h6v1h-6zM41 15h5v1h-5zM47 15h9v1h-9zM20 16h1v1h-1zM30 16h1v7h-1zM37 16h1v7h-1zM44 16h1v7h-1zM50 16h1v3h-1zM20 18h1v5h-1zM50 20h1v3h-1zM15 22h5v1h-5zM21 22h9v1h-9zM31 22h6v1h-6zM38 22h6v1h-6zM45 22h5v1h-5zM51 22h5v1h-5zM13 24h45v1h-45z"/>
+<path fill="#2e2520" d="M13 2h45v1h-45zM13 3h1v21h-1zM36 3h1v8h-1zM57 3h1v21h-1zM14 23h43v1h-43z"/>
+<path fill="#52417c" d="M15 4h10v7h-10zM26 4h9v7h-9zM38 4h6v7h-6z"/>
+<path fill="#757e87" d="M45 4h7v7h-7zM53 4h3v7h-3z"/>
 <path fill="#5d6e86" d="M15 12h41v3h-41zM16 15h1v1h-1z"/>
-<path fill="#22303f" d="M15 16h5v6h-5zM45 16h4v6h-4z"/>
+<path fill="#22303f" d="M15 16h5v6h-5zM45 16h5v6h-5z"/>
 <path fill="#716b37" d="M21 16h9v6h-9z"/>
 <path fill="#745434" d="M31 16h6v6h-6zM38 16h6v6h-6z"/>
-<path fill="#2c664a" d="M50 16h6v6h-6z"/>
+<path fill="#2c664a" d="M51 16h5v6h-5z"/>
 </g>
-<path fill="#7fc4ea" d="M15.18 11.18h.64v.64h-.64zM16.18 11.18h.64v.64h-.64zM20.18 11.18h.64v.64h-.64zM21.18 11.18h.64v.64h-.64zM22.18 11.18h.64v.64h-.64zM23.18 11.18h.64v.64h-.64zM26.18 11.18h.64v.64h-.64zM27.18 11.18h.64v.64h-.64zM28.18 11.18h.64v.64h-.64zM29.18 11.18h.64v.64h-.64zM33.18 11.18h.64v.64h-.64zM34.18 11.18h.64v.64h-.64zM38.18 11.18h.64v.64h-.64zM40.18 11.18h.64v.64h-.64zM41.18 11.18h.64v.64h-.64zM42.18 11.18h.64v.64h-.64zM15.18 15.18h.64v.64h-.64zM19.18 15.18h.64v.64h-.64zM21.18 15.18h.64v.64h-.64zM22.18 15.18h.64v.64h-.64zM23.18 15.18h.64v.64h-.64zM25.18 15.18h.64v.64h-.64zM26.18 15.18h.64v.64h-.64zM27.18 15.18h.64v.64h-.64zM28.18 15.18h.64v.64h-.64zM29.18 15.18h.64v.64h-.64zM31.18 15.18h.64v.64h-.64zM32.18 15.18h.64v.64h-.64zM34.18 15.18h.64v.64h-.64zM35.18 15.18h.64v.64h-.64zM36.18 15.18h.64v.64h-.64zM45.18 15.18h.64v.64h-.64z"/>
-<path fill="#b9cbdc" stroke="#0b111b" stroke-width=".1" d="M52.05 7.05h.9v.9h-.9zM32.05 11.05h.9v.9h-.9zM39.05 11.05h.9v.9h-.9zM48.05 11.05h.9v.9h-.9zM46.05 15.05h.9v.9h-.9zM49.05 19.05h.9v.9h-.9z"/>
+<path fill="#7fc4ea" d="M15.18 11.18h.64v.64h-.64zM16.18 11.18h.64v.64h-.64zM20.18 11.18h.64v.64h-.64zM21.18 11.18h.64v.64h-.64zM22.18 11.18h.64v.64h-.64zM24.18 11.18h.64v.64h-.64zM27.18 11.18h.64v.64h-.64zM31.18 11.18h.64v.64h-.64zM34.18 11.18h.64v.64h-.64zM39.18 11.18h.64v.64h-.64zM41.18 11.18h.64v.64h-.64zM42.18 11.18h.64v.64h-.64zM15.18 15.18h.64v.64h-.64zM19.18 15.18h.64v.64h-.64zM21.18 15.18h.64v.64h-.64zM22.18 15.18h.64v.64h-.64zM23.18 15.18h.64v.64h-.64zM25.18 15.18h.64v.64h-.64zM26.18 15.18h.64v.64h-.64zM27.18 15.18h.64v.64h-.64zM28.18 15.18h.64v.64h-.64zM29.18 15.18h.64v.64h-.64zM31.18 15.18h.64v.64h-.64zM32.18 15.18h.64v.64h-.64zM34.18 15.18h.64v.64h-.64zM35.18 15.18h.64v.64h-.64zM36.18 15.18h.64v.64h-.64zM45.18 15.18h.64v.64h-.64zM49.18 15.18h.64v.64h-.64z"/>
+<path fill="#b9cbdc" stroke="#0b111b" stroke-width=".1" d="M52.05 7.05h.9v.9h-.9zM30.05 11.05h.9v.9h-.9zM40.05 11.05h.9v.9h-.9zM48.05 11.05h.9v.9h-.9zM46.05 15.05h.9v.9h-.9zM50.05 19.05h.9v.9h-.9z"/>
 <path fill="#9a5ad8" stroke="#0b111b" stroke-width=".1" d="M19.05 11.05h.9v.9h-.9z"/>
-<path fill="url(#caution)" stroke="#0b111b" stroke-width=".1" d="M14.05 13.05h.9v.9h-.9zM56.05 13.05h.9v.9h-.9zM18.05 15.05h.9v.9h-.9z"/>
+<path fill="url(#caution)" stroke="#0b111b" stroke-width=".1" d="M36.05 11.05h.9v.9h-.9zM14.05 13.05h.9v.9h-.9zM56.05 13.05h.9v.9h-.9zM18.05 15.05h.9v.9h-.9z"/>
 <path fill="#e8c32a" stroke="#0b111b" stroke-width=".1" d="M24.05 15.05h.9v.9h-.9zM20.05 17.05h.9v.9h-.9z"/>
 <path fill="#f08a24" stroke="#0b111b" stroke-width=".1" d="M33.05 15.05h.9v.9h-.9zM40.05 15.05h.9v.9h-.9z"/>
 </g>
 <g font-weight="600" text-anchor="middle" fill="#f4f7fb" stroke="#0b111b" stroke-linejoin="round" paint-order="stroke">
 <text x="700.0" y="475.2" font-size="15.0" stroke-width="4.5">Ice Crawlways</text>
 <text font-size="15.0" stroke-width="4.5"><title>Ice Hall</title><tspan x="710.0" y="277.0">Ice</tspan><tspan x="710.0" y="293.5">Hall</tspan></text>
-<text x="390.0" y="155.2" font-size="15.0" stroke-width="4.5">Core Lab</text>
+<text x="400.0" y="155.2" font-size="15.0" stroke-width="4.5">Core Lab</text>
 <text x="610.0" y="155.2" font-size="15.0" stroke-width="4.5">Core Library</text>
 <text x="820.0" y="155.2" font-size="15.0" stroke-width="4.5">Cold Vault</text>
-<text x="980.0" y="155.2" font-size="15.0" stroke-width="4.5">Cold Cellar</text>
+<text x="970.0" y="155.2" font-size="15.0" stroke-width="4.5">Cold Cellar</text>
 <text x="350.0" y="375.2" font-size="15.0" stroke-width="4.5">Refinery</text>
 <text font-size="15.0" stroke-width="4.5"><title>Drill Dock</title><tspan x="510.0" y="377.0">Drill</tspan><tspan x="510.0" y="393.5">Dock</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Geothermal Tap</title><tspan x="680.0" y="397.0">Geothermal</tspan><tspan x="680.0" y="413.5">Tap</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Fuel Store</title><tspan x="820.0" y="377.0">Fuel</tspan><tspan x="820.0" y="393.5">Store</tspan></text>
-<text font-size="12.0" stroke-width="3.6"><title>Vault Antechamber</title><tspan x="940.0" y="377.6">Vault</tspan><tspan x="940.0" y="390.8">Antechamber</tspan></text>
-<text font-size="15.0" stroke-width="4.5"><title>Seed Vault</title><tspan x="1060.0" y="377.0">Seed</tspan><tspan x="1060.0" y="393.5">Vault</tspan></text>
+<text font-size="15.0" stroke-width="4.5"><title>Vault Antechamber</title><tspan x="950.0" y="377.0">Vault</tspan><tspan x="950.0" y="393.5">Antechamber</tspan></text>
+<text font-size="15.0" stroke-width="4.5"><title>Seed Vault</title><tspan x="1070.0" y="377.0">Seed</tspan><tspan x="1070.0" y="393.5">Vault</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Cold Store</title><tspan x="1090.0" y="137.0">Cold</tspan><tspan x="1090.0" y="153.5">Store</tspan></text>
 </g>
 <g class="sign"><title>Core-Lab</title><rect x="340" y="225" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="360" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Core-Lab</text></g>
-<g class="sign"><title>Stairs up: Surface</title><rect x="480" y="225" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="500" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Stairs up: Surface</text></g>
-<g class="sign"><title>Cores are the record</title><rect x="600" y="225" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="620" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Cores are the record</text></g>
-<g class="sign"><title>Cold-Vault</title><rect x="700" y="225" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="730" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">Cold-Vault</text></g>
+<g class="sign"><title>Stairs up: Surface</title><rect x="500" y="225" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="520" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Stairs up: Surface</text></g>
+<g class="sign"><title>Cores are the record</title><rect x="560" y="225" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="580" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Cores are the record</text></g>
+<g class="sign"><title>Cold-Vault</title><rect x="740" y="225" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="760" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Cold-Vault</text></g>
 <g class="sign"><title>Lift: every deck</title><rect x="860" y="225" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="880" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Lift: every deck</text></g>
 <g class="sign"><title>Cold-Cellar</title><rect x="900" y="225" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="930" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">Cold-Cellar</text></g>
 <g class="sign"><title>Stairs up: Surface</title><rect x="1040" y="225" width="100" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="1090" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="97" lengthAdjust="spacingAndGlyphs">Stairs up: Surface</text></g>
-<g class="sign"><title>Keep shut</title><rect x="940" y="305" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="970" y="312" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">Keep shut</text></g>
-<g class="sign"><title>Air is dry</title><rect x="1000" y="305" width="100" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="1050" y="312" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="97" lengthAdjust="spacingAndGlyphs">Air is dry</text></g>
+<g class="sign"><title>Keep shut</title><rect x="940" y="305" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="960" y="312" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Keep shut</text></g>
+<g class="sign"><title>Air is dry</title><rect x="1000" y="305" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="1030" y="312" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">Air is dry</text></g>
 <rect x="727" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="307" y="247" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="307" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
-<rect x="507" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
-<rect x="747" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
-<rect x="927" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
+<rect x="527" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
+<rect x="767" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
+<rect x="907" y="47" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="307" y="467" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="427" y="467" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="627" y="467" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="767" y="467" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="907" y="467" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
-<rect x="1007" y="467" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
+<rect x="1027" y="467" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="701.5" y="365.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="710.0" y="372.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
-<rect x="1021.5" y="85.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1030.0" y="92.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
+<rect x="981.5" y="85.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="990.0" y="92.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
 <g transform="translate(542.0 282.0)"><rect width="16" height="16" rx="3" fill="#e6c45c" stroke="#0b111b"/><path d="M3 13h4v-4h4v-4h3" fill="none" stroke="#0b111b" stroke-width="1.9"/></g>
 <text x="563.0" y="293.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#e6c45c" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Stairs S0, up to Surface</text>
 <g transform="translate(1022.0 282.0)"><rect width="16" height="16" rx="3" fill="#e6c45c" stroke="#0b111b"/><path d="M3 13h4v-4h4v-4h3" fill="none" stroke="#0b111b" stroke-width="1.9"/></g>
