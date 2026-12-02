@@ -327,7 +327,7 @@
 <figure class="inline"><a href="img/shots/camera_picture.png"><img src="img/shots/camera_picture.png" width="1280" height="720" alt="A room seen from a camera with blue rings round two crew members." loading="lazy"></a><figcaption>A camera's picture: rings mark the crew it sees.</figcaption></figure>
 <h2 id="traces">Traces and the match list</h2>
 <p>Harm and forcing leave traces nobody can see: a baton hit leaves blood, a taser a fibre from its tether, pepper spray a residue, cuffing, a cut cable, a broken thing, a locked closet's contents taken or a forged paper a fingerprint (gloves leave none), a forced door a fibre. Each trace carries who left it and fades in about four minutes (a residue after 150 seconds); a mop's stroke, the Caretaker's wipe or three people standing about it clears it.</p>
-<p>The forensic scanner (one in the armory closet of the Watch Office) lifts the traces round a tile and prints a Trace slip: what, where, how old and a pattern code. A slip never names anyone. Take it to a Watch Office's console.</p>
+<p>The forensic scanner (one in the Watch Office) lifts the traces round a tile and prints a Trace slip: what, where, how old and a pattern code. A slip never names anyone. Take it to a Watch Office's console.</p>
 <p>The Watch takes prints (a job of 8 seconds) from someone cuffed, down or who tapped Offer my prints (it holds for 60 seconds): a Print card with their four codes and their name. At the Records console enter the slip and the card, Run the match, and print the Match slip: match (with the card's name) or no match. A match is one kind of evidence; a hearing for a serious offence (Class 3) needs two kinds, such as a trace and a camera line.</p>
 <p>The Advocate asks for the log and the slips: hold a petition and the other paper and tap Clip the other paper to this one; whoever reads the petition reads them too.</p>
 <figure class="inline"><a href="img/shots/forensic_scene.png"><img src="img/shots/forensic_scene.png" width="1280" height="720" alt="A Watch Officer holding a scanner in a small office with a yellow hint and a Scan here button." loading="lazy"></a><figcaption>The Watch Officer with the forensic scanner in hand at the scene: the hint and the Scan here button.</figcaption></figure>
@@ -335,6 +335,11 @@
 <figure class="inline"><a href="img/shots/forensic_records.png"><img src="img/shots/forensic_records.png" width="1280" height="720" alt="A list of entered traces, two Print cards and lines that say matches or no match." loading="lazy"></a><figcaption>The Records console at the Watch Office: traces and Print cards entered, and the match lines.</figcaption></figure>
 <figure class="inline"><a href="img/shots/forensic_camera_log.png"><img src="img/shots/forensic_camera_log.png" width="1280" height="720" alt="A list with a line that names a person in a jumpsuit at the Bridge a moment ago." loading="lazy"></a><figcaption>A camera's last 90 seconds, read at the console: a person in a jumpsuit at a place, some time ago.</figcaption></figure>
 <figure class="inline"><a href="img/shots/forensic_scanner_sprite.png"><img src="img/shots/forensic_scanner_sprite.png" width="1280" height="720" alt="A slate-blue handheld with a violet lens and a green screen." loading="lazy"></a><figcaption>The forensic scanner's own picture, enlarged.</figcaption></figure>
+<h2 id="marks">Prints, fibres and blood</h2>
+<p>Hands leave marks on what they handle: an item picked up, used or put down, a door opened by hand, a console or device used, a rack or closet taken from. A bare hand leaves its fingerprint; gloves leave no print but the fibres of their kind, and so does a sealed suit. Each thing keeps its last 4 marks, and an item's marks go with it from hand to hand.</p>
+<p>Somebody with 20 or more brute damage bleeds: they drip blood on the floor they cross and leave it on what they touch, and their hands stay bloody for a while after. A mop or the cleaner spray takes the blood off the floor; washing at a basin takes it off the hands.</p>
+<p>Each person has a print code and a blood code for the shift, never their name. The forensic scanner reads the marks on a thing or a tile within reach (2 seconds) and tells its user alone, with the age of each in minutes.</p>
+<p>The ID card registration holds every card holder's codes: at the Watch Office's console the Records page matches the codes you read to the names on the cards. A person with no card stays unknown.</p>
 <h2>Hacking doors</h2>
 <p>A door has no bolt button. Behind its maintenance panel are 5 wires, each a different colour; bolting a door, testing its light or opening it without a card is done by working on them. Stand next to the door, hold a <b>screwdriver</b> and tap <i>Open panel</i> (<i>Close panel</i> to shut it again); it takes 2 s, 1 s for a Station Engineer, and no access is needed. An open panel shows on the door. Then tap <i>Door wires</i> to list the wires by colour, each with what it does and whether it is cut, and tap a wire to use the tool in your active hand on it, at once.</p>
 <ul><li><b>Wirecutters</b> cut an intact wire.</li><li>A <b>cable coil</b> mends a cut one.</li><li>A <b>multitool</b> pulses an intact wire; it does something to bolts, bolt light and opening only.</li></ul>
@@ -419,6 +424,7 @@
 <tr><td>Emergency cell</td><td>6 points</td></tr>
 <tr><td>Foam canister</td><td>8 points</td></tr>
 <tr><td>Parka</td><td>6 points</td></tr>
+<tr><td>Forensic scanner</td><td>8 points</td></tr>
 </table>
 <h2>Work that takes time</h2>
 <p>Stand still until the bar is full: a step, switching hands or using the belt stops the work.</p>
@@ -569,10 +575,11 @@
 <tr><td>Lay plating on a catwalk</td><td>3 s</td><td>—</td></tr>
 <tr><td>Lift plating back to a catwalk</td><td>3 s</td><td>—</td></tr>
 <tr><td>Take a catwalk apart</td><td>3 s</td><td>—</td></tr>
+<tr><td>Scan a thing for prints, fibres and blood</td><td>2 s</td><td>—</td></tr>
 </table>
 <h2>Lost connection</h2>
 <p>If the app drops out (a call, the phone locked), your body sleeps where it stood for 3 minutes. Open the app again and you are back in it.</p>
 </main>
-<footer><div class="foot"><svg class="seal" viewBox="-52 -52 104 104" width="26" height="26" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span>Station Shift 0.110.0 · made from the game's own rules and art on 2026-12-01 · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></span></div></footer>
+<footer><div class="foot"><svg class="seal" viewBox="-52 -52 104 104" width="26" height="26" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span>Station Shift 0.111.0 · made from the game's own rules and art on 2026-12-02 · <a href="support.html">Support</a> · <a href="privacy.html">Privacy</a></span></div></footer>
 </body>
 </html>
