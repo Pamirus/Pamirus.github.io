@@ -10,7 +10,7 @@
 <rect x="24" y="84" width="8" height="52" fill="#f2a33a"/>
 <text x="46" y="112" font-size="24" font-weight="700" fill="#e8edf4">Main</text>
 <text x="46" y="129" font-size="12" font-weight="700" fill="#f2a33a" letter-spacing="1">DECK 1</text>
-<text x="1492" y="118" font-size="14" fill="#a6b3c4" text-anchor="end">The open deck in the wind: command, science, the watch, the living rooms, medical, food, stores and engineering; two Windlocks onto the open deck, the gangways and the floes</text>
+<text x="1492" y="118" font-size="14" fill="#a6b3c4" text-anchor="end">The open deck in the wind: command, science, the watch, the living rooms, medical, food, stores and engineering; two Windlocks onto the open deck over the sea</text>
 <rect x="24" y="136" width="1480" height="1120" fill="#0d3340"/>
 <g transform="translate(24 136)">
 <g transform="scale(20)">
@@ -154,7 +154,7 @@
 <rect x="601.5" y="325.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="610.0" y="332.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
 <rect x="541.5" y="265.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="550.0" y="272.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
 <rect x="361.6" y="65.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="370.0" y="72.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
-<rect x="723.7" y="105.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="730.0" y="112.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
+<rect x="663.7" y="165.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="670.0" y="172.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
 <rect x="781.5" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="790.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
 <rect x="781.5" y="825.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="790.0" y="832.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
 <rect x="441.6" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="450.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
