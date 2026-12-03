@@ -175,7 +175,6 @@
 <rect x="961.5" y="625.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="970.0" y="632.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRW</text>
 <rect x="721.5" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="730.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PWR</text>
 <rect x="221.6" y="865.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="230.0" y="872.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ATM</text>
-<rect x="641.5" y="385.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="392.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
 <rect x="541.5" y="265.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="550.0" y="272.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
 <rect x="321.6" y="65.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="330.0" y="72.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
 <rect x="663.7" y="165.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="670.0" y="172.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
@@ -192,6 +191,7 @@
 <rect x="601.5" y="905.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="610.0" y="912.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
 <rect x="641.5" y="865.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="872.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
 <rect x="641.5" y="845.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="852.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
+<rect x="641.5" y="385.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="392.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
 <rect x="561.5" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="570.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
 <rect x="601.5" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="610.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
 <rect x="681.5" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="690.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
@@ -353,50 +353,50 @@
 <text x="454.8" y="2018.0" font-size="12" fill="#a6b3c4">Power monitor</text>
 <rect x="563.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="571.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ATM</text>
 <text x="590.6" y="2018.0" font-size="12" fill="#a6b3c4">Atmos console</text>
-<rect x="698.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="707.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
-<text x="726.4" y="2018.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
-<rect x="854.5" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="863.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
-<text x="882.0" y="2018.0" font-size="12" fill="#a6b3c4">Job board</text>
-<rect x="963.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="972.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
-<text x="991.4" y="2018.0" font-size="12" fill="#a6b3c4">Tactical table</text>
-<rect x="1108.5" y="2009.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1114.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
-<text x="1133.8" y="2018.0" font-size="12" fill="#a6b3c4">ID console</text>
-<rect x="1222.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1230.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEN</text>
-<text x="1249.8" y="2018.0" font-size="12" fill="#a6b3c4">Generator</text>
-<rect x="26.6" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
-<text x="54.0" y="2042.0" font-size="12" fill="#a6b3c4">Geothermal wellhead</text>
-<rect x="201.9" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="210.4" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TNK</text>
-<text x="229.4" y="2042.0" font-size="12" fill="#a6b3c4">Fuel tank</text>
-<rect x="311.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="319.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
-<text x="338.8" y="2042.0" font-size="12" fill="#a6b3c4">Scrap press</text>
-<rect x="433.9" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="442.4" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
-<text x="461.4" y="2042.0" font-size="12" fill="#a6b3c4">Hull survey board</text>
-<rect x="596.1" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="604.6" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">LDG</text>
-<text x="623.6" y="2042.0" font-size="12" fill="#a6b3c4">Cold-chain ledger</text>
-<rect x="758.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="766.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
-<text x="785.8" y="2042.0" font-size="12" fill="#a6b3c4">Thermometer board</text>
-<rect x="920.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="929.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
-<text x="948.0" y="2042.0" font-size="12" fill="#a6b3c4">Waste collector</text>
-<rect x="1069.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1078.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
-<text x="1097.0" y="2042.0" font-size="12" fill="#a6b3c4">Recycler</text>
-<rect x="1172.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1180.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
-<text x="1199.8" y="2042.0" font-size="12" fill="#a6b3c4">Array console</text>
-<rect x="1308.1" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1316.6" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
-<text x="1335.6" y="2042.0" font-size="12" fill="#a6b3c4">Battery console</text>
-<rect x="26.6" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
-<text x="54.0" y="2066.0" font-size="12" fill="#a6b3c4">Inverter console</text>
-<rect x="182.2" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="190.6" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
-<text x="209.6" y="2066.0" font-size="12" fill="#a6b3c4">Transformer</text>
-<rect x="304.8" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="313.2" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
-<text x="332.2" y="2066.0" font-size="12" fill="#a6b3c4">Switchgear</text>
-<rect x="420.8" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="429.2" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
-<text x="448.2" y="2066.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
-<rect x="549.9" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="558.4" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
-<text x="577.4" y="2066.0" font-size="12" fill="#a6b3c4">Charge controller</text>
-<rect x="712.1" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="720.6" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
-<text x="739.6" y="2066.0" font-size="12" fill="#a6b3c4">Battery cell</text>
-<rect x="841.3" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="849.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
-<text x="868.8" y="2066.0" font-size="12" fill="#a6b3c4">Inverter module</text>
-<rect x="990.3" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="998.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
-<text x="1017.8" y="2066.0" font-size="12" fill="#a6b3c4">Breaker</text>
+<rect x="698.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="707.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
+<text x="726.4" y="2018.0" font-size="12" fill="#a6b3c4">Job board</text>
+<rect x="808.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="816.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
+<text x="835.8" y="2018.0" font-size="12" fill="#a6b3c4">Tactical table</text>
+<rect x="952.9" y="2009.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="959.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
+<text x="978.2" y="2018.0" font-size="12" fill="#a6b3c4">ID console</text>
+<rect x="1066.7" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1075.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEN</text>
+<text x="1094.2" y="2018.0" font-size="12" fill="#a6b3c4">Generator</text>
+<rect x="1176.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1184.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
+<text x="1203.6" y="2018.0" font-size="12" fill="#a6b3c4">Geothermal wellhead</text>
+<rect x="1351.5" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1360.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TNK</text>
+<text x="1379.0" y="2018.0" font-size="12" fill="#a6b3c4">Fuel tank</text>
+<rect x="26.6" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
+<text x="54.0" y="2042.0" font-size="12" fill="#a6b3c4">Scrap press</text>
+<rect x="149.2" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="157.6" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
+<text x="176.6" y="2042.0" font-size="12" fill="#a6b3c4">Hull survey board</text>
+<rect x="311.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="319.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">LDG</text>
+<text x="338.8" y="2042.0" font-size="12" fill="#a6b3c4">Cold-chain ledger</text>
+<rect x="473.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="482.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
+<text x="501.0" y="2042.0" font-size="12" fill="#a6b3c4">Thermometer board</text>
+<rect x="635.7" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="644.2" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
+<text x="663.2" y="2042.0" font-size="12" fill="#a6b3c4">Waste collector</text>
+<rect x="784.7" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="793.2" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
+<text x="812.2" y="2042.0" font-size="12" fill="#a6b3c4">Recycler</text>
+<rect x="887.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="896.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
+<text x="915.0" y="2042.0" font-size="12" fill="#a6b3c4">Array console</text>
+<rect x="1023.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1031.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
+<text x="1050.8" y="2042.0" font-size="12" fill="#a6b3c4">Battery console</text>
+<rect x="1172.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1180.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
+<text x="1199.8" y="2042.0" font-size="12" fill="#a6b3c4">Inverter console</text>
+<rect x="1327.9" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1336.4" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
+<text x="1355.4" y="2042.0" font-size="12" fill="#a6b3c4">Transformer</text>
+<rect x="26.6" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
+<text x="54.0" y="2066.0" font-size="12" fill="#a6b3c4">Switchgear</text>
+<rect x="142.6" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="151.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
+<text x="170.0" y="2066.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
+<rect x="271.8" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="280.2" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
+<text x="299.2" y="2066.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
+<rect x="427.3" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="435.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
+<text x="454.8" y="2066.0" font-size="12" fill="#a6b3c4">Charge controller</text>
+<rect x="589.5" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="598.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
+<text x="617.0" y="2066.0" font-size="12" fill="#a6b3c4">Battery cell</text>
+<rect x="718.8" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="727.2" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
+<text x="746.2" y="2066.0" font-size="12" fill="#a6b3c4">Inverter module</text>
+<rect x="867.8" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="876.2" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
+<text x="895.2" y="2066.0" font-size="12" fill="#a6b3c4">Breaker</text>
 </svg>
