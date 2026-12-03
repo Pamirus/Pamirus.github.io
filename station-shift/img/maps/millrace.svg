@@ -106,7 +106,7 @@
 <rect x="501.6" y="205.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="510.0" y="212.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
 <rect x="641.5" y="185.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="192.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
 <rect x="321.6" y="65.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="330.0" y="72.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
-<rect x="623.7" y="105.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="630.0" y="112.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
+<rect x="683.7" y="165.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="690.0" y="172.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
 <g transform="translate(302.0 202.0)"><rect width="16" height="16" rx="3" fill="#e6c45c" stroke="#0b111b"/><path d="M3 13h4v-4h4v-4h3" fill="none" stroke="#0b111b" stroke-width="1.9"/></g>
 <text x="323.0" y="213.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#e6c45c" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Stairs S0, down to Keel</text>
 <g transform="translate(1202.0 242.0)"><rect width="16" height="16" rx="3" fill="#e6c45c" stroke="#0b111b"/><path d="M3 13h4v-4h4v-4h3" fill="none" stroke="#0b111b" stroke-width="1.9"/></g>
