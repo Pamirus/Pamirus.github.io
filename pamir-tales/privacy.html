@@ -49,7 +49,7 @@
 </ol></details></nav>
 <h2 id="kisaca">Kısaca</h2>
 <ul>
-<li>Pamir Tales'i misafir olarak gezebilir, e-posta ve şifreyle ya da Apple ile giriş yaparak hesap açabilirsin. Apple ile girişte Apple'dan adını ya da e-postanı istemem.</li>
+<li>Pamir Tales'i misafir olarak gezebilir, Apple ya da Google ile giriş yaparak hesap açabilirsin. E-posta ve şifreyle hesap yoktur; şifre tutmam. Apple ile girişte Apple'dan adını ya da e-postanı istemem. Google ise girişte e-postanı, adını ve profil fotoğrafı bağlantını her zaman paylaşır; giriş sistemi bunları saklar, ben kullanmam ve göstermem.</li>
 <li>Eserler mahlasla yayımlanır. Gerçek adını sormam; profil fotoğrafı da yüklenmez, avatarlar uygulamada üretilir.</li>
 <li>Yazarlar, eserlerinin okunmasıyla ilgili toplu sayıları görür. Eserini kimin okuduğunu hiçbir yazar göremez.</li>
 <li>Uygulamada reklam yok, analiz ya da izleme (tracking) aracı yok, çökme raporlama aracı yok. Kimse hakkında profil çıkarmam, verileri reklam için kullanmam, kimseye satmam.</li>
@@ -66,8 +66,9 @@
 <p><strong>Hesap</strong></p>
 <ul>
 <li>Hesap kimliği: giriş sistemimin hesabına verdiği rastgele bir kimlik. Misafir olarak girdiysen bu kimlik anonim bir oturuma bağlıdır; ad ya da e-posta yoktur.</li>
-<li>E-posta adresi: yalnız e-postayla kaydolduysan. Şifreni ben göremem; giriş sistemi onu özetlenmiş (hash) olarak saklar.</li>
 <li>Apple ile girdiysen: Apple'ın bu uygulama için verdiği kimlik. Adını ve e-postanı istemem.</li>
+<li>Google ile girdiysen: Google e-posta adresini, adını ve profil fotoğrafının bağlantısını giriş sistemine her zaman gönderir; giriş sistemi bunları hesabının kaydında saklar. Uygulama bunlardan yalnız hesap kimliğini kullanır; adını, e-postanı ve fotoğrafını ne kullanır ne de kimseye gösterir. Okuyucular yalnız mahlasını görür.</li>
+<li>E-posta ve şifreyle hesap açılmaz; şifre tutulmaz.</li>
 <li>Mahlasın ve seçtiğin avatar. Fotoğraf yüklenmez.</li>
 </ul>
 <p><strong>Yazdıkların ve yaptıkların</strong></p>
@@ -91,7 +92,7 @@
 <p>Bunların dışında bilgi toplamam. Reklam kimliğini, konumunu, rehberini ya da fotoğraflarını istemem.</p>
 <h2 id="verileri-ne-icin-kullaniyorum">3. Verileri ne için kullanıyorum</h2>
 <ul>
-<li>Hesabını açmak ve giriş yapmanı sağlamak.</li>
+<li>Hesabını açmak ve giriş yapmanı sağlamak (Google ile girdiysen yalnız hesap kimliğini kullanırım).</li>
 <li>Eserlerini incelemeye almak, editör düzeltmelerini ve notları iletmek, eserleri yayımlamak.</li>
 <li>"Okumaya devam et" listesini ve yazarların okunma panosundaki toplu sayıları göstermek.</li>
 <li>Raporları ve engellemeleri uygulamak, kuralları ihlal eden içeriği ve hesapları yönetmek.</li>
@@ -116,12 +117,13 @@
 <ul>
 <li><strong>Supabase</strong> (veritabanı, giriş ve sunucu işlevleri): Verileri benim adıma işleyen hizmet sağlayıcı. Sunucular Frankfurt'ta (Almanya). Supabase bu bilgileri kendi amaçları için değil, benim adıma işler. <a href="https://supabase.com/privacy">Supabase gizlilik politikası</a></li>
 <li><strong>Expo</strong> (bildirim iletimi): Bildirim izni verdiysen, bildirim anahtarın ve bildirimin kısa metni Expo'nun bildirim servisine gider; o da bildirimi Apple'a iletir. <a href="https://expo.dev/privacy">Expo gizlilik politikası</a></li>
+<li><strong>Google:</strong> Google ile girdiysen girişi Google doğrular; Google, giriş sırasında e-postanı, adını ve profil fotoğrafı bağlantını giriş sistemine (Supabase) iletir. Bunlar Supabase'de hesap kaydında durur (yukarıda 2. bölüm). <a href="https://policies.google.com/privacy">Google gizlilik politikası</a></li>
 <li><strong>Apple:</strong> Apple ile girdiysen girişi Apple doğrular. Bildirimler Apple'ın bildirim servisi (APNs) üzerinden telefonuna ulaşır. Uygulamayı App Store'dan indirmen de Apple'ın kendi işlemidir; Apple bunlar için ayrı bir veri sorumlusudur. <a href="https://www.apple.com/tr/legal/privacy/">Apple gizlilik politikası</a></li>
 <li><strong>Yetkili kamu kurum ve kuruluşları:</strong> Yalnız kanunen zorunlu olduğunda ve istenen ölçüde.</li>
 <li><strong>Diğer kullanıcılar:</strong> Yayımlanan eserlerin, mahlasın ve avatarın uygulamayı kullanan herkese açıktır. Beğeni, takipçi ve okunma sayıları toplu olarak gösterilir; kimin okuduğu ya da beğendiği gösterilmez.</li>
 </ul>
 <p>Bunların dışında hiçbir bilgiyi kimseyle paylaşmam, kimseye satmam. Bu bilgileri yayımladığım hukuk sayfaları GitHub Pages üzerinde durur ve uygulamadan hiçbir veri almaz.</p>
-<p><strong>Yurt dışına aktarım:</strong> Supabase'in sunucuları Almanya'dadır; Expo ve Apple'ın bildirim altyapısı da Türkiye dışındadır. Bu yüzden hesap bilgilerin ve bildirim kullanıyorsan bildirim anahtarın yurt dışına aktarılır. Bu aktarımlar hizmetin çalışması için gereklidir. Bu aktarım için ayrıca imzalanmış bir standart sözleşme olduğunu söylemiyorum; bu konuda bilgi almak ya da itiraz etmek istersen bana yaz.</p>
+<p><strong>Yurt dışına aktarım:</strong> Supabase'in sunucuları Almanya'dadır; Expo ve Apple'ın bildirim altyapısı da Türkiye dışındadır. Google ile giriş de Türkiye dışındaki Google altyapısından geçer. Bu yüzden hesap bilgilerin ve bildirim kullanıyorsan bildirim anahtarın yurt dışına aktarılır. Bu aktarımlar hizmetin çalışması için gereklidir. Bu aktarım için ayrıca imzalanmış bir standart sözleşme olduğunu söylemiyorum; bu konuda bilgi almak ya da itiraz etmek istersen bana yaz.</p>
 <h2 id="ne-kadar-saklanir">7. Ne kadar saklanır</h2>
 <ul>
 <li><strong>Hesap, eserler ve diğer kayıtlar:</strong> Hesabın açık kaldığı sürece. Bir eseri geri çektiğinde ya da sildiğinde eser yayından kalkar.</li>
@@ -131,7 +133,7 @@
 </ul>
 <h2 id="hesabini-silmek">8. Hesabını silmek</h2>
 <p>Hesabını uygulamadan silebilirsin: Profil'de "Hesabı sil". Silme geri alınamaz.</p>
-<p><strong>Silinenler:</strong> profilin (mahlas, avatar), bütün eserlerin, taslakların ve sürümleri, bu eserlerle ilgili editör notları ve moderasyon kayıtları, takiplerin, beğenilerin, kaydettiklerin, engellemelerin, senin hakkında verilmiş raporlar ve bildirim anahtarların. Giriş hesabın da silinir. Apple ile girdiysen, hesabın silinirken Apple'a giriş yetkisinin iptal edilmesi de istenir.</p>
+<p><strong>Silinenler:</strong> profilin (mahlas, avatar), bütün eserlerin, taslakların ve sürümleri, bu eserlerle ilgili editör notları ve moderasyon kayıtları, takiplerin, beğenilerin, kaydettiklerin, engellemelerin, senin hakkında verilmiş raporlar ve bildirim anahtarların. Giriş hesabın da silinir. Google ile girdiysen e-posta, ad ve fotoğraf bağlantın da giriş hesabınla birlikte silinir. Apple ile girdiysen, hesabın silinirken Apple'a giriş yetkisinin iptal edilmesi de istenir.</p>
 <p><strong>Kalanlar:</strong></p>
 <ul>
 <li>Okuma kayıtların kalır, ama artık seninle bağlantısı olmaz (kullanıcı kimliği boşaltılır). Başkalarının eserlerine ait toplu sayılar bu yüzden değişmez.</li>

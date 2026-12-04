@@ -49,7 +49,7 @@
 </ol></details></nav>
 <h2 id="in-short">In short</h2>
 <ul>
-<li>You can browse Pamir Tales as a guest, or create an account with email and password or with Apple. With Apple I do not ask for your name or email.</li>
+<li>You can browse Pamir Tales as a guest, or create an account by signing in with Apple or Google. There are no email-and-password accounts; I hold no passwords. With Apple I do not ask for your name or email. Google always shares your email, name and profile-photo link when you sign in; the sign-in system stores them, and I neither use nor show them.</li>
 <li>Works are published under pen names. I do not ask for your real name, and no profile photos are uploaded; avatars are generated in the app.</li>
 <li>Authors see aggregate numbers about how their works are read. No author can see who read their work.</li>
 <li>There are no ads, no analytics or tracking tools and no crash-reporting tools in the app. I do not profile anyone, use data for advertising, or sell it.</li>
@@ -66,8 +66,9 @@
 <p><strong>Account</strong></p>
 <ul>
 <li>Account ID: a random identifier given to your account by the sign-in system. If you entered as a guest, it belongs to an anonymous session; there is no name or email.</li>
-<li>Email address: only if you signed up with email. I cannot see your password; the sign-in system stores it hashed.</li>
 <li>If you signed in with Apple: the identifier Apple gives this app. I do not ask for your name or email.</li>
+<li>If you signed in with Google: Google always sends your email address, name and profile-photo link to the sign-in system, which stores them in your account record. The app uses only the account ID from it; it neither uses nor shows your name, email or photo. Readers see only your pen name.</li>
+<li>No account is created with email and password, and no password is kept.</li>
 <li>Your pen name and the avatar you chose. No photos are uploaded.</li>
 </ul>
 <p><strong>What you write and do</strong></p>
@@ -91,7 +92,7 @@
 <p>I collect nothing beyond this. I do not ask for your advertising ID, location, contacts or photos.</p>
 <h2 id="what-i-use-it-for">3. What I use it for</h2>
 <ul>
-<li>Creating your account and letting you sign in.</li>
+<li>Creating your account and letting you sign in (if you signed in with Google, I use only the account ID).</li>
 <li>Taking your works into review, delivering editor corrections and notes, and publishing works.</li>
 <li>Showing the "continue reading" list and the aggregate numbers on authors' reading dashboards.</li>
 <li>Applying reports and blocks, and handling content and accounts that break the rules.</li>
@@ -116,12 +117,13 @@
 <ul>
 <li><strong>Supabase</strong> (database, sign-in and server functions): a service provider that processes data on my behalf. Servers are in Frankfurt (Germany). Supabase processes this information on my behalf, not for its own purposes. <a href="https://supabase.com/privacy">Supabase privacy policy</a></li>
 <li><strong>Expo</strong> (notification delivery): if you allow notifications, your push token and the short notification text go to Expo's notification service, which passes the notification to Apple. <a href="https://expo.dev/privacy">Expo privacy policy</a></li>
+<li><strong>Google:</strong> if you sign in with Google, Google verifies the sign-in and passes your email address, name and profile-photo link to the sign-in system (Supabase) while you sign in. These stay in your account record there (section 2). <a href="https://policies.google.com/privacy">Google privacy policy</a></li>
 <li><strong>Apple:</strong> if you sign in with Apple, Apple verifies the sign-in. Notifications reach your phone through Apple's push service (APNs). Downloading the app from the App Store is also Apple's own processing; Apple is a separate controller for these. <a href="https://www.apple.com/legal/privacy/">Apple privacy policy</a></li>
 <li><strong>Competent public authorities:</strong> only when legally required and to the extent requested.</li>
 <li><strong>Other users:</strong> your published works, pen name and avatar are visible to everyone who uses the app. Like, follower and read numbers are shown in aggregate; who read or liked is not shown.</li>
 </ul>
 <p>I do not share information with anyone else and I do not sell it. The legal pages themselves are hosted on GitHub Pages and receive no data from the app.</p>
-<p><strong>Transfer abroad:</strong> Supabase's servers are in Germany, and the Expo and Apple notification infrastructure is outside Türkiye as well. So your account information, and your push token if you use notifications, is transferred abroad. These transfers are necessary for the service to work. I do not claim that a signed standard contract exists for these transfers; if you want information or wish to object, write to me.</p>
+<p><strong>Transfer abroad:</strong> Supabase's servers are in Germany, and the Expo and Apple notification infrastructure is outside Türkiye as well. Signing in with Google also passes through Google's infrastructure outside Türkiye. So your account information, and your push token if you use notifications, is transferred abroad. These transfers are necessary for the service to work. I do not claim that a signed standard contract exists for these transfers; if you want information or wish to object, write to me.</p>
 <h2 id="how-long-it-is-kept">7. How long it is kept</h2>
 <ul>
 <li><strong>Account, works and other records:</strong> as long as your account stays open. When you withdraw or delete a work, it is taken down.</li>
@@ -131,7 +133,7 @@
 </ul>
 <h2 id="deleting-your-account">8. Deleting your account</h2>
 <p>You can delete your account in the app: "Delete account" in Profile. Deletion cannot be undone.</p>
-<p><strong>Deleted:</strong> your profile (pen name, avatar), all your works, drafts and their versions, the editor notes and moderation records about those works, your follows, likes, saves, blocks, reports made about you, and your push tokens. Your sign-in account is deleted too. If you signed in with Apple, Apple is also asked to revoke the app's sign-in access when the account is deleted.</p>
+<p><strong>Deleted:</strong> your profile (pen name, avatar), all your works, drafts and their versions, the editor notes and moderation records about those works, your follows, likes, saves, blocks, reports made about you, and your push tokens. Your sign-in account is deleted too. If you signed in with Google, your email, name and photo link are deleted with your sign-in account. If you signed in with Apple, Apple is also asked to revoke the app's sign-in access when the account is deleted.</p>
 <p><strong>What remains:</strong></p>
 <ul>
 <li>Your read records remain, but no longer linked to you (the user ID is cleared). Aggregate numbers on other people's works therefore do not change.</li>
