@@ -156,6 +156,7 @@
 <rect x="663.7" y="165.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="670.0" y="172.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
 <rect x="781.5" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="790.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
 <rect x="781.5" y="825.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="790.0" y="832.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
+<rect x="701.5" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="710.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">WND</text>
 <rect x="441.6" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="450.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
 <rect x="481.6" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="490.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
 <rect x="561.5" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="570.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
@@ -351,6 +352,8 @@
 <text x="1087.6" y="1878.0" font-size="12" fill="#a6b3c4">Scrap press</text>
 <rect x="1182.7" y="1869.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1191.2" y="1876.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
 <text x="1210.2" y="1878.0" font-size="12" fill="#a6b3c4">Hull survey board</text>
+<rect x="1344.9" y="1869.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1353.4" y="1876.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">WND</text>
+<text x="1372.4" y="1878.0" font-size="12" fill="#a6b3c4">Coil winder</text>
 <rect x="26.6" y="1893.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1900.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">LDG</text>
 <text x="54.0" y="1902.0" font-size="12" fill="#a6b3c4">Cold-chain ledger</text>
 <rect x="188.8" y="1893.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="197.2" y="1900.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
