@@ -82,10 +82,10 @@
     const err = (e) => h("p", { class: "err" }, "Hata: " + e.message);
     app.replaceChildren(
       panel("today", "Bugün"), panel("ret", "Geri dönüş"), panel("play", "Oynama süresi"), panel("online", "Çevrimiçi"),
-      panel("reports", "Şikâyetler"), panel("bans", "Yasaklar"),
+      panel("reports", "Şikâyetler"), panel("bans", "Yasaklar"), panel("feedback", "Geri bildirim"),
       h("section", { class: "card placeholder" }, h("h2", {}, "Satın alımlar ve reklamlar"), h("p", {}, "Ödemeler gelince")));
     const run = (id, fn) => fn().catch((e) => mount(id, err(e)));
-    await Promise.all([run("today", drawToday), run("ret", drawRetention), run("play", drawPlay), run("online", drawOnline), run("reports", drawReports), run("bans", drawBans)]);
+    await Promise.all([run("today", drawToday), run("ret", drawRetention), run("play", drawPlay), run("online", drawOnline), run("reports", drawReports), run("bans", drawBans), run("feedback", drawFeedback)]);
   }
   function panel(id, title) { return h("section", { class: "card", id }, h("h2", {}, title), h("div", { class: "body" }, h("p", { class: "mute" }, "Yükleniyor…"))); }
   function mount(id, ...kids) { document.querySelector("#" + id + " .body").replaceChildren(...kids); }
@@ -172,17 +172,35 @@
 
   async function drawReports() {
     const rows = await api.reports();
-    if (!rows.length) return mount("reports", h("p", { class: "mute" }, "Açık şikâyet yok."));
-    mount("reports", h("div", { class: "scroll" }, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Zaman"), h("th", {}, "Şikâyet eden"), h("th", {}, "Hedef"), h("th", {}, "Neden"), h("th", {}, "İşlem"))),
+    const note = h("p", { class: "mute" }, "Hesaplar kapalıyken canlı komut yok.");
+    if (!rows.length) return mount("reports", h("div", {}, h("p", { class: "mute" }, "Açık şikâyet yok."), note));
+    const live = (r, action, label) => h("button", { class: "btn" + (action === "remove" ? " danger" : ""), disabled: r.adminAction === action && !r.actionDone, onclick: () => act(() => api.setAction(r.id, action)) }, label);
+    mount("reports", h("div", {}, note, h("div", { class: "scroll" }, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, "Zaman"), h("th", {}, "Şikâyet eden"), h("th", {}, "Hedef"), h("th", {}, "Neden"), h("th", {}, "Sunucu"), h("th", {}, "Canlı komut"), h("th", {}, "İşlem"))),
       h("tbody", {}, rows.map((r) => h("tr", {},
         h("td", {}, dtf.format(new Date(r.created)), h("br"), h("span", { class: "mute" }, ago(r.created))),
         h("td", {}, r.reporterName || "Misafir"),
         h("td", {}, r.targetName || "Misafir", r.reportsOnTarget > 1 ? h("span", { class: "mute" }, " (" + nf.format(r.reportsOnTarget) + " şikâyet)") : null,
-          r.targetBannedUntil && Date.parse(r.targetBannedUntil) > Date.now() ? h("span", { class: "err" }, " yasaklı") : null),
+          r.targetBannedUntil && Date.parse(r.targetBannedUntil) > Date.now() ? h("span", { class: "err" }, " yasaklı") : null,
+          r.repeat ? h("span", { class: "err" }, " tekrarlayan") : null),
         h("td", { class: "wrap" }, r.reason || "—"),
+        h("td", {}, r.server || "—", h("br"), h("span", { class: "mute" }, "Otomatik: " + (D.AUTO_LABELS[r.autoAction] || "—")), h("br"), h("span", { class: "mute" }, nf.format(r.reporters) + " şikâyet eden")),
+        h("td", {}, h("div", { class: "row" }, live(r, "remand", "Hücreye al (3 dk)"), live(r, "remove", "Vardiyadan çıkar"), live(r, "clear", "Geri al")),
+          D.actionState(r).text ? h("span", { class: "mute" }, D.actionState(r).text) : null),
         h("td", {}, h("div", { class: "row" },
           r.target ? [h("button", { class: "btn danger", onclick: () => banDialog(r, 1) }, "1 gün"), h("button", { class: "btn danger", onclick: () => banDialog(r, 7) }, "7 gün"), h("button", { class: "btn danger", onclick: () => banDialog(r, 0) }, "Kalıcı")] : h("span", { class: "mute" }, "hesapsız"),
-          h("button", { class: "btn", onclick: () => act(() => api.closeReport(r.id)) }, "Kapat")))))))));
+          h("button", { class: "btn", onclick: () => act(() => api.closeReport(r.id)) }, "Kapat"))))))))));
+  }
+
+  // D209: "Eğlenceli miydi? Adil miydi?" at the end of a shift: the share of thumbs up, last 7 days.
+  async function drawFeedback() {
+    const f = await api.feedback();
+    if (!f.all.answers) return mount("feedback", h("p", { class: "mute" }, "Son 7 günde geri bildirim yok."));
+    const cell = (q) => (q.pct == null ? h("td", { class: "num na" }, "—") : h("td", { class: "num" }, pct(q.pct) + " (" + nf.format(q.up) + "/" + nf.format(q.of) + ")"));
+    const line = (label, g) => h("tr", {}, h("td", {}, label), h("td", { class: "num" }, nf.format(g.answers)), cell(g.fun), cell(g.fair));
+    mount("feedback",
+      h("p", { class: "mute" }, "Vardiya özetindeki iki başparmak: eğlenceli miydi, adil miydi. Son 7 gün, olumlu oyların payı."),
+      h("div", { class: "scroll" }, h("table", {}, h("thead", {}, h("tr", {}, h("th", {}, ""), h("th", { class: "num" }, "Cevaplayan"), h("th", { class: "num" }, "Eğlenceli"), h("th", { class: "num" }, "Adil"))),
+        h("tbody", {}, line("Tüm vardiyalar", f.all), line("Hikâye kartlı vardiyalar", f.story), line("Kart sahipleri", f.holders)))));
   }
 
   async function drawBans() {

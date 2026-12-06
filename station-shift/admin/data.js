@@ -61,6 +61,27 @@
     return 10 * mag;
   }
 
+  // D209: the summary's thumbs (table shift_feedback, migration 10). `rows` are {round_id, fun, fair, had_card, created} (fun and fair true, false or null); only the last
+  // seven days count. A "story shift" is a round in which at least one person who answered held a story card. Each group is {answers, fun: {up, of, pct}, fair: {...}};
+  // pct is null when nobody answered that question.
+  function feedbackGroup(rows) {
+    const q = (key) => {
+      const given = rows.filter((r) => r[key] === true || r[key] === false);
+      const up = given.filter((r) => r[key] === true).length;
+      return { up, of: given.length, pct: given.length ? 100 * up / given.length : null };
+    };
+    return { answers: rows.length, fun: q("fun"), fair: q("fair") };
+  }
+  function shapeFeedback(rows, nowMs) {
+    const recent = rows.filter((r) => nowMs - Date.parse(r.created) <= 7 * DAY);
+    const story = new Set(recent.filter((r) => r.had_card).map((r) => r.round_id));
+    return {
+      all: feedbackGroup(recent),
+      story: feedbackGroup(recent.filter((r) => story.has(r.round_id))),
+      holders: feedbackGroup(recent.filter((r) => r.had_card)),
+    };
+  }
+
   // ---------- real source ----------
   function realApi(sb, userId) {
     const PAGE = 1000; // PostgREST answers at most 1000 rows a request
@@ -117,14 +138,21 @@
         const rows = await all(() => sb.from("v_players_online_per_minute").select("minute,players").gte("minute", new Date(now - DAY).toISOString()).order("minute", { ascending: true }));
         return { unit: "minute", points: rows.map((r) => ({ t: Date.parse(r.minute), players: Number(r.players) })) };
       },
+      async feedback() {
+        const rows = await all(() => sb.from("shift_feedback").select("round_id,fun,fair,had_card,created").gte("created", new Date(Date.now() - 7 * DAY).toISOString()).order("created", { ascending: false }));
+        return shapeFeedback(rows, Date.now());
+      },
       async reports() {
         const rows = await one(sb.from("v_open_reports").select("*").order("created", { ascending: false }));
         return rows.map((r) => ({
           id: r.id, created: r.created, reason: r.reason, round: r.round_id,
           reporter: r.reporter, reporterName: r.reporter_name || r.reporter_nick || "", target: r.target,
           targetName: r.target_name || r.target_nick || "", reportsOnTarget: Number(r.reports_on_target || 0),
-          targetBannedUntil: r.target_banned_until,
+          targetBannedUntil: r.target_banned_until, ...shapeModeration(r),
         }));
+      },
+      async setAction(id, action) {
+        await one(sb.from("reports").update({ admin_action: action, action_done: null }).eq("id", id));
       },
       async closeReport(id) {
         await one(sb.from("reports").update({ closed_at: new Date().toISOString(), closed_by: userId }).eq("id", id));
@@ -195,10 +223,10 @@
       online.push({ t, players: Math.max(0, Math.round((evening + lunch + 0.3) * scale + (r2() - 0.5) * 2.4)) });
     }
     const reports = [
-      { id: 1, created: new Date(nowMs - 25 * 60000).toISOString(), reason: "Sohbette küfür ediyor, turu bozuyor.", round: "r-2231", reporter: "demo-3", target: "demo-17", reportsOnTarget: 3 },
-      { id: 2, created: new Date(nowMs - 3 * 3600000).toISOString(), reason: "Sebepsiz yere mahkûmu öldürdü.", round: "r-2229", reporter: "demo-9", target: "demo-24", reportsOnTarget: 1 },
-      { id: 3, created: new Date(nowMs - 26 * 3600000).toISOString(), reason: "Başka bir oyuncunun adını taklit ediyor.", round: "r-2217", reporter: null, reporterName: "Misafir (Takla)", target: "demo-31", reportsOnTarget: 1 },
-      { id: 4, created: new Date(nowMs - 2 * DAY).toISOString(), reason: "Gemiyi bilerek patlattı.", round: "r-2208", reporter: "demo-12", target: null, targetName: "Misafir (Cevat)", reportsOnTarget: 0 },
+      { id: 1, created: new Date(nowMs - 25 * 60000).toISOString(), reason: "Sohbette küfür ediyor, vardiyayı bozuyor.", round: "r-2231", reporter: "demo-3", target: "demo-17", reportsOnTarget: 3, server: "eu1", autoAction: "remand", reporters: 3, removals30d: 0, repeat: false },
+      { id: 2, created: new Date(nowMs - 3 * 3600000).toISOString(), reason: "Sebepsiz yere mahkûmu öldürdü.", round: "r-2229", reporter: "demo-9", target: "demo-24", reportsOnTarget: 1, server: "eu1", autoAction: "none", reporters: 1, removals30d: 3, repeat: true },
+      { id: 3, created: new Date(nowMs - 26 * 3600000).toISOString(), reason: "Başka bir oyuncunun adını taklit ediyor.", round: "r-2217", reporter: null, reporterName: "Misafir (Takla)", target: "demo-31", reportsOnTarget: 1, server: "eu1", autoAction: "none", reporters: 1, removals30d: 0, repeat: false },
+      { id: 4, created: new Date(nowMs - 2 * DAY).toISOString(), reason: "Gemiyi bilerek patlattı.", round: "r-2208", reporter: "demo-12", target: null, targetName: "Misafir (Cevat)", reportsOnTarget: 0, server: "eu1", autoAction: "none", reporters: 0, removals30d: 0, repeat: false },
     ];
     const byId = (id) => profiles.find((p) => p.id === id);
     for (const r of reports) {
@@ -206,7 +234,39 @@
       if (r.target) r.targetName = byId(r.target).name;
     }
     const b = byId("demo-5"); b.bannedUntil = new Date(nowMs + 3 * DAY).toISOString(); b.banReason = "Tekrarlanan hakaret";
-    return { now: nowMs, profiles, sessions, online, reports };
+    // The thumbs of the last seven days: about 20 shifts, 3 to 9 answers each; a shift with story cards is a little less fair, as a first guess.
+    const r3 = rng(209);
+    const feedback = [];
+    for (let k = 0; k < 20; k++) {
+      const storyShift = k % 3 === 0;
+      const at = nowMs - Math.floor(r3() * 7 * DAY) + 1000;
+      const people = 3 + Math.floor(r3() * 7);
+      for (let i = 0; i < people; i++) {
+        const holder = storyShift && i === 0;
+        const fun = r3() < 0.15 ? null : r3() < (holder ? 0.8 : 0.72);
+        const fair = r3() < 0.15 ? null : r3() < (storyShift ? (holder ? 0.62 : 0.6) : 0.85);
+        if (fun === null && fair === null) continue;
+        feedback.push({ round_id: "demo-" + k, fun, fair, had_card: holder, created: new Date(at).toISOString() });
+      }
+    }
+    return { now: nowMs, profiles, sessions, online, reports, feedback };
+  }
+
+  // D195: the columns of migration 7 as the page reads them (rows from before the migration have none of them).
+  const REPEAT_REMOVALS = 3;
+  function shapeModeration(r) {
+    const removals = Number(r.removals_30d || 0);
+    return {
+      server: r.server || "", adminAction: r.admin_action || null, actionDone: r.action_done || null, autoAction: r.auto_action || null,
+      reporters: Number(r.reporters_on_target || 0), removals30d: removals, repeat: removals >= REPEAT_REMOVALS,
+    };
+  }
+  const ACTION_LABELS = { remand: "Hücreye al", remove: "Vardiyadan çıkar", clear: "Geri al" };
+  const AUTO_LABELS = { remand: "Hücreye aldı", remove: "Vardiyadan çıkardı", none: "Yok" };
+  // What the action column says for a report: nothing set, waiting for the server, or applied.
+  function actionState(r) {
+    if (!r.adminAction) return { kind: "none", text: "" };
+    return r.actionDone ? { kind: "done", text: ACTION_LABELS[r.adminAction] + " (uygulandı)" } : { kind: "waiting", text: ACTION_LABELS[r.adminAction] + " (sunucu bekleniyor)" };
   }
 
   function demoApi(db) {
@@ -251,8 +311,10 @@
         }
         return { unit: "minute", points: db.online.filter((o) => o.t >= db.now - DAY) };
       },
+      async feedback() { return shapeFeedback(db.feedback, db.now); },
       async reports() { return db.reports.map((r) => ({ ...r, targetBannedUntil: (db.profiles.find((p) => p.id === r.target) || {}).bannedUntil || null })); },
       async closeReport(id) { db.reports = db.reports.filter((r) => r.id !== id); },
+      async setAction(id, action) { const r = db.reports.find((x) => x.id === id); if (r) { r.adminAction = action; r.actionDone = null; } },
       async ban(account, days, reason, closeReportId) {
         const p = db.profiles.find((x) => x.id === account);
         const until = days ? Date.now() + days * DAY : Date.parse("9999-12-31T00:00:00Z");
@@ -270,7 +332,7 @@
     };
   }
 
-  const api = { DAY, utcDayStart, dayStr, monthStr, isPermanent, shapeRetention, retentionTotals, filterSortPlaytime, niceMax, realApi, makeDemo, demoApi };
+  const api = { DAY, utcDayStart, dayStr, monthStr, isPermanent, shapeRetention, retentionTotals, filterSortPlaytime, niceMax, shapeFeedback, shapeModeration, actionState, ACTION_LABELS, AUTO_LABELS, realApi, makeDemo, demoApi };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.AdminData = api;
 })(typeof window !== "undefined" ? window : globalThis);
