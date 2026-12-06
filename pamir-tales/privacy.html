@@ -27,7 +27,7 @@
 </div></header>
 <main id="main" class="doc">
 <h1>Pamir Tales Gizlilik Politikası ve KVKK Aydınlatma Metni</h1>
-<p class="meta">Yürürlük tarihi: 4 Aralık 2026</p>
+<p class="meta">Yürürlük tarihi: 6 Aralık 2026</p>
 <p>Bu metin, Pamir Tales uygulamasını kullanırken hangi bilgilerin işlendiğini, nerede durduğunu ve ne kadar saklandığını anlatır. Aynı zamanda 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 10. maddesi uyarınca yapılan aydınlatmadır.</p>
 <nav class="toc" aria-label="İçindekiler"><details><summary>İçindekiler</summary>
 <ol>
@@ -83,7 +83,7 @@
 </ul>
 <p><strong>Bildirimler</strong></p>
 <ul>
-<li>Bildirim izni verdiysen telefonunun bildirim anahtarı (push token), platformu (iOS) ve dil tercihin. Bildirimde eserinin ya da mesajının içeriği olmaz; yalnız "yeni mesajın var" gibi bir uyarı gider.</li>
+<li>Bildirim izni verdiysen telefonunun bildirim anahtarı (push token), platformu (iOS ya da Android) ve dil tercihin. Bildirimde eserinin ya da mesajının içeriği olmaz; yalnız "yeni mesajın var" gibi bir uyarı gider.</li>
 </ul>
 <p><strong>Eser gönderim kaydı</strong></p>
 <ul>
@@ -116,24 +116,24 @@
 <h2 id="kimlerle-paylasilir">6. Kimlerle paylaşılır</h2>
 <ul>
 <li><strong>Supabase</strong> (veritabanı, giriş ve sunucu işlevleri): Verileri benim adıma işleyen hizmet sağlayıcı. Sunucular Frankfurt'ta (Almanya). Supabase bu bilgileri kendi amaçları için değil, benim adıma işler. <a href="https://supabase.com/privacy">Supabase gizlilik politikası</a></li>
-<li><strong>Expo</strong> (bildirim iletimi): Bildirim izni verdiysen, bildirim anahtarın ve bildirimin kısa metni Expo'nun bildirim servisine gider; o da bildirimi Apple'a iletir. <a href="https://expo.dev/privacy">Expo gizlilik politikası</a></li>
-<li><strong>Google:</strong> Google ile girdiysen girişi Google doğrular; Google, giriş sırasında e-postanı, adını ve profil fotoğrafı bağlantını giriş sistemine (Supabase) iletir. Bunlar Supabase'de hesap kaydında durur (yukarıda 2. bölüm). <a href="https://policies.google.com/privacy">Google gizlilik politikası</a></li>
+<li><strong>Expo</strong> (bildirim iletimi): Bildirim izni verdiysen, bildirim anahtarın ve bildirimin kısa metni Expo'nun bildirim servisine gider; o da bildirimi iPhone'da Apple'a, Android'de Google'a iletir. <a href="https://expo.dev/privacy">Expo gizlilik politikası</a></li>
+<li><strong>Google:</strong> Google ile girdiysen girişi Google doğrular; Google, giriş sırasında e-postanı, adını ve profil fotoğrafı bağlantını giriş sistemine (Supabase) iletir. Bunlar Supabase'de hesap kaydında durur (yukarıda 2. bölüm). Android'de bildirimler Google'ın bildirim servisi (Firebase Cloud Messaging) üzerinden telefonuna ulaşır. Uygulamayı Google Play'den indirmen de Google'ın kendi işlemidir; Google bunlar için ayrı bir veri sorumlusudur. <a href="https://policies.google.com/privacy">Google gizlilik politikası</a></li>
 <li><strong>Apple:</strong> Apple ile girdiysen girişi Apple doğrular. Bildirimler Apple'ın bildirim servisi (APNs) üzerinden telefonuna ulaşır. Uygulamayı App Store'dan indirmen de Apple'ın kendi işlemidir; Apple bunlar için ayrı bir veri sorumlusudur. <a href="https://www.apple.com/tr/legal/privacy/">Apple gizlilik politikası</a></li>
 <li><strong>Yetkili kamu kurum ve kuruluşları:</strong> Yalnız kanunen zorunlu olduğunda ve istenen ölçüde.</li>
 <li><strong>Diğer kullanıcılar:</strong> Yayımlanan eserlerin, mahlasın ve avatarın uygulamayı kullanan herkese açıktır. Beğeni, takipçi ve okunma sayıları toplu olarak gösterilir; kimin okuduğu ya da beğendiği gösterilmez.</li>
 </ul>
 <p>Bunların dışında hiçbir bilgiyi kimseyle paylaşmam, kimseye satmam. Bu bilgileri yayımladığım hukuk sayfaları GitHub Pages üzerinde durur ve uygulamadan hiçbir veri almaz.</p>
-<p><strong>Yurt dışına aktarım:</strong> Supabase'in sunucuları Almanya'dadır; Expo ve Apple'ın bildirim altyapısı da Türkiye dışındadır. Google ile giriş de Türkiye dışındaki Google altyapısından geçer. Bu yüzden hesap bilgilerin ve bildirim kullanıyorsan bildirim anahtarın yurt dışına aktarılır. Bu aktarımlar hizmetin çalışması için gereklidir. Bu aktarım için ayrıca imzalanmış bir standart sözleşme olduğunu söylemiyorum; bu konuda bilgi almak ya da itiraz etmek istersen bana yaz.</p>
+<p><strong>Yurt dışına aktarım:</strong> Supabase'in sunucuları Almanya'dadır; Expo'nun, Apple'ın ve Google'ın bildirim altyapısı da Türkiye dışındadır. Google ile giriş de Türkiye dışındaki Google altyapısından geçer. Bu yüzden hesap bilgilerin ve bildirim kullanıyorsan bildirim anahtarın yurt dışına aktarılır. Bu aktarımlar hizmetin çalışması için gereklidir. Bu aktarım için ayrıca imzalanmış bir standart sözleşme olduğunu söylemiyorum; bu konuda bilgi almak ya da itiraz etmek istersen bana yaz.</p>
 <h2 id="ne-kadar-saklanir">7. Ne kadar saklanır</h2>
 <ul>
-<li><strong>Hesap, eserler ve diğer kayıtlar:</strong> Hesabın açık kaldığı sürece. Bir eseri geri çektiğinde ya da sildiğinde eser yayından kalkar.</li>
+<li><strong>Hesap, eserler ve diğer kayıtlar:</strong> Hesabın açık kaldığı sürece. Bir eseri geri çektiğinde ya da sildiğinde eser yayından kalkar. Bir eseri sildiğinde metni, sürümleri, okunmaları, beğenileri ve editörle yazışması da silinir; editörlerin o eser hakkında verdiği kararların kaydı (eserin başlığı, karar ve not) ile eser hakkında yapılmış raporlar saklanır. Hesabını silersen bunlar da silinir (8. bölüm).</li>
 <li><strong>Eser gönderim kaydı:</strong> Bir yıl (5. bölüm).</li>
 <li><strong>Hesap silindikten sonra kalanlar:</strong> 8. bölümde.</li>
 <li><strong>Telefondaki bilgiler:</strong> Giriş oturumun ve uygulamanın ayarları telefonunda durur; uygulamayı kaldırdığında silinir.</li>
 </ul>
 <h2 id="hesabini-silmek">8. Hesabını silmek</h2>
 <p>Hesabını uygulamadan silebilirsin: Profil'de "Hesabı sil". Silme geri alınamaz.</p>
-<p><strong>Silinenler:</strong> profilin (mahlas, avatar), bütün eserlerin, taslakların ve sürümleri, bu eserlerle ilgili editör notları ve moderasyon kayıtları, takiplerin, beğenilerin, kaydettiklerin, engellemelerin, senin hakkında verilmiş raporlar ve bildirim anahtarların. Giriş hesabın da silinir. Google ile girdiysen e-posta, ad ve fotoğraf bağlantın da giriş hesabınla birlikte silinir. Apple ile girdiysen, hesabın silinirken Apple'a giriş yetkisinin iptal edilmesi de istenir.</p>
+<p><strong>Silinenler:</strong> profilin (mahlas, avatar), bütün eserlerin, taslakların ve sürümleri, bu eserlerle ilgili editör notları, moderasyon kayıtları ve eserlerin hakkında yapılmış raporlar, takiplerin, beğenilerin, kaydettiklerin, engellemelerin, senin hakkında verilmiş raporlar ve bildirim anahtarların. Giriş hesabın da silinir. Google ile girdiysen e-posta, ad ve fotoğraf bağlantın da giriş hesabınla birlikte silinir. Apple ile girdiysen, hesabın silinirken Apple'a giriş yetkisinin iptal edilmesi de istenir.</p>
 <p><strong>Kalanlar:</strong></p>
 <ul>
 <li>Okuma kayıtların kalır, ama artık seninle bağlantısı olmaz (kullanıcı kimliği boşaltılır). Başkalarının eserlerine ait toplu sayılar bu yüzden değişmez.</li>
