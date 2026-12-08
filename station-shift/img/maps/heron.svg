@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1608 1798" width="1608" height="1798" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1608 1822" width="1608" height="1822" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Heron Station: map</title>
 <desc id="d">Plan of Heron Station: one deck. Every room carries its name, doors wear their department's colour and the key machines are marked. The same rooms are listed below the picture.</desc>
 <defs><pattern id="caution" width=".42" height=".42" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".42" height=".42" fill="#d9b43a"/><rect width=".21" height=".42" fill="#1a1a1a"/></pattern></defs>
-<rect width="1608" height="1798" fill="#0b111b"/>
+<rect width="1608" height="1822" fill="#0b111b"/>
 <text x="24" y="38" font-size="26" font-weight="700" fill="#e8edf4">Heron Station</text>
 <text x="24" y="62" font-size="13" fill="#a6b3c4">76 rooms. Floors and doors are coloured by the department that holds the key.</text>
 <g id="deck-heron-station" data-deck="0">
@@ -89,7 +89,7 @@
 <text x="510.0" y="675.2" font-size="15.0" stroke-width="4.5" transform="rotate(-90 510.0 670.0)">Engineering Hall</text>
 <text font-size="15.0" stroke-width="4.5"><title>Air Works</title><tspan x="300.0" y="557.0">Air</tspan><tspan x="300.0" y="573.5">Works</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Machine Workshop</title><tspan x="420.0" y="637.0">Machine</tspan><tspan x="420.0" y="653.5">Workshop</tspan></text>
-<text font-size="15.0" stroke-width="4.5"><title>Electrical Workshop</title><tspan x="280.0" y="757.0">Electrical</tspan><tspan x="280.0" y="773.5">Workshop</tspan></text>
+<text font-size="15.0" stroke-width="4.5"><title>Electrical Workshop</title><tspan x="280.0" y="737.0">Electrical</tspan><tspan x="280.0" y="753.5">Workshop</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Construction Workshop</title><tspan x="420.0" y="737.0">Construction</tspan><tspan x="420.0" y="753.5">Workshop</tspan></text>
 <text x="400.0" y="115.2" font-size="15.0" stroke-width="4.5">Battery Room</text>
 <text font-size="15.0" stroke-width="4.5"><title>Inverter Room</title><tspan x="520.0" y="137.0">Inverter</tspan><tspan x="520.0" y="153.5">Room</tspan></text>
@@ -132,14 +132,14 @@
 </g>
 <g class="sign"><title>Shuttle</title><rect x="860" y="1205" width="40" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="880" y="1212" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="37" lengthAdjust="spacingAndGlyphs">Shuttle</text></g>
 <g class="sign"><title>Shuttle</title><rect x="920" y="1205" width="40" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="940" y="1212" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="37" lengthAdjust="spacingAndGlyphs">Shuttle</text></g>
-<g class="sign"><title>Shuttle v</title><rect x="920" y="1005" width="80" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="960" y="1012" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="77" lengthAdjust="spacingAndGlyphs">Shuttle ↓</text></g>
+<g class="sign"><title>Shuttle v</title><rect x="940" y="1005" width="60" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="970" y="1012" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="57" lengthAdjust="spacingAndGlyphs">Shuttle ↓</text></g>
 <g class="sign"><title>Shuttle v</title><rect x="940" y="465" width="60" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="970" y="472" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="57" lengthAdjust="spacingAndGlyphs">Shuttle ↓</text></g>
 <g class="sign"><title>Shuttle v</title><rect x="1080" y="585" width="40" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="1100" y="592" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="37" lengthAdjust="spacingAndGlyphs">Shuttle ↓</text></g>
 <g class="sign"><title>&lt;- Engineering</title><rect x="700" y="645" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="720" y="652" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">← Engineering</text></g>
 <g class="sign"><title>Infirmary R&amp;D Watch -&gt;</title><rect x="980" y="585" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="1000" y="592" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Infirmary R&amp;D Watch →</text></g>
 <g class="sign"><title>Bridge ^</title><rect x="860" y="465" width="20" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="870" y="472" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="17" lengthAdjust="spacingAndGlyphs">Bridge ↑</text></g>
-<g class="sign"><title>Shuttle -&gt;</title><rect x="660" y="625" width="60" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="690" y="632" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="57" lengthAdjust="spacingAndGlyphs">Shuttle →</text></g>
-<g class="sign"><title>&lt;- Shuttle</title><rect x="1100" y="625" width="60" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="1130" y="632" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="57" lengthAdjust="spacingAndGlyphs">← Shuttle</text></g>
+<g class="sign"><title>Shuttle -&gt;</title><rect x="660" y="625" width="20" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="670" y="632" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="17" lengthAdjust="spacingAndGlyphs">Shuttle →</text></g>
+<g class="sign"><title>&lt;- Shuttle</title><rect x="1140" y="625" width="20" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="1150" y="632" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="17" lengthAdjust="spacingAndGlyphs">← Shuttle</text></g>
 <g class="sign"><title>Surgery v Morgue v</title><rect x="1320" y="485" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="1340" y="492" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Surgery ↓ Morgue ↓</text></g>
 <g class="sign"><title>Chemistry v</title><rect x="1400" y="625" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="1430" y="632" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">Chemistry ↓</text></g>
 <g class="sign"><title>VACUUM</title><rect x="200" y="225" width="60" height="10" rx="1" fill="#e6c45c" stroke="#0b111b" stroke-width=".6"/><text x="230" y="232" font-size="7" font-weight="700" text-anchor="middle" fill="#151515" textLength="57" lengthAdjust="spacingAndGlyphs">VACUUM</text></g>
@@ -151,6 +151,7 @@
 <g class="sign"><title>MAINT TUNNEL</title><rect x="620" y="325" width="80" height="10" rx="1" fill="#e6c45c" stroke="#0b111b" stroke-width=".6"/><text x="660" y="332" font-size="7" font-weight="700" text-anchor="middle" fill="#151515" textLength="77" lengthAdjust="spacingAndGlyphs">MAINT TUNNEL</text></g>
 <g class="sign"><title>MAINT TUNNEL</title><rect x="180" y="45" width="40" height="10" rx="1" fill="#e6c45c" stroke="#0b111b" stroke-width=".6"/><text x="200" y="52" font-size="7" font-weight="700" text-anchor="middle" fill="#151515" textLength="37" lengthAdjust="spacingAndGlyphs">MAINT TUNNEL</text></g>
 <g class="sign"><title>MAINT TUNNEL</title><rect x="1220" y="25" width="60" height="10" rx="1" fill="#e6c45c" stroke="#0b111b" stroke-width=".6"/><text x="1250" y="32" font-size="7" font-weight="700" text-anchor="middle" fill="#151515" textLength="57" lengthAdjust="spacingAndGlyphs">MAINT TUNNEL</text></g>
+<g class="sign"><title>Restroom &lt;- Bar ^</title><rect x="380" y="985" width="80" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="420" y="992" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="77" lengthAdjust="spacingAndGlyphs">Restroom ← Bar ↑</text></g>
 <g class="sign"><title>HIGH VOLTAGE</title><rect x="320" y="205" width="100" height="10" rx="1" fill="#e6c45c" stroke="#0b111b" stroke-width=".6"/><text x="370" y="212" font-size="7" font-weight="700" text-anchor="middle" fill="#151515" textLength="97" lengthAdjust="spacingAndGlyphs">HIGH VOLTAGE</text></g>
 <g class="sign"><title>HIGH VOLTAGE</title><rect x="440" y="205" width="60" height="10" rx="1" fill="#e6c45c" stroke="#0b111b" stroke-width=".6"/><text x="470" y="212" font-size="7" font-weight="700" text-anchor="middle" fill="#151515" textLength="57" lengthAdjust="spacingAndGlyphs">HIGH VOLTAGE</text></g>
 <rect x="967" y="747" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
@@ -225,6 +226,13 @@
 <rect x="361.6" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="370.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
 <rect x="281.6" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="290.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">WND</text>
 <rect x="441.6" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="450.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GSK</text>
+<rect x="261.6" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="270.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SLD</text>
+<rect x="321.6" y="805.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="330.0" y="812.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CHG</text>
+<rect x="381.6" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="390.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ORE</text>
+<rect x="441.6" y="785.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="450.0" y="792.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GLS</text>
+<rect x="401.6" y="785.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="410.0" y="792.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">KIT</text>
+<rect x="361.6" y="685.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="370.0" y="692.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GRN</text>
+<rect x="241.6" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="250.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SLR</text>
 <rect x="403.7" y="505.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="410.0" y="512.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">O2</text>
 <rect x="443.7" y="505.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="450.0" y="512.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">N2</text>
 <rect x="281.6" y="505.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="290.0" y="512.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CO2</text>
@@ -334,44 +342,58 @@
 <text x="1007.4" y="1714.0" font-size="12" fill="#a6b3c4">Coil winder</text>
 <rect x="1102.5" y="1705.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1111.0" y="1712.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GSK</text>
 <text x="1130.0" y="1714.0" font-size="12" fill="#a6b3c4">Pod gasket press</text>
-<rect x="1260.3" y="1705.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1266.6" y="1712.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">O2</text>
-<text x="1285.6" y="1714.0" font-size="12" fill="#a6b3c4">Oxygen tank</text>
-<rect x="1382.9" y="1705.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1389.2" y="1712.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">N2</text>
-<text x="1408.2" y="1714.0" font-size="12" fill="#a6b3c4">Nitrogen tank</text>
-<rect x="26.6" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CO2</text>
-<text x="54.0" y="1738.0" font-size="12" fill="#a6b3c4">CO2 store</text>
-<rect x="136.0" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="144.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">EMB</text>
-<text x="163.4" y="1738.0" font-size="12" fill="#a6b3c4">Ember-gas store</text>
-<rect x="284.9" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="293.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MIX</text>
-<text x="312.4" y="1738.0" font-size="12" fill="#a6b3c4">Mixer</text>
-<rect x="367.9" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="376.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRC</text>
-<text x="395.4" y="1738.0" font-size="12" fill="#a6b3c4">Waste processor</text>
-<rect x="516.9" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="525.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRN</text>
-<text x="544.4" y="1738.0" font-size="12" fill="#a6b3c4">Burner</text>
-<rect x="606.5" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="615.0" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
-<text x="634.0" y="1738.0" font-size="12" fill="#a6b3c4">Waste collector</text>
-<rect x="755.5" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="764.0" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
-<text x="783.0" y="1738.0" font-size="12" fill="#a6b3c4">Recycler</text>
-<rect x="858.3" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="866.8" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
-<text x="885.8" y="1738.0" font-size="12" fill="#a6b3c4">Array console</text>
-<rect x="994.1" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1002.6" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
-<text x="1021.6" y="1738.0" font-size="12" fill="#a6b3c4">Battery console</text>
-<rect x="1143.1" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1151.6" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
-<text x="1170.6" y="1738.0" font-size="12" fill="#a6b3c4">Inverter console</text>
-<rect x="1298.7" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1307.2" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
-<text x="1326.2" y="1738.0" font-size="12" fill="#a6b3c4">Transformer</text>
-<rect x="1421.3" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1429.8" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
-<text x="1448.8" y="1738.0" font-size="12" fill="#a6b3c4">Switchgear</text>
-<rect x="26.6" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
-<text x="54.0" y="1762.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
-<rect x="155.8" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="164.2" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
-<text x="183.2" y="1762.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
-<rect x="311.3" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="319.8" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
-<text x="338.8" y="1762.0" font-size="12" fill="#a6b3c4">Charge controller</text>
-<rect x="473.5" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="482.0" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
-<text x="501.0" y="1762.0" font-size="12" fill="#a6b3c4">Battery cell</text>
-<rect x="602.7" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="611.2" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
-<text x="630.2" y="1762.0" font-size="12" fill="#a6b3c4">Inverter module</text>
-<rect x="751.7" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="760.2" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
-<text x="779.2" y="1762.0" font-size="12" fill="#a6b3c4">Breaker</text>
+<rect x="1258.1" y="1705.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1266.6" y="1712.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SLD</text>
+<text x="1285.6" y="1714.0" font-size="12" fill="#a6b3c4">Solder bench</text>
+<rect x="1387.3" y="1705.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1395.8" y="1712.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CHG</text>
+<text x="1414.8" y="1714.0" font-size="12" fill="#a6b3c4">Battery charge rack</text>
+<rect x="26.6" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ORE</text>
+<text x="54.0" y="1738.0" font-size="12" fill="#a6b3c4">Ore press</text>
+<rect x="136.0" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="144.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GLS</text>
+<text x="163.4" y="1738.0" font-size="12" fill="#a6b3c4">Glass furnace</text>
+<rect x="271.8" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="280.2" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">KIT</text>
+<text x="299.2" y="1738.0" font-size="12" fill="#a6b3c4">Kit bench</text>
+<rect x="381.2" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="389.6" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GRN</text>
+<text x="408.6" y="1738.0" font-size="12" fill="#a6b3c4">Bench grinder</text>
+<rect x="517.0" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="525.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SLR</text>
+<text x="544.4" y="1738.0" font-size="12" fill="#a6b3c4">Solar panel bench</text>
+<rect x="681.3" y="1729.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="687.6" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">O2</text>
+<text x="706.6" y="1738.0" font-size="12" fill="#a6b3c4">Oxygen tank</text>
+<rect x="803.9" y="1729.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="810.2" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">N2</text>
+<text x="829.2" y="1738.0" font-size="12" fill="#a6b3c4">Nitrogen tank</text>
+<rect x="937.5" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="946.0" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CO2</text>
+<text x="965.0" y="1738.0" font-size="12" fill="#a6b3c4">CO2 store</text>
+<rect x="1047.0" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1055.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">EMB</text>
+<text x="1074.4" y="1738.0" font-size="12" fill="#a6b3c4">Ember-gas store</text>
+<rect x="1196.0" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1204.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MIX</text>
+<text x="1223.4" y="1738.0" font-size="12" fill="#a6b3c4">Mixer</text>
+<rect x="1279.0" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1287.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRC</text>
+<text x="1306.4" y="1738.0" font-size="12" fill="#a6b3c4">Waste processor</text>
+<rect x="1428.0" y="1729.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1436.4" y="1736.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRN</text>
+<text x="1455.4" y="1738.0" font-size="12" fill="#a6b3c4">Burner</text>
+<rect x="26.6" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
+<text x="54.0" y="1762.0" font-size="12" fill="#a6b3c4">Waste collector</text>
+<rect x="175.6" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="184.0" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
+<text x="203.0" y="1762.0" font-size="12" fill="#a6b3c4">Recycler</text>
+<rect x="278.4" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="286.8" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
+<text x="305.8" y="1762.0" font-size="12" fill="#a6b3c4">Array console</text>
+<rect x="414.2" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="422.6" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
+<text x="441.6" y="1762.0" font-size="12" fill="#a6b3c4">Battery console</text>
+<rect x="563.1" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="571.6" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
+<text x="590.6" y="1762.0" font-size="12" fill="#a6b3c4">Inverter console</text>
+<rect x="718.8" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="727.2" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
+<text x="746.2" y="1762.0" font-size="12" fill="#a6b3c4">Transformer</text>
+<rect x="841.4" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="849.8" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
+<text x="868.8" y="1762.0" font-size="12" fill="#a6b3c4">Switchgear</text>
+<rect x="957.4" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="965.8" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
+<text x="984.8" y="1762.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
+<rect x="1086.5" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1095.0" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
+<text x="1114.0" y="1762.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
+<rect x="1242.1" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1250.6" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
+<text x="1269.6" y="1762.0" font-size="12" fill="#a6b3c4">Charge controller</text>
+<rect x="1404.3" y="1753.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1412.8" y="1760.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
+<text x="1431.8" y="1762.0" font-size="12" fill="#a6b3c4">Battery cell</text>
+<rect x="26.6" y="1777.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1784.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
+<text x="54.0" y="1786.0" font-size="12" fill="#a6b3c4">Inverter module</text>
+<rect x="175.6" y="1777.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="184.0" y="1784.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
+<text x="203.0" y="1786.0" font-size="12" fill="#a6b3c4">Breaker</text>
 </svg>
