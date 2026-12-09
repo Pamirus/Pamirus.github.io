@@ -119,6 +119,8 @@
 <text x="484.0" y="243.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#5fd0e8" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Lift E1: all decks</text>
 <g transform="translate(82.0 222.0)"><rect width="16" height="16" rx="8" fill="#c0703a" stroke="#0b111b"/><path d="M4 11l3-6 2 6 3-6" fill="none" stroke="#0b111b" stroke-width="1.6"/></g>
 <text x="103.0" y="233.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#c0703a" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Riser R0, down to Keel</text>
+<g transform="translate(402.0 222.0)"><rect width="16" height="16" rx="8" fill="#c0703a" stroke="#0b111b"/><path d="M4 11l3-6 2 6 3-6" fill="none" stroke="#0b111b" stroke-width="1.6"/></g>
+<text x="423.0" y="233.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#c0703a" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Riser R1, down to Keel</text>
 </g></g>
 <g id="deck-keel" data-deck="1">
 <rect x="24" y="628" width="1540" height="52" fill="#161f29"/>
@@ -254,6 +256,8 @@
 <text x="484.0" y="243.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#5fd0e8" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Lift E1: all decks</text>
 <g transform="translate(82.0 222.0)"><rect width="16" height="16" rx="8" fill="#c0703a" stroke="#0b111b"/><path d="M4 11l3-6 2 6 3-6" fill="none" stroke="#0b111b" stroke-width="1.6"/></g>
 <text x="103.0" y="233.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#c0703a" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Riser R0, up to Crown</text>
+<g transform="translate(402.0 222.0)"><rect width="16" height="16" rx="8" fill="#c0703a" stroke="#0b111b"/><path d="M4 11l3-6 2 6 3-6" fill="none" stroke="#0b111b" stroke-width="1.6"/></g>
+<text x="423.0" y="233.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#c0703a" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Riser R1, up to Crown</text>
 <rect x="160" y="340" width="80" height="40" rx="4" fill="#2f8fc0" stroke="#d9b43a" stroke-width="2.5"/>
 <g transform="translate(202.0 362.0)"><rect width="16" height="16" rx="8" fill="#2f8fc0" stroke="#0b111b"/><path d="M3 7q2.5-3 5 0t5 0M3 11q2.5-3 5 0t5 0" fill="none" stroke="#fff" stroke-width="1.4"/></g>
 <text x="223.0" y="373.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#82bcd9" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Moon pool, down to Seabed</text>
