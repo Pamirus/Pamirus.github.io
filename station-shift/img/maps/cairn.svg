@@ -1,25 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1488 2126" width="1488" height="2126" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1508 2126" width="1508" height="2126" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Cairn Station: map</title>
 <desc id="d">Plan of Cairn Station: 2 decks stacked on one sheet, from Surface at the top to Ice at the bottom. Each deck has a header with its department, every room carries its name, doors wear their department's colour, and stairs, ladders, a lift and cable risers are marked. The same rooms are listed below the picture.</desc>
 <defs><pattern id="caution" width=".42" height=".42" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".42" height=".42" fill="#d9b43a"/><rect width=".21" height=".42" fill="#1a1a1a"/></pattern></defs>
-<rect width="1488" height="2126" fill="#0b111b"/>
+<rect width="1508" height="2126" fill="#0b111b"/>
 <text x="24" y="38" font-size="26" font-weight="700" fill="#e8edf4">Cairn Station</text>
 <text x="24" y="62" font-size="13" fill="#a6b3c4">2 decks stacked, the top deck first. 76 rooms. Floors and doors are coloured by the department that holds the key.</text>
 <g id="deck-surface" data-deck="1">
-<rect x="24" y="84" width="1440" height="52" fill="#161f29"/>
+<rect x="24" y="84" width="1460" height="52" fill="#161f29"/>
 <rect x="24" y="84" width="8" height="52" fill="#f2a33a"/>
 <text x="46" y="112" font-size="24" font-weight="700" fill="#e8edf4">Surface</text>
 <text x="46" y="129" font-size="12" font-weight="700" fill="#f2a33a" letter-spacing="1">DECK 1</text>
-<text x="1452" y="118" font-size="14" fill="#a6b3c4" text-anchor="end">Command, science, the watch, the living rooms, medical, food, stores and engineering; two Windlocks onto the fenced yard</text>
-<rect x="24" y="136" width="1440" height="1220" fill="#1f2d3c"/>
+<text x="1472" y="118" font-size="14" fill="#a6b3c4" text-anchor="end">Command, science, the watch, the living rooms, medical, food, stores and engineering; two Windlocks onto the fenced yard</text>
+<rect x="24" y="136" width="1460" height="1220" fill="#1f2d3c"/>
 <g transform="translate(24 136)">
 <g transform="scale(20)">
 <g shape-rendering="crispEdges">
-<path fill="#7d8aa0" d="M19 1h5v1h-5zM30 1h1v9h-1zM36 1h1v2h-1zM41 1h23v1h-23zM8 2h11v1h-11zM23 2h7v1h-7zM31 2h5v1h-5zM37 2h5v1h-5zM47 2h1v8h-1zM56 2h1v3h-1zM63 2h1v8h-1zM8 3h1v7h-1zM13 3h1v7h-1zM23 3h1v7h-1zM41 3h1v7h-1zM65 3h7v1h-7zM21 4h2v1h-2zM36 4h2v1h-2zM45 4h2v1h-2zM55 4h1v1h-1zM65 4h1v6h-1zM71 4h1v6h-1zM20 5h1v5h-1zM35 5h1v5h-1zM38 5h1v5h-1zM44 5h1v5h-1zM54 5h1v5h-1zM57 5h1v5h-1zM40 6h1v1h-1zM9 7h3v1h-3zM42 7h1v1h-1zM9 8h1v2h-1zM6 9h2v1h-2zM10 9h2v1h-2zM14 9h5v1h-5zM21 9h1v1h-1zM24 9h4v1h-4zM29 9h1v1h-1zM31 9h1v1h-1zM33 9h1v1h-1zM37 9h1v1h-1zM39 9h2v1h-2zM42 9h1v1h-1zM45 9h1v1h-1zM48 9h3v1h-3zM52 9h2v1h-2zM56 9h1v1h-1zM58 9h2v1h-2zM61 9h2v1h-2zM64 9h1v1h-1zM67 9h4v1h-4zM6 10h1v2h-1zM67 10h1v4h-1zM11 11h1v3h-1zM6 13h5v1h-5zM13 13h4v1h-4zM18 13h4v1h-4zM23 13h6v1h-6zM30 13h10v1h-10zM41 13h6v1h-6zM48 13h14v1h-14zM63 13h4v1h-4zM8 14h1v8h-1zM13 14h1v8h-1zM21 14h1v8h-1zM30 14h1v5h-1zM37 14h1v8h-1zM44 14h2v1h-2zM58 14h1v7h-1zM63 14h1v8h-1zM44 16h4v1h-4zM49 16h3v1h-3zM53 16h3v1h-3zM57 16h1v1h-1zM40 17h2v1h-2zM43 17h2v1h-2zM46 17h1v4h-1zM50 17h1v4h-1zM54 17h1v4h-1zM9 18h1v1h-1zM11 18h2v1h-2zM14 18h3v1h-3zM18 18h3v1h-3zM31 18h2v1h-2zM34 18h3v1h-3zM40 18h1v4h-1zM44 18h1v4h-1zM59 18h3v1h-3zM47 20h3v1h-3zM51 20h3v1h-3zM55 20h3v1h-3zM9 21h4v1h-4zM14 21h7v1h-7zM22 21h6v1h-6zM32 21h5v1h-5zM38 21h2v1h-2zM41 21h3v1h-3zM59 21h4v1h-4zM27 22h1v4h-1zM32 22h1v4h-1zM8 25h8v1h-8zM22 25h5v1h-5zM33 25h5v1h-5zM52 25h12v1h-12zM8 26h1v12h-1zM15 26h8v1h-8zM37 26h1v4h-1zM47 26h6v1h-6zM58 26h1v1h-1zM63 26h1v25h-1zM15 27h1v1h-1zM33 27h4v1h-4zM47 27h1v3h-1zM52 27h1v5h-1zM45 28h2v1h-2zM58 28h1v2h-1zM15 29h2v1h-2zM18 29h2v1h-2zM22 29h3v1h-3zM33 29h1v5h-1zM38 29h7v1h-7zM48 29h1v1h-1zM50 29h2v1h-2zM59 29h1v1h-1zM15 30h1v4h-1zM19 30h1v4h-1zM22 30h1v4h-1zM25 30h1v4h-1zM44 30h1v1h-1zM57 30h1v4h-1zM60 30h1v4h-1zM31 31h1v3h-1zM53 31h1v1h-1zM55 31h2v1h-2zM62 31h1v1h-1zM37 32h1v2h-1zM44 32h1v2h-1zM9 33h2v1h-2zM12 33h3v1h-3zM16 33h3v1h-3zM21 33h1v1h-1zM24 33h1v1h-1zM26 33h2v1h-2zM29 33h2v1h-2zM34 33h2v1h-2zM38 33h3v1h-3zM42 33h2v1h-2zM45 33h4v1h-4zM50 33h4v1h-4zM55 33h2v1h-2zM59 33h1v1h-1zM62 33h1v1h-1zM1 37h7v1h-7zM9 37h4v1h-4zM14 37h1v10h-1zM20 37h3v1h-3zM24 37h8v1h-8zM33 37h7v1h-7zM41 37h6v1h-6zM48 37h3v1h-3zM52 37h1v1h-1zM54 37h1v4h-1zM56 37h4v1h-4zM61 37h2v1h-2zM1 38h1v8h-1zM20 38h1v9h-1zM27 38h1v9h-1zM37 38h1v9h-1zM44 38h1v7h-1zM50 38h1v7h-1zM57 38h1v9h-1zM8 39h1v8h-1zM15 39h2v1h-2zM18 39h2v1h-2zM55 41h2v1h-2zM9 42h4v1h-4zM45 44h5v1h-5zM58 44h3v1h-3zM62 44h1v1h-1zM2 45h6v1h-6zM21 45h6v1h-6zM38 45h6v1h-6zM45 45h1v5h-1zM9 46h5v1h-5zM15 46h5v1h-5zM28 46h9v1h-9zM50 46h7v1h-7zM58 46h4v1h-4zM50 47h1v5h-1zM58 47h1v4h-1zM51 48h6v1h-6zM46 49h4v1h-4zM54 49h1v1h-1zM56 49h1v3h-1zM60 50h3v1h-3zM51 51h4v1h-4z"/>
+<path fill="#7d8aa0" d="M19 1h5v1h-5zM30 1h1v9h-1zM36 1h1v2h-1zM41 1h23v1h-23zM8 2h11v1h-11zM23 2h7v1h-7zM31 2h5v1h-5zM37 2h5v1h-5zM47 2h1v8h-1zM56 2h1v3h-1zM63 2h1v8h-1zM65 2h8v1h-8zM8 3h1v7h-1zM13 3h1v7h-1zM23 3h1v7h-1zM41 3h1v7h-1zM65 3h1v7h-1zM72 3h1v7h-1zM21 4h2v1h-2zM36 4h2v1h-2zM45 4h2v1h-2zM55 4h1v1h-1zM20 5h1v5h-1zM35 5h1v5h-1zM38 5h1v5h-1zM44 5h1v5h-1zM54 5h1v5h-1zM57 5h1v5h-1zM40 6h1v1h-1zM9 7h3v1h-3zM42 7h1v1h-1zM9 8h1v2h-1zM6 9h2v1h-2zM10 9h2v1h-2zM14 9h5v1h-5zM21 9h1v1h-1zM24 9h4v1h-4zM29 9h1v1h-1zM31 9h1v1h-1zM33 9h1v1h-1zM37 9h1v1h-1zM39 9h2v1h-2zM42 9h1v1h-1zM45 9h1v1h-1zM48 9h3v1h-3zM52 9h2v1h-2zM56 9h1v1h-1zM58 9h2v1h-2zM61 9h2v1h-2zM64 9h1v1h-1zM67 9h5v1h-5zM6 10h1v2h-1zM67 10h1v4h-1zM11 11h1v3h-1zM6 13h5v1h-5zM13 13h4v1h-4zM18 13h4v1h-4zM23 13h6v1h-6zM30 13h10v1h-10zM41 13h6v1h-6zM48 13h14v1h-14zM63 13h4v1h-4zM7 14h1v5h-1zM13 14h1v8h-1zM21 14h1v8h-1zM30 14h1v5h-1zM37 14h1v8h-1zM44 14h2v1h-2zM58 14h1v7h-1zM63 14h1v8h-1zM44 16h4v1h-4zM49 16h3v1h-3zM53 16h3v1h-3zM57 16h1v1h-1zM40 17h2v1h-2zM43 17h2v1h-2zM46 17h1v4h-1zM50 17h1v4h-1zM54 17h1v4h-1zM8 18h2v1h-2zM11 18h2v1h-2zM14 18h3v1h-3zM18 18h3v1h-3zM31 18h2v1h-2zM34 18h3v1h-3zM40 18h1v4h-1zM44 18h1v4h-1zM59 18h3v1h-3zM8 19h1v3h-1zM47 20h3v1h-3zM51 20h3v1h-3zM55 20h3v1h-3zM9 21h4v1h-4zM14 21h7v1h-7zM22 21h6v1h-6zM32 21h5v1h-5zM38 21h2v1h-2zM41 21h3v1h-3zM59 21h4v1h-4zM27 22h1v4h-1zM32 22h1v4h-1zM8 25h8v1h-8zM22 25h5v1h-5zM33 25h5v1h-5zM52 25h12v1h-12zM8 26h1v12h-1zM15 26h8v1h-8zM37 26h1v4h-1zM47 26h6v1h-6zM58 26h1v1h-1zM63 26h1v25h-1zM15 27h1v1h-1zM33 27h4v1h-4zM47 27h1v3h-1zM52 27h1v5h-1zM45 28h2v1h-2zM58 28h1v2h-1zM15 29h2v1h-2zM18 29h2v1h-2zM22 29h3v1h-3zM33 29h1v5h-1zM38 29h7v1h-7zM48 29h1v1h-1zM50 29h2v1h-2zM59 29h1v1h-1zM15 30h1v4h-1zM19 30h1v4h-1zM22 30h1v4h-1zM25 30h1v4h-1zM44 30h1v1h-1zM57 30h1v4h-1zM60 30h1v4h-1zM31 31h1v3h-1zM53 31h1v1h-1zM55 31h2v1h-2zM62 31h1v1h-1zM37 32h1v2h-1zM44 32h1v2h-1zM9 33h2v1h-2zM12 33h3v1h-3zM16 33h3v1h-3zM21 33h1v1h-1zM24 33h1v1h-1zM26 33h2v1h-2zM29 33h2v1h-2zM34 33h2v1h-2zM38 33h3v1h-3zM42 33h2v1h-2zM45 33h4v1h-4zM50 33h4v1h-4zM55 33h2v1h-2zM59 33h1v1h-1zM62 33h1v1h-1zM1 37h7v1h-7zM9 37h4v1h-4zM14 37h1v10h-1zM20 37h3v1h-3zM24 37h8v1h-8zM33 37h7v1h-7zM41 37h6v1h-6zM48 37h3v1h-3zM52 37h1v1h-1zM54 37h1v4h-1zM56 37h4v1h-4zM61 37h2v1h-2zM1 38h1v8h-1zM20 38h1v9h-1zM27 38h1v9h-1zM37 38h1v9h-1zM44 38h1v7h-1zM50 38h1v7h-1zM57 38h1v9h-1zM8 39h1v8h-1zM15 39h2v1h-2zM18 39h2v1h-2zM55 41h2v1h-2zM9 42h4v1h-4zM45 44h5v1h-5zM58 44h3v1h-3zM62 44h1v1h-1zM2 45h6v1h-6zM21 45h6v1h-6zM38 45h6v1h-6zM45 45h1v5h-1zM9 46h5v1h-5zM15 46h5v1h-5zM28 46h9v1h-9zM50 46h7v1h-7zM58 46h4v1h-4zM50 47h1v5h-1zM58 47h1v4h-1zM51 48h6v1h-6zM46 49h4v1h-4zM54 49h1v1h-1zM56 49h1v3h-1zM60 50h3v1h-3zM51 51h4v1h-4z"/>
 <path fill="#273c76" d="M19 2h4v2h-4zM14 3h5v6h-5zM24 3h6v6h-6zM31 3h6v1h-6zM38 3h3v2h-3zM19 4h2v1h-2zM31 4h5v1h-5zM19 5h1v4h-1zM31 5h4v4h-4zM39 5h2v1h-2zM39 7h2v2h-2zM32 9h1v1h-1z"/>
 <path fill="#52417c" d="M42 2h5v2h-5zM48 2h8v2h-8zM57 2h6v3h-6zM42 4h3v1h-3zM48 4h7v1h-7zM42 5h2v2h-2zM48 5h6v4h-6zM58 5h5v4h-5zM42 8h2v1h-2z"/>
-<path fill="#22303f" d="M9 3h4v4h-4zM10 8h3v1h-3zM9 14h4v4h-4zM14 14h7v4h-7zM59 14h4v4h-4zM9 19h4v2h-4zM14 19h7v2h-7zM59 19h4v2h-4zM23 26h14v1h-14zM23 27h10v2h-10zM34 28h3v5h-3zM25 29h8v1h-8zM31 30h2v1h-2zM32 31h1v2h-1zM37 31h1v1h-1zM9 38h5v4h-5zM58 38h5v6h-5zM58 45h5v1h-5zM51 49h3v2h-3zM55 49h1v2h-1z"/>
-<path fill="#5d6e86" d="M66 4h5v5h-5zM7 10h4v3h-4zM12 10h55v3h-55zM22 14h8v7h-8zM31 14h6v4h-6zM30 19h7v2h-7zM28 21h4v5h-4zM9 34h54v3h-54zM15 37h5v2h-5zM59 47h4v3h-4z"/>
+<path fill="#22303f" d="M9 3h4v4h-4zM10 8h3v1h-3zM8 14h5v4h-5zM14 14h7v4h-7zM59 14h4v4h-4zM9 19h4v2h-4zM14 19h7v2h-7zM59 19h4v2h-4zM23 26h14v1h-14zM23 27h10v2h-10zM34 28h3v5h-3zM25 29h8v1h-8zM31 30h2v1h-2zM32 31h1v2h-1zM37 31h1v1h-1zM9 38h5v4h-5zM58 38h5v6h-5zM58 45h5v1h-5zM51 49h3v2h-3zM55 49h1v2h-1z"/>
+<path fill="#5d6e86" d="M66 3h6v6h-6zM7 10h4v3h-4zM12 10h55v3h-55zM22 14h8v7h-8zM31 14h6v4h-6zM30 19h7v2h-7zM28 21h4v5h-4zM9 34h54v3h-54zM15 37h5v2h-5zM59 47h4v3h-4z"/>
 <path fill="#2e2520" d="M21 5h2v4h-2zM36 5h2v4h-2zM45 5h2v4h-2zM55 5h2v4h-2zM23 30h2v3h-2zM58 30h2v3h-2zM55 38h2v3h-2z"/>
 <path fill="#9fb6c9" d="M0 9h2v5h-2zM3 9h3v12h-3zM2 10h1v3h-1zM1 14h2v1h-2zM0 16h1v12h-1zM1 17h2v4h-2zM4 21h2v14h-2zM1 22h3v1h-3zM3 23h1v7h-1zM1 25h2v1h-2zM1 26h1v2h-1zM2 27h1v1h-1zM0 29h3v1h-3zM0 30h1v2h-1zM1 31h3v1h-3zM2 32h2v3h-2zM66 33h6v4h-6zM66 37h1v3h-1zM70 37h2v18h-2zM67 38h3v3h-3zM68 41h2v4h-2zM66 44h2v1h-2zM66 45h1v10h-1zM67 46h3v9h-3zM18 49h1v10h-1zM20 49h1v9h-1zM22 49h1v2h-1zM25 49h3v9h-3zM34 49h1v10h-1zM57 49h1v6h-1zM64 49h2v4h-2zM8 50h1v9h-1zM11 50h1v10h-1zM16 50h2v1h-2zM19 50h1v8h-1zM21 50h1v10h-1zM28 50h1v10h-1zM36 50h14v5h-14zM12 51h1v7h-1zM14 51h1v9h-1zM17 51h1v8h-1zM24 51h1v9h-1zM33 51h1v9h-1zM35 51h1v9h-1zM58 51h6v3h-6zM6 52h2v4h-2zM9 52h2v7h-2zM13 52h1v6h-1zM15 52h2v7h-2zM22 52h2v7h-2zM29 52h1v7h-1zM32 52h1v6h-1zM50 52h7v3h-7zM30 53h2v5h-2zM65 53h1v2h-1zM61 54h1v1h-1zM63 54h2v1h-2zM36 55h4v2h-4zM7 56h1v2h-1zM36 57h2v3h-2zM30 58h1v1h-1zM10 59h1v1h-1zM23 59h1v1h-1z"/>
 <path fill="#6b343d" d="M38 14h6v3h-6zM46 14h12v2h-12zM45 15h1v1h-1zM38 17h2v4h-2zM47 17h3v3h-3zM51 17h3v3h-3zM55 17h3v3h-3zM41 18h3v3h-3z"/>
@@ -30,7 +30,7 @@
 <path fill="#716b37" d="M51 37h1v9h-1zM52 38h2v8h-2zM54 41h1v5h-1zM55 42h2v4h-2zM46 45h4v4h-4z"/>
 <path fill="#745434" d="M2 38h6v7h-6zM21 38h6v7h-6zM28 38h9v8h-9zM38 38h6v7h-6zM45 38h5v6h-5zM15 40h5v6h-5zM9 43h5v3h-5z"/>
 </g>
-<path fill="#7fc4ea" d="M19.18 1.18h.64v.64h-.64zM20.18 1.18h.64v.64h-.64zM43.18 1.18h.64v.64h-.64zM44.18 1.18h.64v.64h-.64zM45.18 1.18h.64v.64h-.64zM49.18 1.18h.64v.64h-.64zM50.18 1.18h.64v.64h-.64zM53.18 1.18h.64v.64h-.64zM54.18 1.18h.64v.64h-.64zM58.18 1.18h.64v.64h-.64zM59.18 1.18h.64v.64h-.64zM60.18 1.18h.64v.64h-.64zM61.18 1.18h.64v.64h-.64zM15.18 2.18h.64v.64h-.64zM16.18 2.18h.64v.64h-.64zM25.18 2.18h.64v.64h-.64zM26.18 2.18h.64v.64h-.64zM27.18 2.18h.64v.64h-.64zM32.18 2.18h.64v.64h-.64zM33.18 2.18h.64v.64h-.64zM34.18 2.18h.64v.64h-.64zM37.18 2.18h.64v.64h-.64zM38.18 2.18h.64v.64h-.64zM8.18 3.18h.64v.64h-.64zM63.18 3.18h.64v.64h-.64zM8.18 4.18h.64v.64h-.64zM63.18 4.18h.64v.64h-.64zM8.18 5.18h.64v.64h-.64zM63.18 5.18h.64v.64h-.64zM8.18 6.18h.64v.64h-.64zM16.18 9.18h.64v.64h-.64zM17.18 9.18h.64v.64h-.64zM24.18 9.18h.64v.64h-.64zM25.18 9.18h.64v.64h-.64zM29.18 9.18h.64v.64h-.64zM42.18 9.18h.64v.64h-.64zM48.18 9.18h.64v.64h-.64zM50.18 9.18h.64v.64h-.64zM52.18 9.18h.64v.64h-.64zM53.18 9.18h.64v.64h-.64zM58.18 9.18h.64v.64h-.64zM59.18 9.18h.64v.64h-.64zM61.18 9.18h.64v.64h-.64zM62.18 9.18h.64v.64h-.64zM6.18 10.18h.64v.64h-.64zM67.18 10.18h.64v.64h-.64zM6.18 11.18h.64v.64h-.64zM67.18 11.18h.64v.64h-.64zM67.18 12.18h.64v.64h-.64zM32.18 13.18h.64v.64h-.64zM33.18 13.18h.64v.64h-.64zM34.18 13.18h.64v.64h-.64zM35.18 13.18h.64v.64h-.64zM39.18 13.18h.64v.64h-.64zM42.18 13.18h.64v.64h-.64zM64.18 13.18h.64v.64h-.64zM65.18 13.18h.64v.64h-.64zM66.18 13.18h.64v.64h-.64zM58.18 14.18h.64v.64h-.64zM8.18 15.18h.64v.64h-.64zM37.18 15.18h.64v.64h-.64zM58.18 15.18h.64v.64h-.64zM63.18 15.18h.64v.64h-.64zM8.18 16.18h.64v.64h-.64zM37.18 16.18h.64v.64h-.64zM45.18 16.18h.64v.64h-.64zM63.18 16.18h.64v.64h-.64zM37.18 17.18h.64v.64h-.64zM63.18 18.18h.64v.64h-.64zM37.18 19.18h.64v.64h-.64zM48.18 20.18h.64v.64h-.64zM52.18 20.18h.64v.64h-.64zM56.18 20.18h.64v.64h-.64zM9.18 21.18h.64v.64h-.64zM10.18 21.18h.64v.64h-.64zM11.18 21.18h.64v.64h-.64zM15.18 21.18h.64v.64h-.64zM23.18 21.18h.64v.64h-.64zM24.18 21.18h.64v.64h-.64zM25.18 21.18h.64v.64h-.64zM33.18 21.18h.64v.64h-.64zM34.18 21.18h.64v.64h-.64zM35.18 21.18h.64v.64h-.64zM38.18 21.18h.64v.64h-.64zM41.18 21.18h.64v.64h-.64zM42.18 21.18h.64v.64h-.64zM59.18 21.18h.64v.64h-.64zM60.18 21.18h.64v.64h-.64zM61.18 21.18h.64v.64h-.64zM27.18 22.18h.64v.64h-.64zM32.18 22.18h.64v.64h-.64zM27.18 23.18h.64v.64h-.64zM32.18 23.18h.64v.64h-.64zM27.18 24.18h.64v.64h-.64zM32.18 24.18h.64v.64h-.64zM10.18 25.18h.64v.64h-.64zM11.18 25.18h.64v.64h-.64zM12.18 25.18h.64v.64h-.64zM13.18 25.18h.64v.64h-.64zM23.18 25.18h.64v.64h-.64zM24.18 25.18h.64v.64h-.64zM34.18 25.18h.64v.64h-.64zM35.18 25.18h.64v.64h-.64zM54.18 25.18h.64v.64h-.64zM55.18 25.18h.64v.64h-.64zM56.18 25.18h.64v.64h-.64zM59.18 25.18h.64v.64h-.64zM17.18 26.18h.64v.64h-.64zM18.18 26.18h.64v.64h-.64zM19.18 26.18h.64v.64h-.64zM50.18 26.18h.64v.64h-.64zM8.18 27.18h.64v.64h-.64zM8.18 28.18h.64v.64h-.64zM37.18 28.18h.64v.64h-.64zM45.18 28.18h.64v.64h-.64zM8.18 29.18h.64v.64h-.64zM41.18 29.18h.64v.64h-.64zM42.18 29.18h.64v.64h-.64zM63.18 32.18h.64v.64h-.64zM9.18 33.18h.64v.64h-.64zM10.18 33.18h.64v.64h-.64zM13.18 33.18h.64v.64h-.64zM14.18 33.18h.64v.64h-.64zM17.18 33.18h.64v.64h-.64zM21.18 33.18h.64v.64h-.64zM27.18 33.18h.64v.64h-.64zM29.18 33.18h.64v.64h-.64zM30.18 33.18h.64v.64h-.64zM35.18 33.18h.64v.64h-.64zM42.18 33.18h.64v.64h-.64zM47.18 33.18h.64v.64h-.64zM48.18 33.18h.64v.64h-.64zM51.18 33.18h.64v.64h-.64zM53.18 33.18h.64v.64h-.64zM8.18 34.18h.64v.64h-.64zM63.18 34.18h.64v.64h-.64zM8.18 35.18h.64v.64h-.64zM63.18 35.18h.64v.64h-.64zM8.18 36.18h.64v.64h-.64zM63.18 36.18h.64v.64h-.64zM12.18 37.18h.64v.64h-.64zM21.18 37.18h.64v.64h-.64zM22.18 37.18h.64v.64h-.64zM24.18 37.18h.64v.64h-.64zM26.18 37.18h.64v.64h-.64zM28.18 37.18h.64v.64h-.64zM31.18 37.18h.64v.64h-.64zM33.18 37.18h.64v.64h-.64zM34.18 37.18h.64v.64h-.64zM38.18 37.18h.64v.64h-.64zM39.18 37.18h.64v.64h-.64zM41.18 37.18h.64v.64h-.64zM42.18 37.18h.64v.64h-.64zM43.18 37.18h.64v.64h-.64zM45.18 37.18h.64v.64h-.64zM46.18 37.18h.64v.64h-.64zM48.18 37.18h.64v.64h-.64zM49.18 37.18h.64v.64h-.64zM52.18 37.18h.64v.64h-.64zM58.18 37.18h.64v.64h-.64zM59.18 37.18h.64v.64h-.64zM61.18 37.18h.64v.64h-.64zM14.18 38.18h.64v.64h-.64zM20.18 38.18h.64v.64h-.64zM63.18 38.18h.64v.64h-.64zM1.18 39.18h.64v.64h-.64zM8.18 39.18h.64v.64h-.64zM15.18 39.18h.64v.64h-.64zM16.18 39.18h.64v.64h-.64zM18.18 39.18h.64v.64h-.64zM19.18 39.18h.64v.64h-.64zM63.18 39.18h.64v.64h-.64zM1.18 40.18h.64v.64h-.64zM63.18 40.18h.64v.64h-.64zM1.18 42.18h.64v.64h-.64zM1.18 43.18h.64v.64h-.64zM8.18 43.18h.64v.64h-.64zM8.18 44.18h.64v.64h-.64zM46.18 44.18h.64v.64h-.64zM47.18 44.18h.64v.64h-.64zM48.18 44.18h.64v.64h-.64zM22.18 45.18h.64v.64h-.64zM23.18 45.18h.64v.64h-.64zM24.18 45.18h.64v.64h-.64zM39.18 45.18h.64v.64h-.64zM40.18 45.18h.64v.64h-.64zM41.18 45.18h.64v.64h-.64zM63.18 45.18h.64v.64h-.64zM10.18 46.18h.64v.64h-.64zM11.18 46.18h.64v.64h-.64zM16.18 46.18h.64v.64h-.64zM17.18 46.18h.64v.64h-.64zM18.18 46.18h.64v.64h-.64zM29.18 46.18h.64v.64h-.64zM30.18 46.18h.64v.64h-.64zM31.18 46.18h.64v.64h-.64zM33.18 46.18h.64v.64h-.64zM34.18 46.18h.64v.64h-.64zM45.18 46.18h.64v.64h-.64zM53.18 46.18h.64v.64h-.64zM54.18 46.18h.64v.64h-.64zM55.18 46.18h.64v.64h-.64zM45.18 47.18h.64v.64h-.64zM46.18 49.18h.64v.64h-.64zM47.18 49.18h.64v.64h-.64zM56.18 49.18h.64v.64h-.64zM61.18 50.18h.64v.64h-.64zM51.18 51.18h.64v.64h-.64zM52.18 51.18h.64v.64h-.64z"/>
+<path fill="#7fc4ea" d="M19.18 1.18h.64v.64h-.64zM20.18 1.18h.64v.64h-.64zM43.18 1.18h.64v.64h-.64zM44.18 1.18h.64v.64h-.64zM45.18 1.18h.64v.64h-.64zM49.18 1.18h.64v.64h-.64zM50.18 1.18h.64v.64h-.64zM53.18 1.18h.64v.64h-.64zM54.18 1.18h.64v.64h-.64zM58.18 1.18h.64v.64h-.64zM59.18 1.18h.64v.64h-.64zM60.18 1.18h.64v.64h-.64zM61.18 1.18h.64v.64h-.64zM15.18 2.18h.64v.64h-.64zM16.18 2.18h.64v.64h-.64zM25.18 2.18h.64v.64h-.64zM26.18 2.18h.64v.64h-.64zM27.18 2.18h.64v.64h-.64zM32.18 2.18h.64v.64h-.64zM33.18 2.18h.64v.64h-.64zM34.18 2.18h.64v.64h-.64zM37.18 2.18h.64v.64h-.64zM38.18 2.18h.64v.64h-.64zM8.18 3.18h.64v.64h-.64zM63.18 3.18h.64v.64h-.64zM8.18 4.18h.64v.64h-.64zM63.18 4.18h.64v.64h-.64zM8.18 5.18h.64v.64h-.64zM63.18 5.18h.64v.64h-.64zM8.18 6.18h.64v.64h-.64zM16.18 9.18h.64v.64h-.64zM17.18 9.18h.64v.64h-.64zM24.18 9.18h.64v.64h-.64zM25.18 9.18h.64v.64h-.64zM29.18 9.18h.64v.64h-.64zM42.18 9.18h.64v.64h-.64zM48.18 9.18h.64v.64h-.64zM50.18 9.18h.64v.64h-.64zM52.18 9.18h.64v.64h-.64zM53.18 9.18h.64v.64h-.64zM58.18 9.18h.64v.64h-.64zM59.18 9.18h.64v.64h-.64zM61.18 9.18h.64v.64h-.64zM62.18 9.18h.64v.64h-.64zM6.18 10.18h.64v.64h-.64zM67.18 10.18h.64v.64h-.64zM6.18 11.18h.64v.64h-.64zM67.18 11.18h.64v.64h-.64zM67.18 12.18h.64v.64h-.64zM32.18 13.18h.64v.64h-.64zM33.18 13.18h.64v.64h-.64zM34.18 13.18h.64v.64h-.64zM35.18 13.18h.64v.64h-.64zM39.18 13.18h.64v.64h-.64zM42.18 13.18h.64v.64h-.64zM64.18 13.18h.64v.64h-.64zM65.18 13.18h.64v.64h-.64zM66.18 13.18h.64v.64h-.64zM58.18 14.18h.64v.64h-.64zM7.18 15.18h.64v.64h-.64zM37.18 15.18h.64v.64h-.64zM58.18 15.18h.64v.64h-.64zM63.18 15.18h.64v.64h-.64zM7.18 16.18h.64v.64h-.64zM37.18 16.18h.64v.64h-.64zM45.18 16.18h.64v.64h-.64zM63.18 16.18h.64v.64h-.64zM37.18 17.18h.64v.64h-.64zM63.18 18.18h.64v.64h-.64zM37.18 19.18h.64v.64h-.64zM48.18 20.18h.64v.64h-.64zM52.18 20.18h.64v.64h-.64zM56.18 20.18h.64v.64h-.64zM9.18 21.18h.64v.64h-.64zM10.18 21.18h.64v.64h-.64zM11.18 21.18h.64v.64h-.64zM15.18 21.18h.64v.64h-.64zM23.18 21.18h.64v.64h-.64zM24.18 21.18h.64v.64h-.64zM25.18 21.18h.64v.64h-.64zM33.18 21.18h.64v.64h-.64zM34.18 21.18h.64v.64h-.64zM35.18 21.18h.64v.64h-.64zM38.18 21.18h.64v.64h-.64zM41.18 21.18h.64v.64h-.64zM42.18 21.18h.64v.64h-.64zM59.18 21.18h.64v.64h-.64zM60.18 21.18h.64v.64h-.64zM61.18 21.18h.64v.64h-.64zM27.18 22.18h.64v.64h-.64zM32.18 22.18h.64v.64h-.64zM27.18 23.18h.64v.64h-.64zM32.18 23.18h.64v.64h-.64zM27.18 24.18h.64v.64h-.64zM32.18 24.18h.64v.64h-.64zM10.18 25.18h.64v.64h-.64zM11.18 25.18h.64v.64h-.64zM12.18 25.18h.64v.64h-.64zM13.18 25.18h.64v.64h-.64zM23.18 25.18h.64v.64h-.64zM24.18 25.18h.64v.64h-.64zM34.18 25.18h.64v.64h-.64zM35.18 25.18h.64v.64h-.64zM54.18 25.18h.64v.64h-.64zM55.18 25.18h.64v.64h-.64zM56.18 25.18h.64v.64h-.64zM59.18 25.18h.64v.64h-.64zM17.18 26.18h.64v.64h-.64zM18.18 26.18h.64v.64h-.64zM19.18 26.18h.64v.64h-.64zM50.18 26.18h.64v.64h-.64zM8.18 27.18h.64v.64h-.64zM8.18 28.18h.64v.64h-.64zM37.18 28.18h.64v.64h-.64zM45.18 28.18h.64v.64h-.64zM8.18 29.18h.64v.64h-.64zM41.18 29.18h.64v.64h-.64zM42.18 29.18h.64v.64h-.64zM63.18 32.18h.64v.64h-.64zM9.18 33.18h.64v.64h-.64zM10.18 33.18h.64v.64h-.64zM13.18 33.18h.64v.64h-.64zM14.18 33.18h.64v.64h-.64zM17.18 33.18h.64v.64h-.64zM21.18 33.18h.64v.64h-.64zM27.18 33.18h.64v.64h-.64zM29.18 33.18h.64v.64h-.64zM30.18 33.18h.64v.64h-.64zM35.18 33.18h.64v.64h-.64zM42.18 33.18h.64v.64h-.64zM47.18 33.18h.64v.64h-.64zM48.18 33.18h.64v.64h-.64zM51.18 33.18h.64v.64h-.64zM53.18 33.18h.64v.64h-.64zM8.18 34.18h.64v.64h-.64zM63.18 34.18h.64v.64h-.64zM8.18 35.18h.64v.64h-.64zM63.18 35.18h.64v.64h-.64zM8.18 36.18h.64v.64h-.64zM63.18 36.18h.64v.64h-.64zM12.18 37.18h.64v.64h-.64zM21.18 37.18h.64v.64h-.64zM22.18 37.18h.64v.64h-.64zM24.18 37.18h.64v.64h-.64zM26.18 37.18h.64v.64h-.64zM28.18 37.18h.64v.64h-.64zM31.18 37.18h.64v.64h-.64zM33.18 37.18h.64v.64h-.64zM34.18 37.18h.64v.64h-.64zM38.18 37.18h.64v.64h-.64zM39.18 37.18h.64v.64h-.64zM41.18 37.18h.64v.64h-.64zM42.18 37.18h.64v.64h-.64zM43.18 37.18h.64v.64h-.64zM45.18 37.18h.64v.64h-.64zM46.18 37.18h.64v.64h-.64zM48.18 37.18h.64v.64h-.64zM49.18 37.18h.64v.64h-.64zM52.18 37.18h.64v.64h-.64zM58.18 37.18h.64v.64h-.64zM59.18 37.18h.64v.64h-.64zM61.18 37.18h.64v.64h-.64zM14.18 38.18h.64v.64h-.64zM20.18 38.18h.64v.64h-.64zM63.18 38.18h.64v.64h-.64zM1.18 39.18h.64v.64h-.64zM8.18 39.18h.64v.64h-.64zM15.18 39.18h.64v.64h-.64zM16.18 39.18h.64v.64h-.64zM18.18 39.18h.64v.64h-.64zM19.18 39.18h.64v.64h-.64zM63.18 39.18h.64v.64h-.64zM1.18 40.18h.64v.64h-.64zM63.18 40.18h.64v.64h-.64zM1.18 42.18h.64v.64h-.64zM1.18 43.18h.64v.64h-.64zM8.18 43.18h.64v.64h-.64zM8.18 44.18h.64v.64h-.64zM46.18 44.18h.64v.64h-.64zM47.18 44.18h.64v.64h-.64zM48.18 44.18h.64v.64h-.64zM22.18 45.18h.64v.64h-.64zM23.18 45.18h.64v.64h-.64zM24.18 45.18h.64v.64h-.64zM39.18 45.18h.64v.64h-.64zM40.18 45.18h.64v.64h-.64zM41.18 45.18h.64v.64h-.64zM63.18 45.18h.64v.64h-.64zM10.18 46.18h.64v.64h-.64zM11.18 46.18h.64v.64h-.64zM16.18 46.18h.64v.64h-.64zM17.18 46.18h.64v.64h-.64zM18.18 46.18h.64v.64h-.64zM29.18 46.18h.64v.64h-.64zM30.18 46.18h.64v.64h-.64zM31.18 46.18h.64v.64h-.64zM33.18 46.18h.64v.64h-.64zM34.18 46.18h.64v.64h-.64zM45.18 46.18h.64v.64h-.64zM53.18 46.18h.64v.64h-.64zM54.18 46.18h.64v.64h-.64zM55.18 46.18h.64v.64h-.64zM45.18 47.18h.64v.64h-.64zM46.18 49.18h.64v.64h-.64zM47.18 49.18h.64v.64h-.64zM56.18 49.18h.64v.64h-.64zM61.18 50.18h.64v.64h-.64zM51.18 51.18h.64v.64h-.64zM52.18 51.18h.64v.64h-.64z"/>
 <path fill="#2f4fc8" stroke="#0b111b" stroke-width=".1" d="M37.05 3.05h.9v.9h-.9zM39.05 6.05h.9v.9h-.9zM19.05 9.05h.9v.9h-.9zM28.05 9.05h.9v.9h-.9zM34.05 9.05h.9v.9h-.9z"/>
 <path fill="url(#caution)" stroke="#0b111b" stroke-width=".1" d="M12.05 7.05h.9v.9h-.9zM12.05 9.05h.9v.9h-.9zM22.05 9.05h.9v.9h-.9zM36.05 9.05h.9v.9h-.9zM46.05 9.05h.9v.9h-.9zM55.05 9.05h.9v.9h-.9zM23.05 33.05h.9v.9h-.9zM58.05 33.05h.9v.9h-.9zM13.05 37.05h.9v.9h-.9zM55.05 37.05h.9v.9h-.9z"/>
 <path fill="#9a5ad8" stroke="#0b111b" stroke-width=".1" d="M43.05 7.05h.9v.9h-.9zM43.05 9.05h.9v.9h-.9zM51.05 9.05h.9v.9h-.9zM60.05 9.05h.9v.9h-.9z"/>
@@ -60,7 +60,7 @@
 <text font-size="15.0" stroke-width="4.5"><title>Sky Lab</title><tspan x="870.0" y="77.0">Sky</tspan><tspan x="870.0" y="93.5">Lab</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Research and Development</title><tspan x="1020.0" y="97.0">Research and</tspan><tspan x="1020.0" y="113.5">Development</tspan></text>
 <text x="1210.0" y="115.2" font-size="15.0" stroke-width="4.5">Robotics</text>
-<text x="220.0" y="315.2" font-size="15.0" stroke-width="4.5">Chapel</text>
+<text x="210.0" y="315.2" font-size="15.0" stroke-width="4.5">Chapel</text>
 <text font-size="15.0" stroke-width="4.5"><title>Crew Quarters</title><tspan x="350.0" y="317.0">Crew</tspan><tspan x="350.0" y="333.5">Quarters</tspan></text>
 <text x="540.0" y="395.2" font-size="15.0" stroke-width="4.5">Commons Hub</text>
 <text x="820.0" y="335.2" font-size="15.0" stroke-width="4.5">Watch Office</text>
@@ -86,7 +86,7 @@
 <text font-size="15.0" stroke-width="4.5"><title>Sled Shed</title><tspan x="1210.0" y="817.0">Sled</tspan><tspan x="1210.0" y="833.5">Shed</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Windlock West</title><tspan x="180.0" y="217.0">Windlock</tspan><tspan x="180.0" y="233.5">West</tspan></text>
 <text font-size="12.4" stroke-width="3.7"><title>Windlock South</title><tspan x="1210.0" y="957.5">Windlock</tspan><tspan x="1210.0" y="971.1">South</tspan></text>
-<text x="1370.0" y="135.2" font-size="15.0" stroke-width="4.5">Crew Plane</text>
+<text font-size="15.0" stroke-width="4.5"><title>Crew Plane</title><tspan x="1380.0" y="117.0">Crew</tspan><tspan x="1380.0" y="133.5">Plane</tspan></text>
 <text x="100.0" y="835.2" font-size="15.0" stroke-width="4.5">Air Works</text>
 <text font-size="15.0" stroke-width="4.5"><title>Haul Hut</title><tspan x="1050.0" y="997.0">Haul</tspan><tspan x="1050.0" y="1013.5">Hut</tspan></text>
 <text x="860.0" y="172.3" font-size="6.5" stroke-width="1.9">Sky Lab Entry</text>
@@ -249,12 +249,12 @@
 <text x="643.0" y="513.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#c0703a" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Riser R1, down to Ice</text>
 </g></g>
 <g id="deck-ice" data-deck="0">
-<rect x="24" y="1388" width="1440" height="52" fill="#161f29"/>
+<rect x="24" y="1388" width="1460" height="52" fill="#161f29"/>
 <rect x="24" y="1388" width="8" height="52" fill="#9fb6c9"/>
 <text x="46" y="1416" font-size="24" font-weight="700" fill="#e8edf4">Ice</text>
 <text x="46" y="1433" font-size="12" font-weight="700" fill="#9fb6c9" letter-spacing="1">DECK 0</text>
-<text x="1452" y="1422" font-size="14" fill="#a6b3c4" text-anchor="end">The core lab and library, the cold stores and the seed vault, the disposal plant, the drill dock, the geothermal tap and the fuel store</text>
-<rect x="24" y="1440" width="1440" height="460" fill="#1f2d3c"/>
+<text x="1472" y="1422" font-size="14" fill="#a6b3c4" text-anchor="end">The core lab and library, the cold stores and the seed vault, the disposal plant, the drill dock, the geothermal tap and the fuel store</text>
+<rect x="24" y="1440" width="1460" height="460" fill="#1f2d3c"/>
 <g transform="translate(24 1440)">
 <g transform="scale(20)">
 <g shape-rendering="crispEdges">
@@ -347,108 +347,108 @@
 <text x="1105.6" y="1970.0" font-size="12" fill="#a6b3c4">Crawlway door</text>
 <rect x="1211.4" y="1960.0" width="22" height="12" fill="#5d6e86" stroke="#7d8aa0" stroke-width=".8"/>
 <text x="1241.4" y="1970.0" font-size="12" fill="#a6b3c4">Hallway or tube</text>
-<rect x="24.0" y="1984.0" width="22" height="12" fill="#2e2520" stroke="#7d8aa0" stroke-width=".8"/>
-<text x="54.0" y="1994.0" font-size="12" fill="#a6b3c4">Crawlways</text>
-<rect x="133.4" y="1984.0" width="22" height="12" fill="#7fc4ea" stroke="#7d8aa0" stroke-width=".8"/>
-<text x="163.4" y="1994.0" font-size="12" fill="#a6b3c4">Window</text>
-<rect x="223.0" y="1984.0" width="22" height="12" fill="#9fb6c9" stroke="#7d8aa0" stroke-width=".8"/>
-<text x="253.0" y="1994.0" font-size="12" fill="#a6b3c4">Ice yard</text>
-<rect x="325.8" y="1984.0" width="22" height="12" fill="#e0702a" stroke="#7d8aa0" stroke-width=".8"/>
-<text x="355.8" y="1994.0" font-size="12" fill="#a6b3c4">Snow fence</text>
-<rect x="441.8" y="1984.0" width="22" height="12" fill="#58d68d" stroke="#7d8aa0" stroke-width=".8"/>
-<text x="471.8" y="1994.0" font-size="12" fill="#a6b3c4">Power panel</text>
-<g transform="translate(567.4 1982.0)"><rect width="16" height="16" rx="3" fill="#e6c45c" stroke="#0b111b"/><path d="M3 13h4v-4h4v-4h3" fill="none" stroke="#0b111b" stroke-width="1.9"/></g>
-<text x="594.4" y="1994.0" font-size="12" fill="#a6b3c4">Stairs</text>
-<g transform="translate(657.0 1982.0)"><rect width="16" height="16" rx="3" fill="#5fd0e8" stroke="#0b111b"/><path d="M8 2l4 5H4zM8 14l4-5H4z" fill="#0b111b"/></g>
-<text x="684.0" y="1994.0" font-size="12" fill="#a6b3c4">Lift (a cart lift to every station deck)</text>
-<g transform="translate(971.0 1982.0)"><rect width="16" height="16" rx="8" fill="#c0703a" stroke="#0b111b"/><path d="M4 11l3-6 2 6 3-6" fill="none" stroke="#0b111b" stroke-width="1.6"/></g>
-<text x="998.0" y="1994.0" font-size="12" fill="#a6b3c4">Cable riser</text>
-<rect x="1093.1" y="1985.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1101.6" y="1992.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">REQ</text>
-<text x="1120.6" y="1994.0" font-size="12" fill="#a6b3c4">Request console</text>
-<rect x="1242.1" y="1985.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1250.6" y="1992.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ORD</text>
-<text x="1269.6" y="1994.0" font-size="12" fill="#a6b3c4">Order console</text>
-<rect x="26.6" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PAD</text>
-<text x="54.0" y="2018.0" font-size="12" fill="#a6b3c4">Delivery pad</text>
-<rect x="155.8" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="164.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">FIL</text>
-<text x="183.2" y="2018.0" font-size="12" fill="#a6b3c4">Filing cabinet</text>
-<rect x="298.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="306.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRW</text>
-<text x="325.6" y="2018.0" font-size="12" fill="#a6b3c4">Crew monitor</text>
-<rect x="427.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="435.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PWR</text>
-<text x="454.8" y="2018.0" font-size="12" fill="#a6b3c4">Power monitor</text>
-<rect x="563.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="571.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ATM</text>
-<text x="590.6" y="2018.0" font-size="12" fill="#a6b3c4">Atmos console</text>
-<rect x="698.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="707.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
-<text x="726.4" y="2018.0" font-size="12" fill="#a6b3c4">Job board</text>
-<rect x="808.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="816.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
-<text x="835.8" y="2018.0" font-size="12" fill="#a6b3c4">Tactical table</text>
-<rect x="952.9" y="2009.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="959.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
-<text x="978.2" y="2018.0" font-size="12" fill="#a6b3c4">ID console</text>
-<rect x="1066.7" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1075.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEN</text>
-<text x="1094.2" y="2018.0" font-size="12" fill="#a6b3c4">Generator</text>
-<rect x="1176.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1184.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
-<text x="1203.6" y="2018.0" font-size="12" fill="#a6b3c4">Geothermal wellhead</text>
-<rect x="1351.5" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1360.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TNK</text>
-<text x="1379.0" y="2018.0" font-size="12" fill="#a6b3c4">Fuel tank</text>
-<rect x="26.6" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
-<text x="54.0" y="2042.0" font-size="12" fill="#a6b3c4">Scrap press</text>
-<rect x="149.2" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="157.6" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
-<text x="176.6" y="2042.0" font-size="12" fill="#a6b3c4">Hull survey board</text>
-<rect x="311.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="319.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">WND</text>
-<text x="338.8" y="2042.0" font-size="12" fill="#a6b3c4">Coil winder</text>
-<rect x="433.9" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="442.4" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SLD</text>
-<text x="461.4" y="2042.0" font-size="12" fill="#a6b3c4">Solder bench</text>
-<rect x="563.1" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="571.6" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CHG</text>
-<text x="590.6" y="2042.0" font-size="12" fill="#a6b3c4">Battery charge rack</text>
-<rect x="738.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="747.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ORE</text>
-<text x="766.0" y="2042.0" font-size="12" fill="#a6b3c4">Ore press</text>
-<rect x="847.9" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="856.4" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GLS</text>
-<text x="875.4" y="2042.0" font-size="12" fill="#a6b3c4">Glass furnace</text>
-<rect x="983.7" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="992.2" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">KIT</text>
-<text x="1011.2" y="2042.0" font-size="12" fill="#a6b3c4">Kit bench</text>
-<rect x="1093.1" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1101.6" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GRN</text>
-<text x="1120.6" y="2042.0" font-size="12" fill="#a6b3c4">Bench grinder</text>
-<rect x="1228.9" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1237.4" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">LDG</text>
-<text x="1256.4" y="2042.0" font-size="12" fill="#a6b3c4">Cold-chain ledger</text>
-<rect x="26.6" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
-<text x="54.0" y="2066.0" font-size="12" fill="#a6b3c4">Thermometer board</text>
-<rect x="190.9" y="2057.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="197.2" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">O2</text>
-<text x="216.2" y="2066.0" font-size="12" fill="#a6b3c4">Oxygen tank</text>
-<rect x="313.5" y="2057.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="319.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">N2</text>
-<text x="338.8" y="2066.0" font-size="12" fill="#a6b3c4">Nitrogen tank</text>
-<rect x="447.1" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="455.6" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CO2</text>
-<text x="474.6" y="2066.0" font-size="12" fill="#a6b3c4">CO2 store</text>
-<rect x="556.5" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="565.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">EMB</text>
-<text x="584.0" y="2066.0" font-size="12" fill="#a6b3c4">Ember-gas store</text>
-<rect x="705.5" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="714.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MIX</text>
-<text x="733.0" y="2066.0" font-size="12" fill="#a6b3c4">Mixer</text>
-<rect x="788.5" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="797.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRC</text>
-<text x="816.0" y="2066.0" font-size="12" fill="#a6b3c4">Waste processor</text>
-<rect x="937.5" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="946.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRN</text>
-<text x="965.0" y="2066.0" font-size="12" fill="#a6b3c4">Burner</text>
-<rect x="1027.1" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1035.6" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
-<text x="1054.6" y="2066.0" font-size="12" fill="#a6b3c4">Waste collector</text>
-<rect x="1176.1" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1184.6" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
-<text x="1203.6" y="2066.0" font-size="12" fill="#a6b3c4">Recycler</text>
-<rect x="1278.9" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1287.4" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
-<text x="1306.4" y="2066.0" font-size="12" fill="#a6b3c4">Array console</text>
-<rect x="26.6" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
-<text x="54.0" y="2090.0" font-size="12" fill="#a6b3c4">Battery console</text>
-<rect x="175.6" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="184.0" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
-<text x="203.0" y="2090.0" font-size="12" fill="#a6b3c4">Inverter console</text>
-<rect x="331.2" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="339.6" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
-<text x="358.6" y="2090.0" font-size="12" fill="#a6b3c4">Transformer</text>
-<rect x="453.8" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="462.2" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
-<text x="481.2" y="2090.0" font-size="12" fill="#a6b3c4">Switchgear</text>
-<rect x="569.8" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="578.2" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
-<text x="597.2" y="2090.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
-<rect x="699.0" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="707.4" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
-<text x="726.4" y="2090.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
-<rect x="854.6" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="863.0" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
-<text x="882.0" y="2090.0" font-size="12" fill="#a6b3c4">Charge controller</text>
-<rect x="1016.8" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1025.2" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
-<text x="1044.2" y="2090.0" font-size="12" fill="#a6b3c4">Battery cell</text>
-<rect x="1146.0" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1154.4" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
-<text x="1173.4" y="2090.0" font-size="12" fill="#a6b3c4">Inverter module</text>
-<rect x="1295.0" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1303.4" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
-<text x="1322.4" y="2090.0" font-size="12" fill="#a6b3c4">Breaker</text>
+<rect x="1360.4" y="1960.0" width="22" height="12" fill="#2e2520" stroke="#7d8aa0" stroke-width=".8"/>
+<text x="1390.4" y="1970.0" font-size="12" fill="#a6b3c4">Crawlways</text>
+<rect x="24.0" y="1984.0" width="22" height="12" fill="#7fc4ea" stroke="#7d8aa0" stroke-width=".8"/>
+<text x="54.0" y="1994.0" font-size="12" fill="#a6b3c4">Window</text>
+<rect x="113.6" y="1984.0" width="22" height="12" fill="#9fb6c9" stroke="#7d8aa0" stroke-width=".8"/>
+<text x="143.6" y="1994.0" font-size="12" fill="#a6b3c4">Ice yard</text>
+<rect x="216.4" y="1984.0" width="22" height="12" fill="#e0702a" stroke="#7d8aa0" stroke-width=".8"/>
+<text x="246.4" y="1994.0" font-size="12" fill="#a6b3c4">Snow fence</text>
+<rect x="332.4" y="1984.0" width="22" height="12" fill="#58d68d" stroke="#7d8aa0" stroke-width=".8"/>
+<text x="362.4" y="1994.0" font-size="12" fill="#a6b3c4">Power panel</text>
+<g transform="translate(458.0 1982.0)"><rect width="16" height="16" rx="3" fill="#e6c45c" stroke="#0b111b"/><path d="M3 13h4v-4h4v-4h3" fill="none" stroke="#0b111b" stroke-width="1.9"/></g>
+<text x="485.0" y="1994.0" font-size="12" fill="#a6b3c4">Stairs</text>
+<g transform="translate(547.6 1982.0)"><rect width="16" height="16" rx="3" fill="#5fd0e8" stroke="#0b111b"/><path d="M8 2l4 5H4zM8 14l4-5H4z" fill="#0b111b"/></g>
+<text x="574.6" y="1994.0" font-size="12" fill="#a6b3c4">Lift (a cart lift to every station deck)</text>
+<g transform="translate(861.6 1982.0)"><rect width="16" height="16" rx="8" fill="#c0703a" stroke="#0b111b"/><path d="M4 11l3-6 2 6 3-6" fill="none" stroke="#0b111b" stroke-width="1.6"/></g>
+<text x="888.6" y="1994.0" font-size="12" fill="#a6b3c4">Cable riser</text>
+<rect x="983.8" y="1985.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="992.2" y="1992.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">REQ</text>
+<text x="1011.2" y="1994.0" font-size="12" fill="#a6b3c4">Request console</text>
+<rect x="1132.8" y="1985.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1141.2" y="1992.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ORD</text>
+<text x="1160.2" y="1994.0" font-size="12" fill="#a6b3c4">Order console</text>
+<rect x="1268.5" y="1985.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1277.0" y="1992.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PAD</text>
+<text x="1296.0" y="1994.0" font-size="12" fill="#a6b3c4">Delivery pad</text>
+<rect x="26.6" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">FIL</text>
+<text x="54.0" y="2018.0" font-size="12" fill="#a6b3c4">Filing cabinet</text>
+<rect x="168.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="177.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRW</text>
+<text x="196.4" y="2018.0" font-size="12" fill="#a6b3c4">Crew monitor</text>
+<rect x="298.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="306.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PWR</text>
+<text x="325.6" y="2018.0" font-size="12" fill="#a6b3c4">Power monitor</text>
+<rect x="433.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="442.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ATM</text>
+<text x="461.4" y="2018.0" font-size="12" fill="#a6b3c4">Atmos console</text>
+<rect x="569.8" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="578.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
+<text x="597.2" y="2018.0" font-size="12" fill="#a6b3c4">Job board</text>
+<rect x="679.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="687.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
+<text x="706.6" y="2018.0" font-size="12" fill="#a6b3c4">Tactical table</text>
+<rect x="823.7" y="2009.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="830.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
+<text x="849.0" y="2018.0" font-size="12" fill="#a6b3c4">ID console</text>
+<rect x="937.5" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="946.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEN</text>
+<text x="965.0" y="2018.0" font-size="12" fill="#a6b3c4">Generator</text>
+<rect x="1047.0" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1055.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
+<text x="1074.4" y="2018.0" font-size="12" fill="#a6b3c4">Geothermal wellhead</text>
+<rect x="1222.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1230.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TNK</text>
+<text x="1249.8" y="2018.0" font-size="12" fill="#a6b3c4">Fuel tank</text>
+<rect x="1331.8" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1340.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
+<text x="1359.2" y="2018.0" font-size="12" fill="#a6b3c4">Scrap press</text>
+<rect x="26.6" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
+<text x="54.0" y="2042.0" font-size="12" fill="#a6b3c4">Hull survey board</text>
+<rect x="188.8" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="197.2" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">WND</text>
+<text x="216.2" y="2042.0" font-size="12" fill="#a6b3c4">Coil winder</text>
+<rect x="311.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="319.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SLD</text>
+<text x="338.8" y="2042.0" font-size="12" fill="#a6b3c4">Solder bench</text>
+<rect x="440.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="449.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CHG</text>
+<text x="468.0" y="2042.0" font-size="12" fill="#a6b3c4">Battery charge rack</text>
+<rect x="615.9" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="624.4" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ORE</text>
+<text x="643.4" y="2042.0" font-size="12" fill="#a6b3c4">Ore press</text>
+<rect x="725.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="733.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GLS</text>
+<text x="752.8" y="2042.0" font-size="12" fill="#a6b3c4">Glass furnace</text>
+<rect x="861.1" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="869.6" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">KIT</text>
+<text x="888.6" y="2042.0" font-size="12" fill="#a6b3c4">Kit bench</text>
+<rect x="970.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="979.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GRN</text>
+<text x="998.0" y="2042.0" font-size="12" fill="#a6b3c4">Bench grinder</text>
+<rect x="1106.3" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1114.8" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">LDG</text>
+<text x="1133.8" y="2042.0" font-size="12" fill="#a6b3c4">Cold-chain ledger</text>
+<rect x="1268.5" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1277.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
+<text x="1296.0" y="2042.0" font-size="12" fill="#a6b3c4">Thermometer board</text>
+<rect x="28.7" y="2057.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">O2</text>
+<text x="54.0" y="2066.0" font-size="12" fill="#a6b3c4">Oxygen tank</text>
+<rect x="151.3" y="2057.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="157.6" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">N2</text>
+<text x="176.6" y="2066.0" font-size="12" fill="#a6b3c4">Nitrogen tank</text>
+<rect x="284.9" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="293.4" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CO2</text>
+<text x="312.4" y="2066.0" font-size="12" fill="#a6b3c4">CO2 store</text>
+<rect x="394.3" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="402.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">EMB</text>
+<text x="421.8" y="2066.0" font-size="12" fill="#a6b3c4">Ember-gas store</text>
+<rect x="543.3" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="551.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MIX</text>
+<text x="570.8" y="2066.0" font-size="12" fill="#a6b3c4">Mixer</text>
+<rect x="626.3" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="634.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRC</text>
+<text x="653.8" y="2066.0" font-size="12" fill="#a6b3c4">Waste processor</text>
+<rect x="775.3" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="783.8" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRN</text>
+<text x="802.8" y="2066.0" font-size="12" fill="#a6b3c4">Burner</text>
+<rect x="864.9" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="873.4" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
+<text x="892.4" y="2066.0" font-size="12" fill="#a6b3c4">Waste collector</text>
+<rect x="1013.9" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1022.4" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
+<text x="1041.4" y="2066.0" font-size="12" fill="#a6b3c4">Recycler</text>
+<rect x="1116.8" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1125.2" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
+<text x="1144.2" y="2066.0" font-size="12" fill="#a6b3c4">Array console</text>
+<rect x="1252.5" y="2057.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1261.0" y="2064.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
+<text x="1280.0" y="2066.0" font-size="12" fill="#a6b3c4">Battery console</text>
+<rect x="26.6" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
+<text x="54.0" y="2090.0" font-size="12" fill="#a6b3c4">Inverter console</text>
+<rect x="182.2" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="190.6" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
+<text x="209.6" y="2090.0" font-size="12" fill="#a6b3c4">Transformer</text>
+<rect x="304.8" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="313.2" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
+<text x="332.2" y="2090.0" font-size="12" fill="#a6b3c4">Switchgear</text>
+<rect x="420.8" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="429.2" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
+<text x="448.2" y="2090.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
+<rect x="549.9" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="558.4" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
+<text x="577.4" y="2090.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
+<rect x="705.5" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="714.0" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
+<text x="733.0" y="2090.0" font-size="12" fill="#a6b3c4">Charge controller</text>
+<rect x="867.8" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="876.2" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
+<text x="895.2" y="2090.0" font-size="12" fill="#a6b3c4">Battery cell</text>
+<rect x="997.0" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1005.4" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
+<text x="1024.4" y="2090.0" font-size="12" fill="#a6b3c4">Inverter module</text>
+<rect x="1146.0" y="2081.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1154.4" y="2088.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
+<text x="1173.4" y="2090.0" font-size="12" fill="#a6b3c4">Breaker</text>
 </svg>

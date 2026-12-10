@@ -1,24 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1528 2046" width="1528" height="2046" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1548 2046" width="1548" height="2046" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif">
 <title id="t">Tern Platform: map</title>
 <desc id="d">Plan of Tern Platform: 2 decks stacked on one sheet, from Main at the top to Hull at the bottom. Each deck has a header with its department, every room carries its name, doors wear their department's colour, and stairs, ladders, a lift and cable risers are marked. The same rooms are listed below the picture.</desc>
 <defs><pattern id="caution" width=".42" height=".42" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".42" height=".42" fill="#d9b43a"/><rect width=".21" height=".42" fill="#1a1a1a"/></pattern></defs>
-<rect width="1528" height="2046" fill="#0b111b"/>
+<rect width="1548" height="2046" fill="#0b111b"/>
 <text x="24" y="38" font-size="26" font-weight="700" fill="#e8edf4">Tern Platform</text>
 <text x="24" y="62" font-size="13" fill="#a6b3c4">2 decks stacked, the top deck first. 65 rooms. Floors and doors are coloured by the department that holds the key.</text>
 <g id="deck-main" data-deck="1">
-<rect x="24" y="84" width="1480" height="52" fill="#161f29"/>
+<rect x="24" y="84" width="1500" height="52" fill="#161f29"/>
 <rect x="24" y="84" width="8" height="52" fill="#f2a33a"/>
 <text x="46" y="112" font-size="24" font-weight="700" fill="#e8edf4">Main</text>
 <text x="46" y="129" font-size="12" font-weight="700" fill="#f2a33a" letter-spacing="1">DECK 1</text>
-<text x="1492" y="118" font-size="14" fill="#a6b3c4" text-anchor="end">The open deck in the wind: command, science, the watch, the living rooms, medical, food, stores and engineering; two Windlocks onto the open deck over the sea</text>
-<rect x="24" y="136" width="1480" height="1120" fill="#0d3340"/>
+<text x="1512" y="118" font-size="14" fill="#a6b3c4" text-anchor="end">The open deck in the wind: command, science, the watch, the living rooms, medical, food, stores and engineering; two Windlocks onto the open deck over the sea</text>
+<rect x="24" y="136" width="1500" height="1120" fill="#0d3340"/>
 <g transform="translate(24 136)">
 <g transform="scale(20)">
 <g shape-rendering="crispEdges">
-<path fill="#7d8aa0" d="M15 1h10v1h-10zM31 1h10v1h-10zM47 1h10v1h-10zM15 2h1v8h-1zM24 2h8v1h-8zM36 2h1v1h-1zM40 2h8v1h-8zM56 2h8v1h-8zM24 3h1v7h-1zM31 3h1v7h-1zM40 3h1v7h-1zM47 3h1v7h-1zM56 3h1v2h-1zM63 3h1v7h-1zM66 3h7v1h-7zM8 4h7v1h-7zM22 4h2v1h-2zM32 4h3v1h-3zM36 4h4v1h-4zM45 4h2v1h-2zM55 4h1v1h-1zM66 4h1v6h-1zM72 4h1v10h-1zM8 5h1v5h-1zM21 5h1v5h-1zM37 5h1v5h-1zM44 5h1v5h-1zM54 5h1v5h-1zM57 5h1v5h-1zM6 9h2v1h-2zM9 9h3v1h-3zM13 9h2v1h-2zM16 9h4v1h-4zM22 9h1v1h-1zM25 9h4v1h-4zM30 9h1v1h-1zM33 9h3v1h-3zM39 9h1v1h-1zM41 9h1v1h-1zM43 9h1v1h-1zM45 9h1v1h-1zM48 9h3v1h-3zM52 9h2v1h-2zM56 9h1v1h-1zM58 9h2v1h-2zM61 9h2v1h-2zM64 9h2v1h-2zM68 9h4v1h-4zM6 10h1v2h-1zM11 11h1v3h-1zM6 13h5v1h-5zM13 13h6v1h-6zM20 13h9v1h-9zM30 13h4v1h-4zM35 13h6v1h-6zM42 13h16v1h-16zM59 13h13v1h-13zM8 14h1v6h-1zM15 14h1v8h-1zM21 14h1v1h-1zM25 14h1v12h-1zM31 14h1v12h-1zM38 14h1v1h-1zM55 14h1v7h-1zM62 14h1v6h-1zM21 16h1v2h-1zM38 16h1v6h-1zM40 16h2v1h-2zM43 16h4v1h-4zM48 16h4v1h-4zM53 16h2v1h-2zM22 17h3v1h-3zM34 17h2v1h-2zM37 17h1v1h-1zM40 17h1v4h-1zM45 17h1v4h-1zM50 17h1v4h-1zM34 18h1v4h-1zM43 18h1v3h-1zM48 18h1v3h-1zM53 18h1v3h-1zM9 19h6v1h-6zM56 19h6v1h-6zM39 20h1v1h-1zM41 20h2v1h-2zM44 20h1v1h-1zM46 20h2v1h-2zM49 20h1v1h-1zM51 20h2v1h-2zM54 20h1v1h-1zM16 21h9v1h-9zM32 21h2v1h-2zM35 21h3v1h-3zM8 25h8v1h-8zM21 25h4v1h-4zM26 25h2v1h-2zM29 25h2v1h-2zM32 25h3v1h-3zM40 25h23v1h-23zM8 26h1v17h-1zM15 26h7v1h-7zM34 26h7v1h-7zM50 26h1v1h-1zM55 26h1v5h-1zM62 26h8v1h-8zM15 27h1v1h-1zM21 27h1v1h-1zM34 27h1v1h-1zM69 27h1v7h-1zM40 28h1v2h-1zM50 28h1v1h-1zM62 28h1v2h-1zM15 29h1v5h-1zM29 29h1v5h-1zM33 29h2v1h-2zM41 29h3v1h-3zM45 29h1v1h-1zM47 29h1v5h-1zM51 29h4v1h-4zM60 29h2v1h-2zM63 29h2v1h-2zM16 30h1v1h-1zM18 30h1v4h-1zM21 30h1v4h-1zM34 30h1v4h-1zM59 30h1v4h-1zM65 30h1v4h-1zM40 32h1v2h-1zM55 32h1v2h-1zM9 33h2v1h-2zM12 33h3v1h-3zM16 33h2v1h-2zM19 33h1v1h-1zM22 33h4v1h-4zM27 33h1v1h-1zM30 33h2v1h-2zM33 33h1v1h-1zM35 33h2v1h-2zM38 33h2v1h-2zM41 33h3v1h-3zM45 33h2v1h-2zM48 33h3v1h-3zM52 33h3v1h-3zM56 33h2v1h-2zM61 33h2v1h-2zM64 33h1v1h-1zM66 33h1v1h-1zM68 33h1v5h-1zM9 37h4v1h-4zM14 37h3v1h-3zM18 37h8v1h-8zM27 37h7v1h-7zM35 37h6v1h-6zM42 37h5v1h-5zM48 37h3v1h-3zM52 37h16v1h-16zM14 38h1v9h-1zM21 38h1v9h-1zM31 38h1v9h-1zM38 38h1v8h-1zM45 38h1v9h-1zM50 38h1v2h-1zM53 38h1v13h-1zM51 40h2v1h-2zM1 42h7v1h-7zM9 42h4v1h-4zM1 43h1v8h-1zM39 43h6v1h-6zM8 44h1v7h-1zM15 45h6v1h-6zM32 45h6v1h-6zM9 46h5v1h-5zM22 46h9v1h-9zM46 46h6v1h-6zM48 47h1v4h-1zM2 50h6v1h-6zM50 50h3v1h-3z"/>
+<path fill="#7d8aa0" d="M15 1h10v1h-10zM31 1h10v1h-10zM47 1h10v1h-10zM15 2h1v8h-1zM24 2h8v1h-8zM36 2h1v1h-1zM40 2h8v1h-8zM56 2h8v1h-8zM66 2h8v1h-8zM24 3h1v7h-1zM31 3h1v7h-1zM40 3h1v7h-1zM47 3h1v7h-1zM56 3h1v2h-1zM63 3h1v7h-1zM66 3h1v7h-1zM73 3h1v7h-1zM8 4h7v1h-7zM22 4h2v1h-2zM32 4h3v1h-3zM36 4h4v1h-4zM45 4h2v1h-2zM55 4h1v1h-1zM8 5h1v5h-1zM21 5h1v5h-1zM37 5h1v5h-1zM44 5h1v5h-1zM54 5h1v5h-1zM57 5h1v5h-1zM6 9h2v1h-2zM9 9h3v1h-3zM13 9h2v1h-2zM16 9h4v1h-4zM22 9h1v1h-1zM25 9h4v1h-4zM30 9h1v1h-1zM33 9h3v1h-3zM39 9h1v1h-1zM41 9h1v1h-1zM43 9h1v1h-1zM45 9h1v1h-1zM48 9h3v1h-3zM52 9h2v1h-2zM56 9h1v1h-1zM58 9h2v1h-2zM61 9h2v1h-2zM64 9h2v1h-2zM68 9h5v1h-5zM6 10h1v2h-1zM72 10h1v4h-1zM11 11h1v3h-1zM6 13h5v1h-5zM13 13h6v1h-6zM20 13h9v1h-9zM30 13h4v1h-4zM35 13h6v1h-6zM42 13h16v1h-16zM59 13h13v1h-13zM8 14h1v6h-1zM15 14h1v8h-1zM21 14h1v1h-1zM25 14h1v12h-1zM31 14h1v12h-1zM38 14h1v1h-1zM55 14h1v7h-1zM62 14h1v6h-1zM21 16h1v2h-1zM38 16h1v6h-1zM40 16h2v1h-2zM43 16h4v1h-4zM48 16h4v1h-4zM53 16h2v1h-2zM22 17h3v1h-3zM34 17h2v1h-2zM37 17h1v1h-1zM40 17h1v4h-1zM45 17h1v4h-1zM50 17h1v4h-1zM34 18h1v4h-1zM43 18h1v3h-1zM48 18h1v3h-1zM53 18h1v3h-1zM9 19h6v1h-6zM56 19h6v1h-6zM39 20h1v1h-1zM41 20h2v1h-2zM44 20h1v1h-1zM46 20h2v1h-2zM49 20h1v1h-1zM51 20h2v1h-2zM54 20h1v1h-1zM16 21h9v1h-9zM32 21h2v1h-2zM35 21h3v1h-3zM8 25h8v1h-8zM21 25h4v1h-4zM26 25h2v1h-2zM29 25h2v1h-2zM32 25h3v1h-3zM40 25h23v1h-23zM8 26h1v17h-1zM15 26h7v1h-7zM34 26h7v1h-7zM50 26h1v1h-1zM55 26h1v5h-1zM62 26h8v1h-8zM15 27h1v1h-1zM21 27h1v1h-1zM34 27h1v1h-1zM69 27h1v7h-1zM40 28h1v2h-1zM50 28h1v1h-1zM62 28h1v2h-1zM15 29h1v5h-1zM29 29h1v5h-1zM33 29h2v1h-2zM41 29h3v1h-3zM45 29h1v1h-1zM47 29h1v5h-1zM51 29h4v1h-4zM60 29h2v1h-2zM63 29h2v1h-2zM16 30h1v1h-1zM18 30h1v4h-1zM21 30h1v4h-1zM34 30h1v4h-1zM59 30h1v4h-1zM65 30h1v4h-1zM40 32h1v2h-1zM55 32h1v2h-1zM9 33h2v1h-2zM12 33h3v1h-3zM16 33h2v1h-2zM19 33h1v1h-1zM22 33h4v1h-4zM27 33h1v1h-1zM30 33h2v1h-2zM33 33h1v1h-1zM35 33h2v1h-2zM38 33h2v1h-2zM41 33h3v1h-3zM45 33h2v1h-2zM48 33h3v1h-3zM52 33h3v1h-3zM56 33h2v1h-2zM61 33h2v1h-2zM64 33h1v1h-1zM66 33h1v1h-1zM68 33h1v5h-1zM9 37h4v1h-4zM14 37h3v1h-3zM18 37h8v1h-8zM27 37h7v1h-7zM35 37h6v1h-6zM42 37h5v1h-5zM48 37h3v1h-3zM52 37h16v1h-16zM14 38h1v9h-1zM21 38h1v9h-1zM31 38h1v9h-1zM38 38h1v8h-1zM45 38h1v9h-1zM50 38h1v2h-1zM53 38h1v13h-1zM51 40h2v1h-2zM1 42h7v1h-7zM9 42h4v1h-4zM1 43h1v8h-1zM39 43h6v1h-6zM8 44h1v7h-1zM15 45h6v1h-6zM32 45h6v1h-6zM9 46h5v1h-5zM22 46h9v1h-9zM46 46h6v1h-6zM48 47h1v4h-1zM2 50h6v1h-6zM50 50h3v1h-3z"/>
 <path fill="#273c76" d="M16 2h8v2h-8zM32 2h4v2h-4zM37 2h3v2h-3zM25 3h6v6h-6zM16 4h6v1h-6zM16 5h5v4h-5zM32 5h5v4h-5zM32 9h1v1h-1z"/>
 <path fill="#52417c" d="M48 2h8v2h-8zM41 3h6v1h-6zM57 3h6v2h-6zM41 4h4v1h-4zM48 4h7v1h-7zM41 5h3v4h-3zM48 5h6v4h-6zM58 5h5v4h-5z"/>
-<path fill="#5d6e86" d="M67 4h5v5h-5zM7 10h4v3h-4zM12 10h60v3h-60zM26 14h5v11h-5zM9 34h59v3h-59zM49 47h4v3h-4z"/>
+<path fill="#5d6e86" d="M67 3h6v6h-6zM7 10h4v3h-4zM12 10h60v3h-60zM26 14h5v11h-5zM9 34h59v3h-59zM49 47h4v3h-4z"/>
 <path fill="#22303f" d="M9 5h6v4h-6zM9 14h6v5h-6zM16 14h5v7h-5zM22 14h3v3h-3zM56 14h6v5h-6zM21 18h4v3h-4zM22 26h12v3h-12zM35 27h5v6h-5zM22 29h7v4h-7zM9 38h5v4h-5zM46 38h4v8h-4zM50 40h1v6h-1zM51 41h2v5h-2z"/>
 <path fill="#2e2520" d="M22 5h2v4h-2zM38 5h2v4h-2zM45 5h2v4h-2zM55 5h2v4h-2zM60 30h5v3h-5zM51 38h2v2h-2z"/>
 <path fill="#9fb6c9" d="M0 9h6v9h-6zM0 18h4v3h-4zM5 18h1v17h-1zM4 19h1v16h-1zM0 21h1v14h-1zM1 22h3v8h-3zM1 31h3v4h-3zM56 39h16v2h-16zM56 41h6v14h-6zM65 41h7v8h-7zM62 42h3v4h-3zM62 47h3v2h-3zM36 49h12v6h-12zM54 49h2v6h-2zM48 51h6v4h-6z"/>
@@ -77,7 +77,7 @@
 <text x="990.0" y="855.2" font-size="15.0" stroke-width="4.5">Deck Gear Store</text>
 <text font-size="15.0" stroke-width="4.5"><title>Windlock West</title><tspan x="180.0" y="217.0">Windlock</tspan><tspan x="180.0" y="233.5">West</tspan></text>
 <text font-size="12.4" stroke-width="3.7"><title>Windlock East</title><tspan x="1010.0" y="957.5">Windlock</tspan><tspan x="1010.0" y="971.1">East</tspan></text>
-<text font-size="15.0" stroke-width="4.5"><title>Crew Helicopter</title><tspan x="1390.0" y="117.0">Crew</tspan><tspan x="1390.0" y="133.5">Helicopter</tspan></text>
+<text font-size="15.0" stroke-width="4.5"><title>Crew Helicopter</title><tspan x="1400.0" y="117.0">Crew</tspan><tspan x="1400.0" y="133.5">Helicopter</tspan></text>
 <text x="100.0" y="935.2" font-size="15.0" stroke-width="4.5">Air Works</text>
 <text font-size="12.0" stroke-width="3.6"><title>Registrar's Berth</title><tspan x="680.0" y="57.6">Registrar's</tspan><tspan x="680.0" y="70.8">Berth</tspan></text>
 <text font-size="9.0" stroke-width="2.7"><title>Registrar's Washroom</title><tspan x="770.0" y="58.2">Registrar's</tspan><tspan x="770.0" y="68.1">Washroom</tspan></text>
@@ -216,12 +216,12 @@
 <text x="703.0" y="713.0" font-size="7.5" font-weight="700" text-anchor="start" fill="#c0703a" stroke="#0b111b" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke">Riser R1, down to Hull</text>
 </g></g>
 <g id="deck-hull" data-deck="0">
-<rect x="24" y="1288" width="1480" height="52" fill="#161f29"/>
+<rect x="24" y="1288" width="1500" height="52" fill="#161f29"/>
 <rect x="24" y="1288" width="8" height="52" fill="#2f8fc0"/>
 <text x="46" y="1316" font-size="24" font-weight="700" fill="#e8edf4">Hull</text>
 <text x="46" y="1333" font-size="12" font-weight="700" fill="#2f8fc0" letter-spacing="1">DECK 0</text>
-<text x="1492" y="1322" font-size="14" fill="#a6b3c4" text-anchor="end">The sea deck: the generator room, the wave tap, the pump room and bilge pumps, the dredge bay, the refinery, the hold, the cold store and the skiff slip</text>
-<rect x="24" y="1340" width="1480" height="480" fill="#0d3340"/>
+<text x="1512" y="1322" font-size="14" fill="#a6b3c4" text-anchor="end">The sea deck: the generator room, the wave tap, the pump room and bilge pumps, the dredge bay, the refinery, the hold, the cold store and the skiff slip</text>
+<rect x="24" y="1340" width="1500" height="480" fill="#0d3340"/>
 <g transform="translate(24 1340)">
 <g transform="scale(20)">
 <g shape-rendering="crispEdges">
@@ -395,40 +395,40 @@
 <text x="1173.4" y="1962.0" font-size="12" fill="#a6b3c4">Oxygen tank</text>
 <rect x="1270.7" y="1953.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1277.0" y="1960.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">N2</text>
 <text x="1296.0" y="1962.0" font-size="12" fill="#a6b3c4">Nitrogen tank</text>
-<rect x="26.6" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CO2</text>
-<text x="54.0" y="1986.0" font-size="12" fill="#a6b3c4">CO2 store</text>
-<rect x="136.0" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="144.4" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">EMB</text>
-<text x="163.4" y="1986.0" font-size="12" fill="#a6b3c4">Ember-gas store</text>
-<rect x="284.9" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="293.4" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MIX</text>
-<text x="312.4" y="1986.0" font-size="12" fill="#a6b3c4">Mixer</text>
-<rect x="367.9" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="376.4" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRC</text>
-<text x="395.4" y="1986.0" font-size="12" fill="#a6b3c4">Waste processor</text>
-<rect x="516.9" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="525.4" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRN</text>
-<text x="544.4" y="1986.0" font-size="12" fill="#a6b3c4">Burner</text>
-<rect x="606.5" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="615.0" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
-<text x="634.0" y="1986.0" font-size="12" fill="#a6b3c4">Waste collector</text>
-<rect x="755.5" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="764.0" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
-<text x="783.0" y="1986.0" font-size="12" fill="#a6b3c4">Recycler</text>
-<rect x="858.3" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="866.8" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
-<text x="885.8" y="1986.0" font-size="12" fill="#a6b3c4">Array console</text>
-<rect x="994.1" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1002.6" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
-<text x="1021.6" y="1986.0" font-size="12" fill="#a6b3c4">Battery console</text>
-<rect x="1143.1" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1151.6" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
-<text x="1170.6" y="1986.0" font-size="12" fill="#a6b3c4">Inverter console</text>
-<rect x="1298.7" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1307.2" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
-<text x="1326.2" y="1986.0" font-size="12" fill="#a6b3c4">Transformer</text>
-<rect x="26.6" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
-<text x="54.0" y="2010.0" font-size="12" fill="#a6b3c4">Switchgear</text>
-<rect x="142.6" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="151.0" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
-<text x="170.0" y="2010.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
-<rect x="271.8" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="280.2" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
-<text x="299.2" y="2010.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
-<rect x="427.3" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="435.8" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
-<text x="454.8" y="2010.0" font-size="12" fill="#a6b3c4">Charge controller</text>
-<rect x="589.5" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="598.0" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
-<text x="617.0" y="2010.0" font-size="12" fill="#a6b3c4">Battery cell</text>
-<rect x="718.8" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="727.2" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
-<text x="746.2" y="2010.0" font-size="12" fill="#a6b3c4">Inverter module</text>
-<rect x="867.8" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="876.2" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
-<text x="895.2" y="2010.0" font-size="12" fill="#a6b3c4">Breaker</text>
+<rect x="1404.3" y="1953.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1412.8" y="1960.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CO2</text>
+<text x="1431.8" y="1962.0" font-size="12" fill="#a6b3c4">CO2 store</text>
+<rect x="26.6" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">EMB</text>
+<text x="54.0" y="1986.0" font-size="12" fill="#a6b3c4">Ember-gas store</text>
+<rect x="175.6" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="184.0" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MIX</text>
+<text x="203.0" y="1986.0" font-size="12" fill="#a6b3c4">Mixer</text>
+<rect x="258.6" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="267.0" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRC</text>
+<text x="286.0" y="1986.0" font-size="12" fill="#a6b3c4">Waste processor</text>
+<rect x="407.6" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="416.0" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRN</text>
+<text x="435.0" y="1986.0" font-size="12" fill="#a6b3c4">Burner</text>
+<rect x="497.2" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="505.6" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">COL</text>
+<text x="524.6" y="1986.0" font-size="12" fill="#a6b3c4">Waste collector</text>
+<rect x="646.1" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="654.6" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RCY</text>
+<text x="673.6" y="1986.0" font-size="12" fill="#a6b3c4">Recycler</text>
+<rect x="748.9" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="757.4" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ARR</text>
+<text x="776.4" y="1986.0" font-size="12" fill="#a6b3c4">Array console</text>
+<rect x="884.8" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="893.2" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BAT</text>
+<text x="912.2" y="1986.0" font-size="12" fill="#a6b3c4">Battery console</text>
+<rect x="1033.8" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1042.2" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">INV</text>
+<text x="1061.2" y="1986.0" font-size="12" fill="#a6b3c4">Inverter console</text>
+<rect x="1189.3" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1197.8" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
+<text x="1216.8" y="1986.0" font-size="12" fill="#a6b3c4">Transformer</text>
+<rect x="1311.9" y="1977.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1320.4" y="1984.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
+<text x="1339.4" y="1986.0" font-size="12" fill="#a6b3c4">Switchgear</text>
+<rect x="26.6" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
+<text x="54.0" y="2010.0" font-size="12" fill="#a6b3c4">Gantry crane</text>
+<rect x="155.8" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="164.2" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
+<text x="183.2" y="2010.0" font-size="12" fill="#a6b3c4">Ration dispenser</text>
+<rect x="311.3" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="319.8" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
+<text x="338.8" y="2010.0" font-size="12" fill="#a6b3c4">Charge controller</text>
+<rect x="473.5" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="482.0" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CEL</text>
+<text x="501.0" y="2010.0" font-size="12" fill="#a6b3c4">Battery cell</text>
+<rect x="602.7" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="611.2" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">MOD</text>
+<text x="630.2" y="2010.0" font-size="12" fill="#a6b3c4">Inverter module</text>
+<rect x="751.7" y="2001.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="760.2" y="2008.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">BRK</text>
+<text x="779.2" y="2010.0" font-size="12" fill="#a6b3c4">Breaker</text>
 </svg>
