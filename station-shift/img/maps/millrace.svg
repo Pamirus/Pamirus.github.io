@@ -132,10 +132,10 @@
 <g transform="translate(24 680)">
 <g transform="scale(20)">
 <g shape-rendering="crispEdges">
-<path fill="#7d8aa0" d="M1 1h19v1h-19zM30 1h22v1h-22zM57 1h3v1h-3zM1 2h1v20h-1zM3 2h1v8h-1zM11 2h1v8h-1zM19 2h1v8h-1zM30 2h1v8h-1zM32 2h1v8h-1zM43 2h1v8h-1zM51 2h1v3h-1zM57 2h1v8h-1zM59 2h1v8h-1zM20 3h10v1h-10zM52 4h5v1h-5zM4 9h3v1h-3zM8 9h3v1h-3zM12 9h2v1h-2zM15 9h4v1h-4zM20 9h3v1h-3zM24 9h6v1h-6zM33 9h2v1h-2zM36 9h7v1h-7zM44 9h5v1h-5zM50 9h4v1h-4zM55 9h2v1h-2zM60 9h9v1h-9zM68 10h1v12h-1zM3 13h4v1h-4zM8 13h7v1h-7zM16 13h8v1h-8zM25 13h11v1h-11zM37 13h11v1h-11zM49 13h1v1h-1zM51 13h2v1h-2zM54 13h2v1h-2zM57 13h5v1h-5zM63 13h4v1h-4zM3 14h1v8h-1zM13 14h1v8h-1zM19 14h1v8h-1zM32 14h1v8h-1zM42 14h1v8h-1zM45 14h1v5h-1zM51 14h1v7h-1zM58 14h1v1h-1zM66 14h1v5h-1zM58 16h1v6h-1zM36 17h3v1h-3zM40 17h2v1h-2zM26 18h3v1h-3zM30 18h2v1h-2zM36 18h1v4h-1zM46 18h5v1h-5zM59 18h2v1h-2zM62 18h4v1h-4zM14 19h5v1h-5zM26 19h1v3h-1zM52 20h6v1h-6zM66 20h1v2h-1zM2 21h1v1h-1zM4 21h7v1h-7zM12 21h1v1h-1zM14 21h2v1h-2zM20 21h6v1h-6zM27 21h5v1h-5zM33 21h3v1h-3zM37 21h5v1h-5zM59 21h7v1h-7zM67 21h1v1h-1zM7 22h1v5h-1zM15 22h1v5h-1zM8 26h7v1h-7z"/>
+<path fill="#7d8aa0" d="M1 1h19v1h-19zM30 1h22v1h-22zM57 1h3v1h-3zM1 2h1v20h-1zM3 2h1v8h-1zM11 2h1v8h-1zM19 2h1v8h-1zM30 2h1v8h-1zM32 2h1v8h-1zM43 2h1v8h-1zM51 2h1v3h-1zM57 2h1v8h-1zM59 2h1v8h-1zM20 3h10v1h-10zM52 4h5v1h-5zM4 9h3v1h-3zM8 9h3v1h-3zM12 9h2v1h-2zM15 9h4v1h-4zM20 9h3v1h-3zM24 9h6v1h-6zM33 9h2v1h-2zM36 9h7v1h-7zM44 9h5v1h-5zM50 9h4v1h-4zM55 9h2v1h-2zM60 9h9v1h-9zM68 10h1v12h-1zM3 13h4v1h-4zM8 13h7v1h-7zM16 13h8v1h-8zM25 13h11v1h-11zM37 13h11v1h-11zM49 13h1v1h-1zM51 13h2v1h-2zM54 13h2v1h-2zM57 13h5v1h-5zM63 13h4v1h-4zM3 14h1v8h-1zM13 14h1v8h-1zM19 14h1v13h-1zM32 14h1v8h-1zM42 14h1v8h-1zM45 14h1v5h-1zM51 14h1v7h-1zM58 14h1v1h-1zM66 14h1v5h-1zM58 16h1v6h-1zM36 17h3v1h-3zM40 17h2v1h-2zM26 18h3v1h-3zM30 18h2v1h-2zM36 18h1v4h-1zM46 18h5v1h-5zM59 18h2v1h-2zM62 18h4v1h-4zM14 19h5v1h-5zM26 19h1v3h-1zM52 20h6v1h-6zM66 20h1v2h-1zM2 21h1v1h-1zM4 21h7v1h-7zM12 21h1v1h-1zM14 21h5v1h-5zM20 21h6v1h-6zM27 21h5v1h-5zM33 21h3v1h-3zM37 21h5v1h-5zM59 21h7v1h-7zM67 21h1v1h-1zM7 22h1v5h-1zM8 26h11v1h-11z"/>
 <path fill="#2e2520" d="M2 2h1v7h-1zM31 2h1v7h-1zM58 2h1v7h-1zM2 14h1v7h-1zM67 14h1v7h-1z"/>
 <path fill="#745434" d="M4 2h7v7h-7zM12 2h7v7h-7zM33 2h10v7h-10zM44 2h7v7h-7zM20 4h10v5h-10zM51 5h6v4h-6z"/>
-<path fill="#5d6e86" d="M2 10h66v3h-66zM8 22h7v4h-7z"/>
+<path fill="#5d6e86" d="M2 10h66v3h-66zM8 22h11v4h-11z"/>
 <path fill="#22303f" d="M48 13h1v5h-1zM4 14h9v7h-9zM46 14h2v4h-2zM49 14h2v4h-2zM59 19h7v2h-7z"/>
 <path fill="#716b37" d="M56 13h1v7h-1zM33 14h9v3h-9zM52 14h4v6h-4zM57 14h1v6h-1zM59 14h7v4h-7zM33 17h3v4h-3zM37 18h5v3h-5z"/>
 <path fill="#52417c" d="M14 14h5v5h-5zM20 14h12v4h-12zM20 18h6v3h-6zM27 19h5v2h-5z"/>
@@ -163,7 +163,7 @@
 <text font-size="15.0" stroke-width="4.5"><title>Stores Counter</title><tspan x="1100.0" y="337.0">Stores</tspan><tspan x="1100.0" y="353.5">Counter</tspan></text>
 <text x="1250.0" y="315.2" font-size="15.0" stroke-width="4.5">Stores Bay</text>
 <text font-size="15.0" stroke-width="4.5"><title>Keel Hall</title><tspan x="810.0" y="237.0">Keel</tspan><tspan x="810.0" y="253.5">Hall</tspan></text>
-<text font-size="15.0" stroke-width="4.5"><title>Crew-Transfer Sub</title><tspan x="230.0" y="477.0">Crew-Transfer</tspan><tspan x="230.0" y="493.5">Sub</tspan></text>
+<text font-size="15.0" stroke-width="4.5"><title>Crew-Transfer Sub</title><tspan x="270.0" y="477.0">Crew-Transfer</tspan><tspan x="270.0" y="493.5">Sub</tspan></text>
 <text x="790.0" y="395.2" font-size="15.0" stroke-width="4.5">Mining Sub</text>
 <text x="1170.0" y="125.2" font-size="15.0" stroke-width="4.5" transform="rotate(-90 1170.0 120.0)">Crawlways</text>
 <text x="50.0" y="355.2" font-size="15.0" stroke-width="4.5" transform="rotate(-90 50.0 350.0)">Crawlways</text>
