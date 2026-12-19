@@ -28,26 +28,27 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to the content</a>
-<header><a class="brand" href="index.html"><svg class="seal" viewBox="-52 -52 104 104" width="34" height="34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span lang="en">Station Shift</span></a><div class="lang" role="group" aria-label="Language / Dil"><span lang="en" aria-current="true">EN</span><span aria-hidden="true">|</span><a href="tr/privacy.html" hreflang="tr" lang="tr" title="Türkçe">TR</a></div><nav aria-label="Pages"><a href="play.html">Play</a><a href="guide.html">How to play</a><a href="jobs.html">Jobs</a><a href="maps.html">Maps</a><a href="encyclopedia.html">Encyclopedia</a></nav></header>
+<header><a class="brand" href="index.html"><svg class="seal" viewBox="-52 -52 104 104" width="34" height="34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span lang="en">Station Shift</span></a><div class="lang" role="group" aria-label="Language / Dil"><span lang="en" aria-current="true">EN</span><span aria-hidden="true">|</span><a href="tr/privacy.html" hreflang="tr" lang="tr" title="Türkçe">TR</a></div><nav aria-label="Pages"><a href="play.html">Play</a><a href="guide.html">How to play</a><a href="jobs.html">Jobs</a><a href="maps.html">Maps</a><a href="encyclopedia.html">Encyclopedia</a></nav><a class="secbtn" href="#sections">Sections</a></header>
 <main id="main">
 <h1>Privacy</h1>
+<nav class="sections" id="sections" aria-label="Sections"><p class="sectionshead">Sections</p><ul><li><a href="#in-short">In short</a></li><li><a href="#on-your-phone">On your phone</a></li><li><a href="#playing-without-an-account">Playing without an account</a></li><li><a href="#signing-in-optional">Signing in (optional)</a></li><li><a href="#purchases-and-ads">Purchases and ads</a></li><li><a href="#chat-between-players">Chat between players</a></li><li><a href="#testflight">TestFlight</a></li><li><a href="#children">Children</a></li><li><a href="#changes">Changes</a></li></ul></nav>
 <p>Last updated 2026-12-19. This policy covers the Station Shift app, made by .... Questions and
 requests: <a href="mailto:...">...</a>.</p>
 
-<h2>In short</h2>
+<h2 id="in-short">In short</h2>
 <p>You can play without an account. You can also sign in, with Apple or Google, which saves your play time on our server. Station Shift shows no ads in this version,
 has no third-party analytics and does not track you across other apps or websites. It does not ask for your contacts,
 location, photos, camera or microphone. What you type into the game goes to the game server you join and
 to the other players in that game.</p>
 
-<h2>On your phone</h2>
+<h2 id="on-your-phone">On your phone</h2>
 <p>The app remembers, in a settings file on the phone: your crew name, the last server address, the last job you picked, how your character looks,
 the station you last practised on, whether you finished the tutorial, sound, reduced motion and language, your word-filter choice, the names of the players you muted, your choices about story roles,
 and a small token that lets you rejoin a shift you left by accident. If you are signed in, the sign-in token is kept in the phone's secure storage (Keychain on iPhone). These stay on your phone and are removed when you delete the app.</p>
 
-<h2>Playing without an account</h2>
+<h2 id="playing-without-an-account">Playing without an account</h2>
 <p>The app connects to the game server whose address you enter. That server receives your name, what you
 do in the game and the lines you say, and passes them to the other players in the same game, who see your
 name and read your lines. The server does not store what you say; it only counts your lines.</p>
@@ -61,7 +62,7 @@ not store it, with one exception: when a player is reported, the report in the r
 The person who runs the server reads the reports and may put an address on a ban list; the server refuses a connection from a listed address.</p>
 <p>Practice alone and the tutorial run a server inside the app on your phone; nothing leaves the phone.</p>
 
-<h2>Signing in (optional)</h2>
+<h2 id="signing-in-optional">Signing in (optional)</h2>
 <p>If you sign in with Apple or Google, we receive from them a user ID and, if you allow it, your email address (Apple can give a private relay address instead) and your name. The email address stays in the sign-in part of our database (Supabase Auth, see below); the game itself uses only the name and the ID.
 When you join a server, the app sends it your sign-in token so the server can check who you are. Only join servers you trust while signed in.</p>
 <p>We keep, for your account: your user ID, name, the date you signed up and last played, whether you are banned and why; each play session (your crew name, server, station, job, start and end time, and the length, including time spent as a cadet in each department, which unlocks the expert jobs); reports you made or received (crew names, reason, shift); the answers you gave to the thumbs question after a shift; and the number of players on each server per minute (not linked to you).
@@ -71,25 +72,26 @@ The data is stored with Supabase, in a project in the EU (Ireland). The game ser
 <p><strong>Delete your account:</strong> in the app, on the first screen, tap "Delete my account" and confirm. This removes your account, your sign-in, your play sessions, the reports you made or received, your bans and any purchase records, from the Supabase project. Your thumbs answers stay without your account link. The app asks once more before it deletes. You can also write to us at the address above.</p>
 <p>Only the developer can open the admin page that reads this data; it is protected by sign-in and by database rules.</p>
 
-<h2>Purchases and ads</h2>
+<h2 id="purchases-and-ads">Purchases and ads</h2>
 <p>The app contains the code for optional purchases (cosmetics, an ad-free pack) through Apple's App Store or Google Play, and for ads. <strong>Both are switched off in this version: nothing is for sale and no ads are shown.</strong> If you ever buy something, the store handles the payment; we receive from the store only the product, the time and the transaction number, tied to your account (we never see your card). If ads come, they would be between shifts, never during play. They would be served by Google AdMob, which may collect data about your device and how you use the ad, they would not be personalised, and where the law asks, the app would ask for your consent first. This page will change before that happens.</p>
 
-<h2>Chat between players</h2>
+<h2 id="chat-between-players">Chat between players</h2>
 <p>Chat is between strangers, so there are three tools. The word filter hides offensive words in chat lines and speech bubbles
 (on by default; you can switch it off in the menu). You can mute a player: their lines are hidden on your phone only. You can report a
 player, and the server refuses names that contain an offensive word. A report is read by a person.</p>
 
-<h2>TestFlight</h2>
+<h2 id="testflight">TestFlight</h2>
 <p>If you test the app through Apple's TestFlight, Apple shares with the developer the email address you
 were invited with, crash reports and any feedback you send, as described in Apple's TestFlight terms.</p>
 
-<h2>Children</h2>
+<h2 id="children">Children</h2>
 <p>The game has open chat between players and is not meant for children under 13. If you think a child under 13 has an account, write to us and we will delete it.</p>
 
-<h2>Changes</h2>
+<h2 id="changes">Changes</h2>
 <p>If the app starts to handle data differently, this page changes first and its date above with it.</p>
 
 </main>
 <footer><div class="foot"><svg class="seal" viewBox="-52 -52 104 104" width="26" height="26" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span>Station Shift 0.160.0 · made from the game's own rules and art on 2026-12-19</span><span class="footlinks"><a href="world.html">The world</a> · <a href="credits.html">Credits</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span></div></footer>
+<div class="totopwrap"><a class="totop" href="#top">↑ Top</a></div>
 </body>
 </html>

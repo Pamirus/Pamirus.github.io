@@ -28,11 +28,12 @@
 <link rel="apple-touch-icon" href="../img/apple-touch-icon.png">
 <link rel="stylesheet" href="../style.css">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">İçeriğe geç</a>
-<header><a class="brand" href="index.html"><svg class="seal" viewBox="-52 -52 104 104" width="34" height="34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span lang="en">Station Shift</span></a><div class="lang" role="group" aria-label="Language / Dil"><a href="../jobs.html" hreflang="en" lang="en" title="English">EN</a><span aria-hidden="true">|</span><span lang="tr" aria-current="true">TR</span></div><nav aria-label="Sayfalar"><a href="play.html">Oyna</a><a href="guide.html">Nasıl oynanır</a><a href="jobs.html" aria-current="page">Meslekler</a><a href="maps.html">Haritalar</a><a href="encyclopedia.html">Ansiklopedi</a></nav></header>
+<header><a class="brand" href="index.html"><svg class="seal" viewBox="-52 -52 104 104" width="34" height="34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span lang="en">Station Shift</span></a><div class="lang" role="group" aria-label="Language / Dil"><a href="../jobs.html" hreflang="en" lang="en" title="English">EN</a><span aria-hidden="true">|</span><span lang="tr" aria-current="true">TR</span></div><nav aria-label="Sayfalar"><a href="play.html">Oyna</a><a href="guide.html">Nasıl oynanır</a><a href="jobs.html" aria-current="page">Meslekler</a><a href="maps.html">Haritalar</a><a href="encyclopedia.html">Ansiklopedi</a></nav><a class="secbtn" href="#sections">Bölümler</a></header>
 <main id="main">
 <h1>Meslekler</h1>
+<nav class="sections" id="sections" aria-label="Bölümler"><p class="sectionshead">Bölümler</p><ul><li><a href="#crew">Tayfa</a></li><li><a href="#captain">İstasyon Şefi</a></li><li><a href="#hop">Sicil Memuru</a></li><li><a href="#security">Nöbet Görevlisi</a></li><li><a href="#lawyer">Avukat</a></li><li><a href="#engineer">İstasyon Mühendisi</a></li><li><a href="#medic">Doktor</a></li><li><a href="#scientist">Bilim İnsanı</a></li><li><a href="#logistics">Ambar Görevlisi</a></li><li><a href="#botanist">Botanikçi</a></li><li><a href="#chef">Şef</a></li><li><a href="#bartender">Barmen</a></li><li><a href="#miner">Madenci</a></li><li><a href="#janitor">Bakım Görevlisi</a></li><li><a href="#chaplain">Manevi Danışman</a></li></ul></nav>
 <p class="lead">Herkes her şeyi yapabilir. Bir meslek, neyle başladığını, nerede başladığını ve neyi iki kat hızlı yaptığını belirler.</p>
 <p>İstasyon Mühendisi'ne yeni misin? <a href="#engineer-guide">Mühendis rehberi</a> istasyon istasyon ilerler: Heron, Millrace, Cairn ve Tern.</p>
 <ul class="jobstrip" aria-label="Bir mesleğe atla">
@@ -52,8 +53,8 @@
 <li><a href="#janitor"><img class="spr" src="../img/jobs/janitor.png" width="40" height="40" alt="" loading="lazy"><span>Bakım Görevlisi</span></a></li>
 <li><a href="#chaplain"><img class="spr" src="../img/jobs/chaplain.png" width="40" height="40" alt="" loading="lazy"><span>Manevi Danışman</span></a></li>
 </ul>
-<section class="card job" id="crew" aria-labelledby="h-crew">
-<h2 id="h-crew"><img class="spr jobicon" src="../img/jobs/crew.png" width="40" height="40" alt="Tayfa simgesi"> Tayfa <img class="spr crew" src="../img/jobs/crew-crew.png" width="48" height="80" alt="Üniformalı Tayfa" loading="lazy"></h2>
+<details class="card job fold" id="crew"><summary>
+<h2 id="h-crew"><img class="spr jobicon" src="../img/jobs/crew.png" width="40" height="40" alt="Tayfa simgesi"> Tayfa <img class="spr crew" src="../img/jobs/crew-crew.png" width="48" height="80" alt="Üniformalı Tayfa" loading="lazy"></h2></summary>
 <p>Tayfa, istasyonun yardımcısıdır ve yeni bir oyuncunun başladığı meslektir. Alabilecek kişi sayısında sınır yoktur ve kart hiçbir bölüm kapısını açmaz.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -76,9 +77,9 @@
 <li>Fenerin cebinde: karanlık tünelleri aydınlatmak için dokun.</li>
 </ul>
 <figure class="inline"><a href="../img/shots/crew_member.png"><img src="../img/shots/crew_member.png" width="1280" height="720" alt="Merkezde gri tulumlu bir tayfa duruyor." loading="lazy"></a><figcaption>Sade gri tulumlu bir Tayfa.</figcaption></figure>
-</section>
-<section class="card job" id="captain" aria-labelledby="h-captain">
-<h2 id="h-captain"><img class="spr jobicon" src="../img/jobs/captain.png" width="40" height="40" alt="İstasyon Şefi simgesi"> İstasyon Şefi <img class="spr crew" src="../img/jobs/captain-crew.png" width="48" height="80" alt="Üniformalı İstasyon Şefi" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="captain"><summary>
+<h2 id="h-captain"><img class="spr jobicon" src="../img/jobs/captain.png" width="40" height="40" alt="İstasyon Şefi simgesi"> İstasyon Şefi <img class="spr crew" src="../img/jobs/captain-crew.png" width="48" height="80" alt="Üniformalı İstasyon Şefi" loading="lazy"></h2></summary>
 <p>İstasyon Şefi, vardiyayı Köprüüstü'nden yönetir. Kimlik kartı her kapıyı açar.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -106,9 +107,9 @@
 <figure class="inline"><a href="../img/shots/orders_alert_strip.png"><img src="../img/shots/orders_alert_strip.png" width="1280" height="720" alt="Üst kenarında kırmızı bir şerit olan bir oyun ekranı." loading="lazy"></a><figcaption>Fırtına alarmı: herkesin ekranının üstünde kırmızı bir şerit uzanır ve durum satırı bunu söyler.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/flag_burning.png"><img src="../img/shots/flag_burning.png" width="1280" height="720" alt="Yanan bir bayrak ve bir çakmak tutan bir tayfa." loading="lazy"></a><figcaption>Köprüüstü bayrağı bir çakmakla taşınıp yakıldı: birkaç saniyede küle döner.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/sideboard_open.png"><img src="../img/shots/sideboard_open.png" width="1280" height="720" alt="Bir Köprüüstü dolabından kâğıtlar, bir kalem ve bir mühür listesi." loading="lazy"></a><figcaption>İstasyon Şefi'nin Köprüüstü'ndeki büfesinde kâğıtlar ve bir kalem durur.</figcaption></figure>
-</section>
-<section class="card job" id="hop" aria-labelledby="h-hop">
-<h2 id="h-hop"><img class="spr jobicon" src="../img/jobs/hop.png" width="40" height="40" alt="Sicil Memuru simgesi"> Sicil Memuru <img class="spr crew" src="../img/jobs/hop-crew.png" width="48" height="80" alt="Üniformalı Sicil Memuru" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="hop"><summary>
+<h2 id="h-hop"><img class="spr jobicon" src="../img/jobs/hop.png" width="40" height="40" alt="Sicil Memuru simgesi"> Sicil Memuru <img class="spr crew" src="../img/jobs/hop-crew.png" width="48" height="80" alt="Üniformalı Sicil Memuru" loading="lazy"></h2></summary>
 <p>Sicil Memuru, ekibin kartlarına ve mesleklerine bakar. Ofisleri ve Köprüüstü'nü düzenli tutar.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -134,9 +135,9 @@
 </ul>
 <figure class="inline"><a href="../img/shots/hop_line.png"><img src="../img/shots/hop_line.png" width="1280" height="720" alt="Bir geçiş tüpünün duvarında bir servis penceresi; arkasında bir masa, kâğıtlar ve bir kalem." loading="lazy"></a><figcaption>Sicil Memuru'nun masası; penceresi ve kepengiyle, kuzey geçiş tüpünden görünüşü.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/orders_job_slip.png"><img src="../img/shots/orders_job_slip.png" width="1280" height="720" alt="ID konsolunda mesleklerin ve yerlerinin listesi." loading="lazy"></a><figcaption>Kimlik konsolunun meslek listesi her mesleğin yerlerini sayar; her değişiklik bir görev fişi bastırır.</figcaption></figure>
-</section>
-<section class="card job" id="security" aria-labelledby="h-security">
-<h2 id="h-security"><img class="spr jobicon" src="../img/jobs/security.png" width="40" height="40" alt="Nöbet Görevlisi simgesi"> Nöbet Görevlisi <img class="spr crew" src="../img/jobs/security-crew.png" width="48" height="80" alt="Üniformalı Nöbet Görevlisi" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="security"><summary>
+<h2 id="h-security"><img class="spr jobicon" src="../img/jobs/security.png" width="40" height="40" alt="Nöbet Görevlisi simgesi"> Nöbet Görevlisi <img class="spr crew" src="../img/jobs/security-crew.png" width="48" height="80" alt="Üniformalı Nöbet Görevlisi" loading="lazy"></h2></summary>
 <p>Nöbet Görevlisi, huzuru korur ve Nezarethane yönetir. Nöbet kemeri bir tazer, bir cop, bir biber spreyi, kelepçe ve bir fener taşır; Nöbet yeleği ve kaskıyla başlarsın (birlikte ezilme hasarında yüzde 25 azalma ve sersemlemede yüzde 30 kısalma; yedekleri silah dolabındadır) ve işe yarayan en az güçle kullanılır: İstasyon Yasası ve prosedürler ne zaman olduğunu söyler.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -165,9 +166,9 @@
 <figure class="inline"><a href="../img/shots/cell_timer.png"><img src="../img/shots/cell_timer.png" width="1280" height="720" alt="Bir kapı panelinde dakika cinsinden hücre cezalarının listesi." loading="lazy"></a><figcaption>Bir hücre kapısının paneli: ceza bir listeden seçilir.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/armory_door.png"><img src="../img/shots/armory_door.png" width="1280" height="720" alt="Güneydoğu köşesinde bir kapısı olan bir nöbet bürosu." loading="lazy"></a><figcaption>Nöbet Bürosu'nun silah dolabının kapısı: Nöbetin kartı onu açar.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/orders_armory.png"><img src="../img/shots/orders_armory.png" width="1280" height="720" alt="Bir Nöbet Görevlisi'nin yanında silah dolabının içindekilerin listesi." loading="lazy"></a><figcaption>Nöbet Bürosu'nun silah dolabı, Dalgalı ya da Fırtına'da Nöbetin kartıyla açılır.</figcaption></figure>
-</section>
-<section class="card job" id="lawyer" aria-labelledby="h-lawyer">
-<h2 id="h-lawyer"><img class="spr jobicon" src="../img/jobs/lawyer.png" width="40" height="40" alt="Avukat simgesi"> Avukat <img class="spr crew" src="../img/jobs/lawyer-crew.png" width="48" height="80" alt="Üniformalı Avukat" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="lawyer"><summary>
+<h2 id="h-lawyer"><img class="spr jobicon" src="../img/jobs/lawyer.png" width="40" height="40" alt="Avukat simgesi"> Avukat <img class="spr crew" src="../img/jobs/lawyer-crew.png" width="48" height="80" alt="Üniformalı Avukat" loading="lazy"></h2></summary>
 <p>Avukat, yasaya uyulmasını sağlar. Her kartın açtığı Hukuk Bürosu'nda çalışır.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -191,9 +192,9 @@
 <li>Avukat Stajyeri senin işini yapar: dilekçeler, faks ve Avukat'ın eylemleri.</li>
 </ul>
 <figure class="inline"><a href="../img/shots/law_office.png"><img src="../img/shots/law_office.png" width="1280" height="720" alt="Masası ve kitaplıkları olan küçük bir ofis." loading="lazy"></a><figcaption>Hukuk Bürosu ve kitap rafı.</figcaption></figure>
-</section>
-<section class="card job" id="engineer" aria-labelledby="h-engineer">
-<h2 id="h-engineer"><img class="spr jobicon" src="../img/jobs/engineer.png" width="40" height="40" alt="İstasyon Mühendisi simgesi"> İstasyon Mühendisi <img class="spr crew" src="../img/jobs/engineer-crew.png" width="48" height="80" alt="Üniformalı İstasyon Mühendisi" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="engineer"><summary>
+<h2 id="h-engineer"><img class="spr jobicon" src="../img/jobs/engineer.png" width="40" height="40" alt="İstasyon Mühendisi simgesi"> İstasyon Mühendisi <img class="spr crew" src="../img/jobs/engineer-crew.png" width="48" height="80" alt="Üniformalı İstasyon Mühendisi" loading="lazy"></h2></summary>
 <p>İstasyon Mühendisi elektriği açık, gövdeyi kapalı tutar. İstasyon onsuz kararır.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -268,9 +269,9 @@
 <figure class="inline"><a href="../img/shots/array_console.png"><img src="../img/shots/array_console.png" width="1280" height="720" alt="Güneş dizilerini ve panellerini listeleyen bir konsol ekranı." loading="lazy"></a><figcaption>Güneş Paneli Kontrolü'ndeki dizi konsolu: her dizi, panelleri ve çıkışı.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/workshop_manifold.png"><img src="../img/shots/workshop_manifold.png" width="1280" height="720" alt="Dört tüp yuvalı ve bir hortumlu bir manifold; portunda bir gaz tüpü var." loading="lazy"></a><figcaption>Hava Tesisi'nde tüp dolum manifoldu ve gaz tüpü portu.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/workshop_survey.png"><img src="../img/shots/workshop_survey.png" width="1280" height="720" alt="Yıpranmış, çatlak ve yırtılmış duvar sayılarıyla odaların listesi." loading="lazy"></a><figcaption>Arıza Takip Odası'ndaki gövde denetim panosu: odalara göre yıpranmış duvarlar.</figcaption></figure>
-</section>
-<section class="card job" id="medic" aria-labelledby="h-medic">
-<h2 id="h-medic"><img class="spr jobicon" src="../img/jobs/medic.png" width="40" height="40" alt="Doktor simgesi"> Doktor <img class="spr crew" src="../img/jobs/medic-crew.png" width="48" height="80" alt="Üniformalı Doktor" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="medic"><summary>
+<h2 id="h-medic"><img class="spr jobicon" src="../img/jobs/medic.png" width="40" height="40" alt="Doktor simgesi"> Doktor <img class="spr crew" src="../img/jobs/medic-crew.png" width="48" height="80" alt="Üniformalı Doktor" loading="lazy"></h2></summary>
 <p>Doktor ekibi hayatta tutar. Düşen herkes zamanında tedavi edilmeli; ölüler kısa bir süre canlandırılabilir.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -297,9 +298,9 @@
 <figure class="inline"><a href="../img/shots/surgery.png"><img src="../img/shots/surgery.png" width="1280" height="720" alt="Masası ve aletleri olan bir ameliyat odası." loading="lazy"></a><figcaption>Revir'deki Ameliyathane.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/morgue.png"><img src="../img/shots/morgue.png" width="1280" height="720" alt="Biri dışarı çekilmiş çekmecelerle dolu bir morg duvarı." loading="lazy"></a><figcaption>Morg, kullanımda bir çekmeceyle.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/drawer_full.png"><img src="../img/shots/drawer_full.png" width="1280" height="720" alt="Kulpunda kırmızı bir plaka olan bir morg çekmecesi." loading="lazy"></a><figcaption>İçinde biri olan kapalı bir morg çekmecesi kırmızı bir FULL plakası gösterir.</figcaption></figure>
-</section>
-<section class="card job" id="scientist" aria-labelledby="h-scientist">
-<h2 id="h-scientist"><img class="spr jobicon" src="../img/jobs/scientist.png" width="40" height="40" alt="Bilim İnsanı simgesi"> Bilim İnsanı <img class="spr crew" src="../img/jobs/scientist-crew.png" width="48" height="80" alt="Üniformalı Bilim İnsanı" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="scientist"><summary>
+<h2 id="h-scientist"><img class="spr jobicon" src="../img/jobs/scientist.png" width="40" height="40" alt="Bilim İnsanı simgesi"> Bilim İnsanı <img class="spr crew" src="../img/jobs/scientist-crew.png" width="48" height="80" alt="Üniformalı Bilim İnsanı" loading="lazy"></h2></summary>
 <p>Bilim İnsanı, istasyonun araştırmasını diğer Bilim İnsanlarıyla yürütür (dört laboratuvarda projeler, deneyler ve Hakemin incelemeleri) ve ayrıca Robotik odasında istasyonun dört tür robotunu yapar ve onarır: araştırma ve robotik için tek meslek. Kimse bir tezgâha bağlı değildir.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -334,9 +335,9 @@
 <figure class="inline"><a href="../img/shots/science_trial.png"><img src="../img/shots/science_trial.png" width="1280" height="720" alt="Saha denemesindeki bir projeyi gösteren, araştırma konsolundaki bir liste." loading="lazy"></a><figcaption>Saha denemesindeki bir proje: prototip, isteyen bölümde.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/robots_lineup.png"><img src="../img/shots/robots_lineup.png" width="1280" height="720" alt="Bir laboratuvarda sıra halinde dört küçük robot: beyaz haçlı, turuncu, sarı ve koyu kırmızı." loading="lazy"></a><figcaption>Dört robot: sağlık, inşaat, elektrikçi ve nöbet robotu.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/robots_fabricator_list.png"><img src="../img/shots/robots_fabricator_list.png" width="1280" height="720" alt="Robotik odasının üstünde plaka bedelleriyle dört robotun listesi." loading="lazy"></a><figcaption>Robotik odasının üreticisi dört robotu ve her birinin gerektirdiği plakaları listeler.</figcaption></figure>
-</section>
-<section class="card job" id="logistics" aria-labelledby="h-logistics">
-<h2 id="h-logistics"><img class="spr jobicon" src="../img/jobs/logistics.png" width="40" height="40" alt="Ambar Görevlisi simgesi"> Ambar Görevlisi <img class="spr crew" src="../img/jobs/logistics-crew.png" width="48" height="80" alt="Üniformalı Ambar Görevlisi" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="logistics"><summary>
+<h2 id="h-logistics"><img class="spr jobicon" src="../img/jobs/logistics.png" width="40" height="40" alt="Ambar Görevlisi simgesi"> Ambar Görevlisi <img class="spr crew" src="../img/jobs/logistics-crew.png" width="48" height="80" alt="Üniformalı Ambar Görevlisi" loading="lazy"></h2></summary>
 <p>Ambar Görevlisi, tedariki ve yükleri yönetir. Siparişleri onaylar ve teslimat platformunu yükler.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -362,9 +363,9 @@
 </ul>
 <figure class="inline"><a href="../img/shots/cart_with_crates.png"><img src="../img/shots/cart_with_crates.png" width="1280" height="720" alt="Ambar bölmesinde sandık yüklü bir araba." loading="lazy"></a><figcaption>Sandıklı bir ambar arabası.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/fax_machine.png"><img src="../img/shots/fax_machine.png" width="1280" height="720" alt="Bir faks makinesi ve diğer ofislerin bir listesi." loading="lazy"></a><figcaption>Faks makinesinin ofis listesi.</figcaption></figure>
-</section>
-<section class="card job" id="botanist" aria-labelledby="h-botanist">
-<h2 id="h-botanist"><img class="spr jobicon" src="../img/jobs/botanist.png" width="40" height="40" alt="Botanikçi simgesi"> Botanikçi <img class="spr crew" src="../img/jobs/botanist-crew.png" width="48" height="80" alt="Üniformalı Botanikçi" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="botanist"><summary>
+<h2 id="h-botanist"><img class="spr jobicon" src="../img/jobs/botanist.png" width="40" height="40" alt="Botanikçi simgesi"> Botanikçi <img class="spr crew" src="../img/jobs/botanist-crew.png" width="48" height="80" alt="Üniformalı Botanikçi" loading="lazy"></h2></summary>
 <p>Botanikçi, ekibin yiyeceğini serada yetiştirir. Eker, sular, ot yolar, hasat eder ve ürünü mutfağa gönderir.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -415,9 +416,9 @@
 <p>Ürünlerin girdiği yemekler <a href="#chef-dishes">Şef'in yemek listesindedir</a>.</p>
 <figure class="inline"><a href="../img/shots/greenhouse.png"><img src="../img/shots/greenhouse.png" width="1280" height="720" alt="Aydınlık bir serada yetişen ürünlerle ekim tepsileri." loading="lazy"></a><figcaption>Mutfağın yanındaki sera.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/tray_status.png"><img src="../img/shots/tray_status.png" width="1280" height="720" alt="Ekranında durum satırı olan bir ekim tepsisi." loading="lazy"></a><figcaption>Bir tepsiye tek dokunuş: su, besin, yabani otlar ve hastalık.</figcaption></figure>
-</section>
-<section class="card job" id="chef" aria-labelledby="h-chef">
-<h2 id="h-chef"><img class="spr jobicon" src="../img/jobs/chef.png" width="40" height="40" alt="Şef simgesi"> Şef <img class="spr crew" src="../img/jobs/chef-crew.png" width="48" height="80" alt="Üniformalı Şef" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="chef"><summary>
+<h2 id="h-chef"><img class="spr jobicon" src="../img/jobs/chef.png" width="40" height="40" alt="Şef simgesi"> Şef <img class="spr crew" src="../img/jobs/chef-crew.png" width="48" height="80" alt="Üniformalı Şef" loading="lazy"></h2></summary>
 <p>Şef, mutfakta ekibin yemeğini pişirir. Şef olmadan erzak dağıtıcısı ekibi besler, ama cılız.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -462,9 +463,9 @@
 <tr><th scope="row">Fırın patates</th><td>Ocak</td><td>patates</td><td>28%</td><td>10 s</td></tr>
 </tbody></table></div>
 <figure class="inline"><a href="../img/shots/recipe_list.png"><img src="../img/shots/recipe_list.png" width="1280" height="720" alt="Ocakta malzemeleriyle yemeklerin listesi." loading="lazy"></a><figcaption>Şef'in listesi neyin hâlâ eksik olduğunu gösterir.</figcaption></figure>
-</section>
-<section class="card job" id="bartender" aria-labelledby="h-bartender">
-<h2 id="h-bartender"><img class="spr jobicon" src="../img/jobs/bartender.png" width="40" height="40" alt="Barmen simgesi"> Barmen <img class="spr crew" src="../img/jobs/bartender-crew.png" width="48" height="80" alt="Üniformalı Barmen" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="bartender"><summary>
+<h2 id="h-bartender"><img class="spr jobicon" src="../img/jobs/bartender.png" width="40" height="40" alt="Barmen simgesi"> Barmen <img class="spr crew" src="../img/jobs/bartender-crew.png" width="48" height="80" alt="Üniformalı Barmen" loading="lazy"></h2></summary>
 <p>Barmen barın içeceklerini yapar ve servis eder. Birkaç dakikada birkaç sert içki içeni çakırkeyf yapar; hafif olanlar yemek ve rahatlıktır.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -533,9 +534,9 @@
 <tr><th scope="row">Malt çayı</th><td>Bar karıştırıcısı</td><td>buğday</td><td>5%</td><td>3 s</td></tr>
 <tr><th scope="row">Pancar şekeri</th><td>Bar karıştırıcısı</td><td>şeker pancarı</td><td>—</td><td>3 s</td></tr>
 </tbody></table></div>
-</section>
-<section class="card job" id="miner" aria-labelledby="h-miner">
-<h2 id="h-miner"><img class="spr jobicon" src="../img/jobs/miner.png" width="40" height="40" alt="Madenci simgesi"> Madenci <img class="spr crew" src="../img/jobs/miner-crew.png" width="48" height="80" alt="Üniformalı Madenci" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="miner"><summary>
+<h2 id="h-miner"><img class="spr jobicon" src="../img/jobs/miner.png" width="40" height="40" alt="Madenci simgesi"> Madenci <img class="spr crew" src="../img/jobs/miner-crew.png" width="48" height="80" alt="Üniformalı Madenci" loading="lazy"></h2></summary>
 <p>Madenci, Ambar'a çalışır. Madencilik bir seferdir: Heron'da madencilik mekiğiyle uzaya, yaklaşık 60 x 40 karelik havasız bir kaya sahasına çıkılır; Millrace'te Maden Denizaltısı'yla deniz tabanına inilir ve cevher getirilir.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: <span class="chip"><img class="spr" src="../img/items/drill.png" width="24" height="24" alt="" loading="lazy"> El matkabı</span></li>
@@ -566,9 +567,9 @@
 <figure class="inline"><a href="../img/shots/asteroid.png"><img src="../img/shots/asteroid.png" width="1280" height="720" alt="Kabinin penceresinden bakınca yıldızlar arasında önümüzde büyüyen gri bir kaya." loading="lazy"></a><figcaption>Dışarı giderken mekiğin pencerelerinden önümüzdeki asteroit.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/refinery.png"><img src="../img/shots/refinery.png" width="1280" height="720" alt="Duvardaki bir servis penceresinde bir Madenci; arkasında turuncu bir rafineri makinesi, tezgâhta bir plaka." loading="lazy"></a><figcaption>Maden Rıhtımı'ndaki rafineri ve cevher tezgâhı: erittiği şey pencereye düşer, Ambar Girişi'ndeki herkes alabilir.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/disposal_line.png"><img src="../img/shots/disposal_line.png" width="1280" height="720" alt="Bir depoda toplayıcı tambur ile geri dönüştürücü presin yanında bir tayfa; yerde plakalar ve cam kırıkları." loading="lazy"></a><figcaption>Ambar Bölmesi'ndeki atık hattı: toplayıcı ve hurdayı plakaya bastıran, cam kırıklarını eriten geri dönüştürücü.</figcaption></figure>
-</section>
-<section class="card job" id="janitor" aria-labelledby="h-janitor">
-<h2 id="h-janitor"><img class="spr jobicon" src="../img/jobs/janitor.png" width="40" height="40" alt="Bakım Görevlisi simgesi"> Bakım Görevlisi <img class="spr crew" src="../img/jobs/janitor-crew.png" width="48" height="80" alt="Üniformalı Bakım Görevlisi" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="janitor"><summary>
+<h2 id="h-janitor"><img class="spr jobicon" src="../img/jobs/janitor.png" width="40" height="40" alt="Bakım Görevlisi simgesi"> Bakım Görevlisi <img class="spr crew" src="../img/jobs/janitor-crew.png" width="48" height="80" alt="Üniformalı Bakım Görevlisi" loading="lazy"></h2></summary>
 <p>Bakım Görevlisi istasyonu temiz ve aydınlık tutar. Yerçekimi olan yerde dökülenler insanları kaydırır ve karanlık odalar sorunu gizler.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -596,9 +597,9 @@
 <figure class="inline"><a href="../img/shots/puddle_mop.png"><img src="../img/shots/puddle_mop.png" width="1280" height="720" alt="Islak zemin tabelasının yanında su birikintisi paspaslayan bir tayfa." loading="lazy"></a><figcaption>Bakım Görevlisi bir su birikintisini paspaslar.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/disposal_clog.png"><img src="../img/shots/disposal_clog.png" width="1280" height="720" alt="Elinde vantuz olan bir tayfa, Merkez Salon'da, kahverengi bir tıkanıklığı olan bir borunun altında." loading="lazy"></a><figcaption>Tavandan tıkanmış bir boru sarkıyor; Bakım Görevlisi'nin pompası onu açar.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/lamps_on.png"><img src="../img/shots/lamps_on.png" width="1280" height="720" alt="Ayaklı lambaları ve ekicileri olan aydınlık bir merkez." loading="lazy"></a><figcaption>Merkezin ayaklı lambaları: her biri kapatılabilir ya da alınıp taşınabilir.</figcaption></figure>
-</section>
-<section class="card job" id="chaplain" aria-labelledby="h-chaplain">
-<h2 id="h-chaplain"><img class="spr jobicon" src="../img/jobs/chaplain.png" width="40" height="40" alt="Manevi Danışman simgesi"> Manevi Danışman <img class="spr crew" src="../img/jobs/chaplain-crew.png" width="48" height="80" alt="Üniformalı Manevi Danışman" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="chaplain"><summary>
+<h2 id="h-chaplain"><img class="spr jobicon" src="../img/jobs/chaplain.png" width="40" height="40" alt="Manevi Danışman simgesi"> Manevi Danışman <img class="spr crew" src="../img/jobs/chaplain-crew.png" width="48" height="80" alt="Üniformalı Manevi Danışman" loading="lazy"></h2></summary>
 <p>Manevi Danışman, Şapel'de ekibin moralini gözetir. Bir kutsama ya da ayin, insanları Teselli edilmiş bırakır; acıkma ve yorulma biraz daha yavaş gelir.</p>
 <h3>Şunlarla başlarsın</h3><ul class="kit">
 <li><b>Ellerinde</b>: hiçbir şey</li>
@@ -620,9 +621,11 @@
 </ul>
 <figure class="inline"><a href="../img/shots/service_chapel_blessing.png"><img src="../img/shots/service_chapel_blessing.png" width="1280" height="720" alt="Bir şapelde, bir tayfanın yanında Manevi Danışman; çevrelerinde altın bir halka var." loading="lazy"></a><figcaption>Manevi Danışman Şapel'de bir tayfayı kutsar: altın bir halka yükselir.</figcaption></figure>
 <figure class="inline"><a href="../img/shots/service_chapel_service.png"><img src="../img/shots/service_chapel_service.png" width="1280" height="720" alt="Mumları yanan bir şapel; tayfanın üstünde altın bir halka var." loading="lazy"></a><figcaption>Şapel'de mumlar yanarken bir ayin.</figcaption></figure>
-</section>
+</details>
 <p>Her kimlik kartının açtığı herkese açık odalar: Merkez Salon, Bar, Kuzey Geçiş Tüpü, Doğu Geçiş Tüpü, Güney Geçiş Tüpü, Batı Geçiş Tüpü, Bilim Geçiş Tüpü, Nöbet Geçiş Tüpü, Güç Geçiş Tüpü, Yatakhane Geçiş Tüpü, Revir Kabulü, Hukuk Bürosu, Ambar Girişi, Ana Hava Kilidi ve Yanaşma Kapısı, Mühendislik Holü, Mürettebat Yatakhanesi, Tuvalet, Kütüphane, Şapel, Ekip Nakil Mekiği, Saha Üssü.</p>
 </main>
 <footer><div class="foot"><svg class="seal" viewBox="-52 -52 104 104" width="26" height="26" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span>Station Shift 0.160.0 · oyunun kendi kuralları ve resimleriyle şu tarihte yapıldı: 2026-12-19</span><span class="footlinks"><a href="world.html">Dünya</a> · <a href="credits.html">Emeği geçenler</a> · <a href="privacy.html">Gizlilik</a> · <a href="support.html">Destek</a></span></div></footer>
+<div class="totopwrap"><a class="totop" href="#top">↑ Başa dön</a></div>
+<script src="../site.js" defer></script>
 </body>
 </html>
