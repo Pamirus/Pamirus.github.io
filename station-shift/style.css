@@ -367,6 +367,9 @@ details.fold[open] > summary { border-bottom: 1px solid var(--line); margin-bott
 details.fold:not(.card)[open] { padding-bottom: 12px; }
 details.fold[id] { scroll-margin-top: 4px; }
 
+/* A job's clip at the top of its box (D402 phase 2): the phone's landscape shape, a poster first, silent. */
+details.job video.jobclip { display: block; width: 100%; max-width: 640px; height: auto; aspect-ratio: 20 / 9; margin: 0 0 12px; background: #0b111b; border: 1px solid var(--line); }
+
 /* The gameplay video on top of the home page (D396, the job montage D402): the phone's landscape shape, pixel art kept sharp, the poster alone when motion is reduced. */
 .gameplay { margin: 0 -16px; border-bottom: 3px solid #f2a33a; background: #0b111b; }
 .gameplay video, .gameplay img { display: block; width: 100%; height: auto; aspect-ratio: 20 / 9; background: #0b111b; image-rendering: pixelated; image-rendering: crisp-edges; }
