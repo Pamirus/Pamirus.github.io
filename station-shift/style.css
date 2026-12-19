@@ -367,9 +367,9 @@ details.fold[open] > summary { border-bottom: 1px solid var(--line); margin-bott
 details.fold:not(.card)[open] { padding-bottom: 12px; }
 details.fold[id] { scroll-margin-top: 4px; }
 
-/* The gameplay video on top of the home page (D396, the job montage D402): the phone's landscape shape over a caption strip, pixel art kept sharp, the poster alone when motion is reduced. */
+/* The gameplay video on top of the home page (D396, the job montage D402): the phone's landscape shape, pixel art kept sharp, the poster alone when motion is reduced. */
 .gameplay { margin: 0 -16px; border-bottom: 3px solid #f2a33a; background: #0b111b; }
-.gameplay video, .gameplay img { display: block; width: 100%; height: auto; aspect-ratio: 64 / 33; background: #0b111b; image-rendering: pixelated; image-rendering: crisp-edges; }
+.gameplay video, .gameplay img { display: block; width: 100%; height: auto; aspect-ratio: 20 / 9; background: #0b111b; image-rendering: pixelated; image-rendering: crisp-edges; }
 .gameplay .still { display: none; }
 @media (prefers-reduced-motion: reduce) { .gameplay .motion { display: none; } .gameplay .still { display: block; } }
 @media (min-width: 700px) { .gameplay { margin: 12px 0 0; border: 1px solid var(--line); border-bottom: 3px solid #f2a33a; } }
