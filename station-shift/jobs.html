@@ -28,11 +28,12 @@
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
 <a class="skip" href="#main">Skip to the content</a>
-<header><a class="brand" href="index.html"><svg class="seal" viewBox="-52 -52 104 104" width="34" height="34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span lang="en">Station Shift</span></a><div class="lang" role="group" aria-label="Language / Dil"><span lang="en" aria-current="true">EN</span><span aria-hidden="true">|</span><a href="tr/jobs.html" hreflang="tr" lang="tr" title="Türkçe">TR</a></div><nav aria-label="Pages"><a href="play.html">Play</a><a href="guide.html">How to play</a><a href="jobs.html" aria-current="page">Jobs</a><a href="maps.html">Maps</a><a href="encyclopedia.html">Encyclopedia</a></nav></header>
+<header><a class="brand" href="index.html"><svg class="seal" viewBox="-52 -52 104 104" width="34" height="34" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span lang="en">Station Shift</span></a><div class="lang" role="group" aria-label="Language / Dil"><span lang="en" aria-current="true">EN</span><span aria-hidden="true">|</span><a href="tr/jobs.html" hreflang="tr" lang="tr" title="Türkçe">TR</a></div><nav aria-label="Pages"><a href="play.html">Play</a><a href="guide.html">How to play</a><a href="jobs.html" aria-current="page">Jobs</a><a href="maps.html">Maps</a><a href="encyclopedia.html">Encyclopedia</a></nav><a class="secbtn" href="#sections">Sections</a></header>
 <main id="main">
 <h1>Jobs</h1>
+<nav class="sections" id="sections" aria-label="Sections"><p class="sectionshead">Sections</p><ul><li><a href="#crew">Hand</a></li><li><a href="#captain">Station Master</a></li><li><a href="#hop">Registrar</a></li><li><a href="#security">Watch Officer</a></li><li><a href="#lawyer">Advocate</a></li><li><a href="#engineer">Station Engineer</a></li><li><a href="#medic">Medical Doctor</a></li><li><a href="#scientist">Scientist</a></li><li><a href="#logistics">Storekeeper</a></li><li><a href="#botanist">Botanist</a></li><li><a href="#chef">Chef</a></li><li><a href="#bartender">Bartender</a></li><li><a href="#miner">Miner</a></li><li><a href="#janitor">Caretaker</a></li><li><a href="#chaplain">Chaplain</a></li></ul></nav>
 <p class="lead">Everybody can do everything. A job decides what you start with, where you start, and what you do twice as fast.</p>
 <p>New to the Station Engineer? The <a href="#engineer-guide">Engineer guide</a> goes station by station: Heron, Millrace, Cairn and Tern.</p>
 <ul class="jobstrip" aria-label="Jump to a job">
@@ -52,8 +53,8 @@
 <li><a href="#janitor"><img class="spr" src="img/jobs/janitor.png" width="40" height="40" alt="" loading="lazy"><span>Caretaker</span></a></li>
 <li><a href="#chaplain"><img class="spr" src="img/jobs/chaplain.png" width="40" height="40" alt="" loading="lazy"><span>Chaplain</span></a></li>
 </ul>
-<section class="card job" id="crew" aria-labelledby="h-crew">
-<h2 id="h-crew"><img class="spr jobicon" src="img/jobs/crew.png" width="40" height="40" alt="Hand icon"> Hand <img class="spr crew" src="img/jobs/crew-crew.png" width="48" height="80" alt="Hand in uniform" loading="lazy"></h2>
+<details class="card job fold" id="crew"><summary>
+<h2 id="h-crew"><img class="spr jobicon" src="img/jobs/crew.png" width="40" height="40" alt="Hand icon"> Hand <img class="spr crew" src="img/jobs/crew-crew.png" width="48" height="80" alt="Hand in uniform" loading="lazy"></h2></summary>
 <p>The Hand is the station's assistant and the job a new player starts as. There is no limit to how many may take it, and no department door opens for the card.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -76,9 +77,9 @@
 <li>Your flashlight is in a pocket: tap it to light dark tunnels.</li>
 </ul>
 <figure class="inline"><a href="img/shots/crew_member.png"><img src="img/shots/crew_member.png" width="1280" height="720" alt="A crew member in a grey jumpsuit standing in the hub." loading="lazy"></a><figcaption>A Hand in the plain grey jumpsuit.</figcaption></figure>
-</section>
-<section class="card job" id="captain" aria-labelledby="h-captain">
-<h2 id="h-captain"><img class="spr jobicon" src="img/jobs/captain.png" width="40" height="40" alt="Station Master icon"> Station Master <img class="spr crew" src="img/jobs/captain-crew.png" width="48" height="80" alt="Station Master in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="captain"><summary>
+<h2 id="h-captain"><img class="spr jobicon" src="img/jobs/captain.png" width="40" height="40" alt="Station Master icon"> Station Master <img class="spr crew" src="img/jobs/captain-crew.png" width="48" height="80" alt="Station Master in uniform" loading="lazy"></h2></summary>
 <p>The Station Master runs the shift from the Bridge. Their ID card opens every door.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -106,9 +107,9 @@
 <figure class="inline"><a href="img/shots/orders_alert_strip.png"><img src="img/shots/orders_alert_strip.png" width="1280" height="720" alt="A game screen with a red strip along the top edge." loading="lazy"></a><figcaption>A Gale alert: a red strip runs along the top of everyone's screen, and the status line says so.</figcaption></figure>
 <figure class="inline"><a href="img/shots/flag_burning.png"><img src="img/shots/flag_burning.png" width="1280" height="720" alt="A crew member holding a burning flag and a lighter." loading="lazy"></a><figcaption>The Bridge flag carried and lit with a lighter: it burns to ash in a few seconds.</figcaption></figure>
 <figure class="inline"><a href="img/shots/sideboard_open.png"><img src="img/shots/sideboard_open.png" width="1280" height="720" alt="A list of papers, a pen and a stamp from a Bridge closet." loading="lazy"></a><figcaption>The Station Master's sideboard on the Bridge holds papers and a pen.</figcaption></figure>
-</section>
-<section class="card job" id="hop" aria-labelledby="h-hop">
-<h2 id="h-hop"><img class="spr jobicon" src="img/jobs/hop.png" width="40" height="40" alt="Registrar icon"> Registrar <img class="spr crew" src="img/jobs/hop-crew.png" width="48" height="80" alt="Registrar in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="hop"><summary>
+<h2 id="h-hop"><img class="spr jobicon" src="img/jobs/hop.png" width="40" height="40" alt="Registrar icon"> Registrar <img class="spr crew" src="img/jobs/hop-crew.png" width="48" height="80" alt="Registrar in uniform" loading="lazy"></h2></summary>
 <p>The Registrar looks after the crew's cards and jobs. They keep the offices and the Bridge in order.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -134,9 +135,9 @@
 </ul>
 <figure class="inline"><a href="img/shots/hop_line.png"><img src="img/shots/hop_line.png" width="1280" height="720" alt="A service window in the wall of a transit tube with a desk, papers and a pen behind it." loading="lazy"></a><figcaption>The Registrar's desk with its window and shutter, seen from the north tube.</figcaption></figure>
 <figure class="inline"><a href="img/shots/orders_job_slip.png"><img src="img/shots/orders_job_slip.png" width="1280" height="720" alt="A list of jobs with their places at the ID console." loading="lazy"></a><figcaption>The ID console's job list names the places of each job; each change prints a job slip.</figcaption></figure>
-</section>
-<section class="card job" id="security" aria-labelledby="h-security">
-<h2 id="h-security"><img class="spr jobicon" src="img/jobs/security.png" width="40" height="40" alt="Watch Officer icon"> Watch Officer <img class="spr crew" src="img/jobs/security-crew.png" width="48" height="80" alt="Watch Officer in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="security"><summary>
+<h2 id="h-security"><img class="spr jobicon" src="img/jobs/security.png" width="40" height="40" alt="Watch Officer icon"> Watch Officer <img class="spr crew" src="img/jobs/security-crew.png" width="48" height="80" alt="Watch Officer in uniform" loading="lazy"></h2></summary>
 <p>The Watch Officer keeps the peace and runs the Holding. The Watch belt holds a taser, a baton, a pepper spray, handcuffs and a flashlight, and you start in a Watch vest and helmet (together 25% less brute damage and 30% shorter stuns; spares in the armory closet), used with the least force that works: Station Law and the procedures say when.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -165,9 +166,9 @@
 <figure class="inline"><a href="img/shots/cell_timer.png"><img src="img/shots/cell_timer.png" width="1280" height="720" alt="A list of cell sentences in minutes on a door panel." loading="lazy"></a><figcaption>A cell door's panel: the sentence is picked from a list.</figcaption></figure>
 <figure class="inline"><a href="img/shots/armory_door.png"><img src="img/shots/armory_door.png" width="1280" height="720" alt="A watch office with a door in its south-east corner." loading="lazy"></a><figcaption>The Armory's door in the Watch Office: the Watch's card opens it.</figcaption></figure>
 <figure class="inline"><a href="img/shots/orders_armory.png"><img src="img/shots/orders_armory.png" width="1280" height="720" alt="A list of the armory's contents beside a Watch Officer." loading="lazy"></a><figcaption>The armory in the Watch Office opens to a Watch card in a Swell or Gale.</figcaption></figure>
-</section>
-<section class="card job" id="lawyer" aria-labelledby="h-lawyer">
-<h2 id="h-lawyer"><img class="spr jobicon" src="img/jobs/lawyer.png" width="40" height="40" alt="Advocate icon"> Advocate <img class="spr crew" src="img/jobs/lawyer-crew.png" width="48" height="80" alt="Advocate in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="lawyer"><summary>
+<h2 id="h-lawyer"><img class="spr jobicon" src="img/jobs/lawyer.png" width="40" height="40" alt="Advocate icon"> Advocate <img class="spr crew" src="img/jobs/lawyer-crew.png" width="48" height="80" alt="Advocate in uniform" loading="lazy"></h2></summary>
 <p>The Advocate sees that the law is followed. They work in the Advocate's Chambers, which every card opens.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -191,9 +192,9 @@
 <li>An Advocate Cadet does your work: petitions, the fax and the Advocate's actions.</li>
 </ul>
 <figure class="inline"><a href="img/shots/law_office.png"><img src="img/shots/law_office.png" width="1280" height="720" alt="A small office with a desk and bookshelves." loading="lazy"></a><figcaption>The Advocate's Chambers and its shelf of books.</figcaption></figure>
-</section>
-<section class="card job" id="engineer" aria-labelledby="h-engineer">
-<h2 id="h-engineer"><img class="spr jobicon" src="img/jobs/engineer.png" width="40" height="40" alt="Station Engineer icon"> Station Engineer <img class="spr crew" src="img/jobs/engineer-crew.png" width="48" height="80" alt="Station Engineer in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="engineer"><summary>
+<h2 id="h-engineer"><img class="spr jobicon" src="img/jobs/engineer.png" width="40" height="40" alt="Station Engineer icon"> Station Engineer <img class="spr crew" src="img/jobs/engineer-crew.png" width="48" height="80" alt="Station Engineer in uniform" loading="lazy"></h2></summary>
 <p>The Station Engineer keeps the power on and the hull closed. The station goes dark without one.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -268,9 +269,9 @@
 <figure class="inline"><a href="img/shots/array_console.png"><img src="img/shots/array_console.png" width="1280" height="720" alt="A console screen listing the solar arrays and their panels." loading="lazy"></a><figcaption>The array console in Solar Control: every array, its panels and its output.</figcaption></figure>
 <figure class="inline"><a href="img/shots/workshop_manifold.png"><img src="img/shots/workshop_manifold.png" width="1280" height="720" alt="A manifold with four tank cradles and a hose, and a gas cylinder on its port." loading="lazy"></a><figcaption>The tank charging manifold and the gas cylinder port in Air Works.</figcaption></figure>
 <figure class="inline"><a href="img/shots/workshop_survey.png"><img src="img/shots/workshop_survey.png" width="1280" height="720" alt="A list of rooms with worn, cracked and breached wall counts." loading="lazy"></a><figcaption>The hull survey board in the Fault Room: the worn walls by room.</figcaption></figure>
-</section>
-<section class="card job" id="medic" aria-labelledby="h-medic">
-<h2 id="h-medic"><img class="spr jobicon" src="img/jobs/medic.png" width="40" height="40" alt="Medical Doctor icon"> Medical Doctor <img class="spr crew" src="img/jobs/medic-crew.png" width="48" height="80" alt="Medical Doctor in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="medic"><summary>
+<h2 id="h-medic"><img class="spr jobicon" src="img/jobs/medic.png" width="40" height="40" alt="Medical Doctor icon"> Medical Doctor <img class="spr crew" src="img/jobs/medic-crew.png" width="48" height="80" alt="Medical Doctor in uniform" loading="lazy"></h2></summary>
 <p>The Medical Doctor keeps the crew alive. Whoever falls must be treated in time; the dead can be revived for a short while.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -297,9 +298,9 @@
 <figure class="inline"><a href="img/shots/surgery.png"><img src="img/shots/surgery.png" width="1280" height="720" alt="An operating room with a table and instruments." loading="lazy"></a><figcaption>Surgery in the Infirmary.</figcaption></figure>
 <figure class="inline"><a href="img/shots/morgue.png"><img src="img/shots/morgue.png" width="1280" height="720" alt="A morgue wall of drawers, one pulled out." loading="lazy"></a><figcaption>The Morgue, with a drawer in use.</figcaption></figure>
 <figure class="inline"><a href="img/shots/drawer_full.png"><img src="img/shots/drawer_full.png" width="1280" height="720" alt="A morgue drawer with a red plate on its handle." loading="lazy"></a><figcaption>A shut morgue drawer with someone inside shows a red FULL plate.</figcaption></figure>
-</section>
-<section class="card job" id="scientist" aria-labelledby="h-scientist">
-<h2 id="h-scientist"><img class="spr jobicon" src="img/jobs/scientist.png" width="40" height="40" alt="Scientist icon"> Scientist <img class="spr crew" src="img/jobs/scientist-crew.png" width="48" height="80" alt="Scientist in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="scientist"><summary>
+<h2 id="h-scientist"><img class="spr jobicon" src="img/jobs/scientist.png" width="40" height="40" alt="Scientist icon"> Scientist <img class="spr crew" src="img/jobs/scientist-crew.png" width="48" height="80" alt="Scientist in uniform" loading="lazy"></h2></summary>
 <p>The Scientist does the station's research with the other Scientists (projects, experiments and the Referee's reviews, in four labs) and also builds and mends the station's four kinds of robot in the Robotics room: one job for research and robotics. Nobody is tied to a bench.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -334,9 +335,9 @@
 <figure class="inline"><a href="img/shots/science_trial.png"><img src="img/shots/science_trial.png" width="1280" height="720" alt="A list at the research console with a project in its field trial." loading="lazy"></a><figcaption>A project in its field trial: the prototype is out with the department that asked.</figcaption></figure>
 <figure class="inline"><a href="img/shots/robots_lineup.png"><img src="img/shots/robots_lineup.png" width="1280" height="720" alt="Four small robots, white with a cross, orange, yellow and dark red, in a line in a lab." loading="lazy"></a><figcaption>The four robots: medibot, constructionbot, electricianbot and securibot.</figcaption></figure>
 <figure class="inline"><a href="img/shots/robots_fabricator_list.png"><img src="img/shots/robots_fabricator_list.png" width="1280" height="720" alt="A list of four robots with their plate costs over the Robotics room." loading="lazy"></a><figcaption>The Robotics room's fabricator lists the four robots and the plates each needs.</figcaption></figure>
-</section>
-<section class="card job" id="logistics" aria-labelledby="h-logistics">
-<h2 id="h-logistics"><img class="spr jobicon" src="img/jobs/logistics.png" width="40" height="40" alt="Storekeeper icon"> Storekeeper <img class="spr crew" src="img/jobs/logistics-crew.png" width="48" height="80" alt="Storekeeper in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="logistics"><summary>
+<h2 id="h-logistics"><img class="spr jobicon" src="img/jobs/logistics.png" width="40" height="40" alt="Storekeeper icon"> Storekeeper <img class="spr crew" src="img/jobs/logistics-crew.png" width="48" height="80" alt="Storekeeper in uniform" loading="lazy"></h2></summary>
 <p>Storekeeper runs supply and cargo. They approve orders and load the delivery pad.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -362,9 +363,9 @@
 </ul>
 <figure class="inline"><a href="img/shots/cart_with_crates.png"><img src="img/shots/cart_with_crates.png" width="1280" height="720" alt="A cart loaded with crates in the stores bay." loading="lazy"></a><figcaption>A stores cart with crates.</figcaption></figure>
 <figure class="inline"><a href="img/shots/fax_machine.png"><img src="img/shots/fax_machine.png" width="1280" height="720" alt="A fax machine and a list of other offices." loading="lazy"></a><figcaption>The fax machine's list of offices.</figcaption></figure>
-</section>
-<section class="card job" id="botanist" aria-labelledby="h-botanist">
-<h2 id="h-botanist"><img class="spr jobicon" src="img/jobs/botanist.png" width="40" height="40" alt="Botanist icon"> Botanist <img class="spr crew" src="img/jobs/botanist-crew.png" width="48" height="80" alt="Botanist in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="botanist"><summary>
+<h2 id="h-botanist"><img class="spr jobicon" src="img/jobs/botanist.png" width="40" height="40" alt="Botanist icon"> Botanist <img class="spr crew" src="img/jobs/botanist-crew.png" width="48" height="80" alt="Botanist in uniform" loading="lazy"></h2></summary>
 <p>The Botanist grows the crew's food in the greenhouse. They plant, water, weed and harvest, and send the produce to the kitchen.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -415,9 +416,9 @@
 <p>What the crops go into is in the <a href="#chef-dishes">Chef's dish list</a>.</p>
 <figure class="inline"><a href="img/shots/greenhouse.png"><img src="img/shots/greenhouse.png" width="1280" height="720" alt="Planting trays with growing crops in a lit greenhouse." loading="lazy"></a><figcaption>The greenhouse beside the kitchen.</figcaption></figure>
 <figure class="inline"><a href="img/shots/tray_status.png"><img src="img/shots/tray_status.png" width="1280" height="720" alt="A planting tray with its status line on screen." loading="lazy"></a><figcaption>One tap on a tray: water, food, weeds and disease.</figcaption></figure>
-</section>
-<section class="card job" id="chef" aria-labelledby="h-chef">
-<h2 id="h-chef"><img class="spr jobicon" src="img/jobs/chef.png" width="40" height="40" alt="Chef icon"> Chef <img class="spr crew" src="img/jobs/chef-crew.png" width="48" height="80" alt="Chef in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="chef"><summary>
+<h2 id="h-chef"><img class="spr jobicon" src="img/jobs/chef.png" width="40" height="40" alt="Chef icon"> Chef <img class="spr crew" src="img/jobs/chef-crew.png" width="48" height="80" alt="Chef in uniform" loading="lazy"></h2></summary>
 <p>The Chef cooks the crew's food in the kitchen. Without a Chef the ration dispenser feeds the crew, but meagrely.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -462,9 +463,9 @@
 <tr><th scope="row">Baked potato</th><td>Stove</td><td>potatoes</td><td>28%</td><td>10 s</td></tr>
 </tbody></table></div>
 <figure class="inline"><a href="img/shots/recipe_list.png"><img src="img/shots/recipe_list.png" width="1280" height="720" alt="A list of dishes with their ingredients at the stove." loading="lazy"></a><figcaption>The Chef's list shows what is still missing.</figcaption></figure>
-</section>
-<section class="card job" id="bartender" aria-labelledby="h-bartender">
-<h2 id="h-bartender"><img class="spr jobicon" src="img/jobs/bartender.png" width="40" height="40" alt="Bartender icon"> Bartender <img class="spr crew" src="img/jobs/bartender-crew.png" width="48" height="80" alt="Bartender in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="bartender"><summary>
+<h2 id="h-bartender"><img class="spr jobicon" src="img/jobs/bartender.png" width="40" height="40" alt="Bartender icon"> Bartender <img class="spr crew" src="img/jobs/bartender-crew.png" width="48" height="80" alt="Bartender in uniform" loading="lazy"></h2></summary>
 <p>The Bartender makes the bar's drinks and serves them. Several strong ones in a few minutes make the drinker tipsy; soft ones are food and comfort.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -533,9 +534,9 @@
 <tr><th scope="row">Malt tea</th><td>Bar mixer</td><td>wheat</td><td>5%</td><td>3 s</td></tr>
 <tr><th scope="row">Beet sugar</th><td>Bar mixer</td><td>sugar beets</td><td>—</td><td>3 s</td></tr>
 </tbody></table></div>
-</section>
-<section class="card job" id="miner" aria-labelledby="h-miner">
-<h2 id="h-miner"><img class="spr jobicon" src="img/jobs/miner.png" width="40" height="40" alt="Miner icon"> Miner <img class="spr crew" src="img/jobs/miner-crew.png" width="48" height="80" alt="Miner in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="miner"><summary>
+<h2 id="h-miner"><img class="spr jobicon" src="img/jobs/miner.png" width="40" height="40" alt="Miner icon"> Miner <img class="spr crew" src="img/jobs/miner-crew.png" width="48" height="80" alt="Miner in uniform" loading="lazy"></h2></summary>
 <p>The Miner works for Stores. Mining is an expedition: on Heron they ride the mining shuttle out into space to an airless field of rock about 60 by 40 tiles, and on Millrace the Mining Sub to the seabed, and bring back ore.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: <span class="chip"><img class="spr" src="img/items/drill.png" width="24" height="24" alt="" loading="lazy"> Hand drill</span></li>
@@ -566,9 +567,9 @@
 <figure class="inline"><a href="img/shots/asteroid.png"><img src="img/shots/asteroid.png" width="1280" height="720" alt="A grey rock growing ahead among the stars, seen through the cabin's window." loading="lazy"></a><figcaption>The asteroid ahead, seen from the shuttle's windows on the way out.</figcaption></figure>
 <figure class="inline"><a href="img/shots/refinery.png"><img src="img/shots/refinery.png" width="1280" height="720" alt="A Miner at a service window in a wall, an orange refinery machine behind it and a plate lying on the counter." loading="lazy"></a><figcaption>The refinery in the Mining Dock and its ore counter: what it smelts lands in the window, and anyone in the Stores Entrance may take it.</figcaption></figure>
 <figure class="inline"><a href="img/shots/disposal_line.png"><img src="img/shots/disposal_line.png" width="1280" height="720" alt="A crew member beside a collector drum and a recycler press in a storeroom, with plates and shards on the floor beside it." loading="lazy"></a><figcaption>The waste line in the Stores Bay: the collector and the recycler, which presses scrap into plates and melts glass shards.</figcaption></figure>
-</section>
-<section class="card job" id="janitor" aria-labelledby="h-janitor">
-<h2 id="h-janitor"><img class="spr jobicon" src="img/jobs/janitor.png" width="40" height="40" alt="Caretaker icon"> Caretaker <img class="spr crew" src="img/jobs/janitor-crew.png" width="48" height="80" alt="Caretaker in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="janitor"><summary>
+<h2 id="h-janitor"><img class="spr jobicon" src="img/jobs/janitor.png" width="40" height="40" alt="Caretaker icon"> Caretaker <img class="spr crew" src="img/jobs/janitor-crew.png" width="48" height="80" alt="Caretaker in uniform" loading="lazy"></h2></summary>
 <p>The Caretaker keeps the station clean and lit. Where there is gravity spills make people slip, and dark rooms hide trouble.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -596,9 +597,9 @@
 <figure class="inline"><a href="img/shots/puddle_mop.png"><img src="img/shots/puddle_mop.png" width="1280" height="720" alt="A crew member mopping a puddle with a wet floor sign." loading="lazy"></a><figcaption>The Caretaker mops a puddle.</figcaption></figure>
 <figure class="inline"><a href="img/shots/disposal_clog.png"><img src="img/shots/disposal_clog.png" width="1280" height="720" alt="A crew member in the hub with a plunger in hand, under a pipe with a brown clog." loading="lazy"></a><figcaption>A clogged pipe hangs from the ceiling; the Caretaker's plunger clears it.</figcaption></figure>
 <figure class="inline"><a href="img/shots/lamps_on.png"><img src="img/shots/lamps_on.png" width="1280" height="720" alt="A lit hub with floor lamps and planters." loading="lazy"></a><figcaption>The hub's floor lamps: each can be switched off, or picked up and carried.</figcaption></figure>
-</section>
-<section class="card job" id="chaplain" aria-labelledby="h-chaplain">
-<h2 id="h-chaplain"><img class="spr jobicon" src="img/jobs/chaplain.png" width="40" height="40" alt="Chaplain icon"> Chaplain <img class="spr crew" src="img/jobs/chaplain-crew.png" width="48" height="80" alt="Chaplain in uniform" loading="lazy"></h2>
+</details>
+<details class="card job fold" id="chaplain"><summary>
+<h2 id="h-chaplain"><img class="spr jobicon" src="img/jobs/chaplain.png" width="40" height="40" alt="Chaplain icon"> Chaplain <img class="spr crew" src="img/jobs/chaplain-crew.png" width="48" height="80" alt="Chaplain in uniform" loading="lazy"></h2></summary>
 <p>The Chaplain looks after the crew's spirits in the Chapel. A blessing or a service leaves people Comforted, hungry and tired a little more slowly.</p>
 <h3>You start with</h3><ul class="kit">
 <li><b>In your hands</b>: nothing</li>
@@ -620,9 +621,11 @@
 </ul>
 <figure class="inline"><a href="img/shots/service_chapel_blessing.png"><img src="img/shots/service_chapel_blessing.png" width="1280" height="720" alt="A Chaplain beside a crew member in a chapel, a golden ring round them." loading="lazy"></a><figcaption>The Chaplain blesses a crew member in the Chapel: a golden ring rises.</figcaption></figure>
 <figure class="inline"><a href="img/shots/service_chapel_service.png"><img src="img/shots/service_chapel_service.png" width="1280" height="720" alt="A chapel with lit candles on the altar and a golden ring over the crew." loading="lazy"></a><figcaption>A service in the Chapel with the candles lit.</figcaption></figure>
-</section>
+</details>
 <p>The public rooms, which every ID card opens, are: Central Hub, Bar, North Transit Tube, East Transit Tube, South Transit Tube, West Transit Tube, Science Transit Tube, Watch Transit Tube, Power Transit Tube, Quarters Transit Tube, Infirmary Reception, Advocate's Chambers, Stores Entrance, Main Airlock and Docking Port, Engineering Hall, Crew Quarters, Restroom, Library, Chapel, Crew-Transfer Shuttle, Outpost.</p>
 </main>
 <footer><div class="foot"><svg class="seal" viewBox="-52 -52 104 104" width="26" height="26" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><g class="ghost" transform="translate(3.5 2.5)"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g><g class="inkmark"><circle r="44" stroke-width="6"/><circle r="30" stroke-width="2.4"/><path d="M-18 -6q4.5-9 9 0t9 0t9 0t9 0" stroke-width="4"/><circle cx="-13" cy="13" r="5.5" stroke-width="3.2"/><path d="M-7.5 13h25m-7 0v-7m7 7v-7" stroke-width="3.2"/></g></svg><span>Station Shift 0.160.0 · made from the game's own rules and art on 2026-12-19</span><span class="footlinks"><a href="world.html">The world</a> · <a href="credits.html">Credits</a> · <a href="privacy.html">Privacy</a> · <a href="support.html">Support</a></span></div></footer>
+<div class="totopwrap"><a class="totop" href="#top">↑ Top</a></div>
+<script src="site.js" defer></script>
 </body>
 </html>
