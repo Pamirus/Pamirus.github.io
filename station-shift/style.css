@@ -382,3 +382,17 @@ details.job video.jobclip { display: block; width: 100%; max-width: 640px; heigh
 footer .footlinks { margin-left: auto; }
 @media (min-width: 640px) { nav a { font-size: 15px; padding: 7px 8px; } nav { justify-content: flex-start; gap: 0 4px; } }
 @media (max-width: 430px) { nav a { font-size: 13px; padding: 7px 3px; letter-spacing: 0; } }
+
+/* D424: the Directorate's notes (a .note card on paper): unfinished lines with parts struck out in solid black bars. */
+.dnote {
+  font-style: italic;
+  margin: 10px 0 16px;
+}
+.dnote b { font-style: normal; text-transform: uppercase; letter-spacing: 0.06em; font-size: 12px; color: var(--stamp-text-ink, #a3261f); }
+.redact {
+  display: inline-block;
+  height: 0.95em;
+  background: #141311;
+  vertical-align: -0.12em;
+  margin: 0 0.12em;
+}
