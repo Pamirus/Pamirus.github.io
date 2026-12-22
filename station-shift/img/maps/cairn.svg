@@ -388,21 +388,21 @@
 <rect x="298.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="306.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PWR</text>
 <text x="325.6" y="2018.0" font-size="12" fill="#a6b3c4">Power monitor</text>
 <rect x="433.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="442.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ATM</text>
-<text x="461.4" y="2018.0" font-size="12" fill="#a6b3c4">Atmos console</text>
-<rect x="569.8" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="578.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
-<text x="597.2" y="2018.0" font-size="12" fill="#a6b3c4">Job board</text>
-<rect x="679.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="687.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
-<text x="706.6" y="2018.0" font-size="12" fill="#a6b3c4">Tactical table</text>
-<rect x="823.7" y="2009.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="830.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
-<text x="849.0" y="2018.0" font-size="12" fill="#a6b3c4">ID console</text>
-<rect x="937.5" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="946.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEN</text>
-<text x="965.0" y="2018.0" font-size="12" fill="#a6b3c4">Generator</text>
-<rect x="1047.0" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1055.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
-<text x="1074.4" y="2018.0" font-size="12" fill="#a6b3c4">Geothermal wellhead</text>
-<rect x="1222.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1230.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TNK</text>
-<text x="1249.8" y="2018.0" font-size="12" fill="#a6b3c4">Fuel tank</text>
-<rect x="1331.8" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1340.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
-<text x="1359.2" y="2018.0" font-size="12" fill="#a6b3c4">Scrap press</text>
+<text x="461.4" y="2018.0" font-size="12" fill="#a6b3c4">Climate console</text>
+<rect x="582.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="591.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
+<text x="610.4" y="2018.0" font-size="12" fill="#a6b3c4">Job board</text>
+<rect x="692.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="700.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
+<text x="719.8" y="2018.0" font-size="12" fill="#a6b3c4">Tactical table</text>
+<rect x="836.9" y="2009.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="843.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
+<text x="862.2" y="2018.0" font-size="12" fill="#a6b3c4">ID console</text>
+<rect x="950.7" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="959.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEN</text>
+<text x="978.2" y="2018.0" font-size="12" fill="#a6b3c4">Generator</text>
+<rect x="1060.1" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1068.6" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
+<text x="1087.6" y="2018.0" font-size="12" fill="#a6b3c4">Geothermal wellhead</text>
+<rect x="1235.5" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1244.0" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TNK</text>
+<text x="1263.0" y="2018.0" font-size="12" fill="#a6b3c4">Fuel tank</text>
+<rect x="1345.0" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="1353.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">PRS</text>
+<text x="1372.4" y="2018.0" font-size="12" fill="#a6b3c4">Scrap press</text>
 <rect x="26.6" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="35.0" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SRV</text>
 <text x="54.0" y="2042.0" font-size="12" fill="#a6b3c4">Hull survey board</text>
 <rect x="188.8" y="2033.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="197.2" y="2040.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">WND</text>
