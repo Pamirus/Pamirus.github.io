@@ -3,26 +3,120 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pamirus</title>
-<style>
-  body { margin: 0; background: #0b111b; color: #e6ebf2; font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-  main { max-width: 720px; margin: 0 auto; padding: 32px 16px; }
-  h1 { font-size: 28px; margin: 0 0 16px; }
-  a { color: #8cc8ff; }
-  li { margin: 8px 0; }
-  .muted { color: #9aa7b8; }
-</style>
+<title>Pamir Fesçioğlu</title>
+<meta name="description" content="C++ and Qt engineer in Istanbul: projects, CV and phone apps.">
+<meta name="theme-color" content="#0b3568">
+<link rel="canonical" href="https://pamirus.github.io/">
+<link rel="alternate" hreflang="en" href="https://pamirus.github.io/">
+<link rel="alternate" hreflang="tr" href="https://pamirus.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://pamirus.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Pamir Fesçioğlu">
+<meta property="og:description" content="C++ and Qt engineer in Istanbul: projects, CV and phone apps.">
+<meta property="og:url" content="https://pamirus.github.io/">
+<meta property="og:image" content="https://pamirus.github.io/home/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home/home.css">
 </head>
 <body>
+<a class="skip" href="#projects">Skip to the content</a>
+<header class="hero">
+<div class="view" aria-hidden="true"><div class="world sky"></div><svg class="dial turn" viewBox="-250 -250 500 500"><g fill="none" stroke="#fff" stroke-width="2.6"><path d="M-26 -37H26"/><path d="M-26 37H26"/><path d="M-52 -74H52"/><path d="M-52 74H52"/><path d="M-26 -111H26"/><path d="M-26 111H26"/><path d="M-52 -148H52"/><path d="M-52 148H52"/></g><g fill="#fff" font-size="14" font-weight="500" text-anchor="middle"><text x="-68" y="-69">10</text><text x="68" y="-69">10</text><text x="-68" y="79">10</text><text x="68" y="79">10</text><text x="-68" y="-143">20</text><text x="68" y="-143">20</text><text x="-68" y="153">20</text><text x="68" y="153">20</text></g><path fill="#fff" d="M0 -203l-10 17h20z"/></svg><svg class="dial" viewBox="-250 -250 500 500" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#fff" stroke-width="2.6" d="M-180.1 -104.0A208 208 0 0 1 180.1 -104.0M-180.1 -104.0L-200.9 -116.0M-147.1 -147.1L-157.0 -157.0M-104.0 -180.1L-116.0 -200.9M-71.1 -195.5L-75.9 -208.6M-36.1 -204.8L-38.5 -218.6M0.0 -208.0L0.0 -232.0M36.1 -204.8L38.5 -218.6M71.1 -195.5L75.9 -208.6M104.0 -180.1L116.0 -200.9M147.1 -147.1L157.0 -157.0M180.1 -104.0L200.9 -116.0"/><g stroke="#14202e" stroke-width="13"><path d="M-172 0h92l24 22M172 0H80L56 22"/></g><g stroke="#ffc21a" stroke-width="7"><path d="M-172 0h92l24 22M172 0H80L56 22"/></g><circle r="8" fill="#ffc21a" stroke="#14202e" stroke-width="3"/></svg></div>
+<nav class="top"><a href="#projects">Projects</a><a href="#cv">CV</a><a href="#apps">Apps</a><a href="tr/" hreflang="tr" lang="tr">Türkçe</a></nav>
+<div class="hello">
+<h1>Pamir Fesçioğlu</h1>
+<p>I am a software engineer in Istanbul. I write desktop software in C++ and Qt that controls devices, draws live data and talks over the network.</p>
+<p>Outside work I make <a href="#apps">phone apps</a> and <a href="#station-shift">a game</a>.</p>
+<div class="row"><a class="go main" href="#projects">C++ projects</a><a class="go" href="cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
+</div>
+</header>
+
 <main>
-<h1>Pamirus</h1>
-<p class="muted">Apps by Zeki Pamir Fesçioğlu.</p>
-<ul>
-<li><a href="netce-site/en/">Netçe</a>: a study timer that knows your exam date (<a href="netce-site/">Türkçe</a>).</li>
-<li><a href="pamir-tales/en/">Pamir Tales</a>: read and publish stories, poems and essays under a pen name (<a href="pamir-tales/">Türkçe</a>).</li>
-<li><a href="station-shift/">Station Shift</a>: a co-operative game for phones; keep a space station running through a shift.</li>
-<li><a href="post-bot/">Post Bot</a>: an Instagram post assistant for small businesses; send photos over WhatsApp, approve the draft, and it posts (in Turkish).</li>
-</ul>
+<section class="band" id="projects"><div class="in projects">
+<h2>C++ and Qt projects</h2>
+<article class="job a">
+<figure class="pic"><picture><source media="(max-width: 640px)" srcset="home/img/mini-gcs-s.webp" width="910" height="863"><img class="shot" src="home/img/mini-gcs.webp" width="1600" height="863" alt="mini-gcs during a simulated flight: mission list on the left, the route on the map, an artificial horizon and battery, link and speed readouts on the right."></picture></figure>
+<div class="say"><p class="name">mini-gcs</p><h3>A ground control station for drones</h3><p>The station shows the aircraft's attitude, battery, link and position while it flies. You draw a mission or a survey pattern on the map, upload it and watch it being flown. Flights can be recorded and replayed.</p></div>
+<div class="say"><p>The aircraft is a simulator that runs as a separate program. The two talk over UDP with a binary protocol of my own: CRC checks, sequence numbers, and commands that are sent again until they are acknowledged. The tests also run it with 30% of the packets dropped.</p><p>Networking has its own thread; the interface only receives decoded packets.</p><p class="tools">Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/mini-gcs">Code on GitHub</a></p></div>
+</article>
+<article class="job b">
+<div class="pic"><figure><img class="shot" loading="lazy" src="home/img/pixelforge.webp" srcset="home/img/pixelforge-s.webp 760w, home/img/pixelforge.webp 1400w" sizes="(max-width: 860px) 90vw, 700px" width="1400" height="788" alt="One photo of a cat in five slanted strips: the original, grayscale, negative, threshold and edges."><figcaption>One photo through pixelforge's own filters: original, grayscale, negative, threshold, edges. Photo by W.carter, CC0.</figcaption></figure><div class="gain"><p>How much faster some of the variants ran, on an Apple A18 Pro</p><dl><div style="--w:100%"><dt>Brightness in 8-bit arithmetic</dt><dd>3.6×</dd></div><div style="--w:78%"><dt>Blur on six threads</dt><dd>2.8×</dd></div><div style="--w:72%"><dt>Histogram with counters per thread</dt><dd>2.6×</dd></div><div style="--w:67%"><dt>Grayscale on planar pixels</dt><dd>2.4×</dd></div></dl><p>And one that went the other way: atomic counters made the histogram up to 16 times slower.</p></div></div>
+<div class="say"><p class="name">pixelforge</p><h3>Photo filters, rewritten and measured in twelve stages</h3><p>It starts as plain C with <code>malloc</code> and <code>free</code> and arrives at C++20 with concepts, ranges and threads. Every stage has a git tag, tests and a benchmark on the same 3840 × 2160 photo.</p><p>The <a href="https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md">write-up</a> also lists the guesses that turned out wrong.</p><p class="tools">C++20, CMake, GoogleTest, Google Benchmark, sanitizers, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/pixelforge">Code on GitHub</a></p></div>
+</article>
+<article class="job c">
+<div class="pic"><pre class="term" tabindex="0" lang="en"><b>&gt; add backup 3 high</b>
+Job backup added.
+<b>&gt; add cleanup 2 low</b>
+Job cleanup added.
+<b>&gt; start</b>
+Scheduler started with workers.
+
+<i>[Worker 1]</i> Started Job 1 (backup)
+<i>[Worker 2]</i> Started Job 2 (cleanup)
+<b>&gt; list</b>
+
+ID    NAME           PRIORITY  STATUS
+-------------------------------------------
+1     backup         HIGH      RUNNING
+2     cleanup        LOW       RUNNING</pre></div>
+<div class="say"><p class="name">mini-job-scheduler</p><h3>A job scheduler for the command line</h3><p>Jobs wait in a thread-safe priority queue. Two worker threads take them in order and run them side by side, and you can list, follow and cancel jobs meanwhile.</p><p>Inside: a mutex and a condition variable around the queue, implementations hidden with PIMPL, and one class per command.</p><p class="tools">C++14, std::thread, PIMPL, CMake</p><p class="links"><a href="https://github.com/Pamirus/mini-job-scheduler">Code on GitHub</a></p></div>
+</article>
+<article class="job d">
+<div class="pic"><div class="pair"><img loading="lazy" src="home/img/flappy-play.webp" width="401" height="631" alt="The bird flying between two green pipes."><img loading="lazy" src="home/img/flappy-over.webp" width="400" height="630" alt="The game over screen after the bird hit a pipe."></div></div>
+<div class="say"><p class="name">flappy-bird</p><h3>Flappy Bird in Qt Widgets</h3><p>A clone of the arcade game, drawn with <code>QGraphicsScene</code>. I made the textures myself.</p><p class="tools">Qt 5, Qt Widgets, C++, CMake</p><p class="links"><a href="https://github.com/Pamirus/flappy-bird">Code on GitHub</a><a href="https://youtube.com/shorts/xDpE3ET5EFU">Watch it on YouTube</a></p></div>
+</article>
+</div></section>
+
+<section class="band cv" id="cv"><div class="in">
+<div>
+<h2>CV</h2>
+<p>I studied electrical and electronics engineering and have worked in C++ and Qt since 2022. I am also doing a master's in electronics engineering at Gebze Technical University; most of my courses are on image and signal processing.</p>
+<div class="row"><a class="go main" href="cv/">Read the CV</a><a class="go" href="cv/pamir-fescioglu-cv.pdf">Download the PDF</a></div>
+</div>
+<ul class="path"><li><span>2024 – today</span><b>Engineer, C++ and Qt</b><em>Desktop software that controls and monitors field equipment</em></li><li><span>2022 – 2023</span><b>Software engineer, C++ and Qt</b><em>Enterprise VoIP desk phones, on Linux</em></li><li><span>2024 – today</span><b>MSc, electronics engineering</b><em>Gebze Technical University</em></li><li><span>2018 – 2022</span><b>BSc, electrical and electronics engineering</b><em>Zonguldak Bülent Ecevit University</em></li></ul>
+</div></section>
+
+<section id="apps">
+<div class="band apps-head"><div class="in"><h2>Apps</h2><p>I make and publish these on my own, outside work.</p></div></div>
+<article class="band station" id="station-shift">
+<div class="sea"><picture><source media="(max-width: 640px)" srcset="home/img/station-shift-s.webp" width="880" height="1000"><img loading="lazy" src="home/img/station-shift.webp" width="2000" height="1000" alt="The game's world: a drowned city's towers above the sea and a lit station under it."></picture></div>
+<div class="in">
+<div><h3 lang="en">Station Shift</h3><p>A crew game for phones. You and your friends keep a station running for one 25-minute shift, in orbit or under the sea. The hull wears thin, the wiring fails, and nothing gets fixed unless somebody goes and fixes it.</p><p>It is an early prototype, played on iPhones through TestFlight.</p><a class="go" href="station-shift/">Visit Station Shift</a></div>
+<video class="film" muted loop playsinline preload="none" width="1280" height="576" poster="station-shift/img/video/poster.jpg" aria-label="Station Shift gameplay: a crew member works in the station's botanics room, with the buttons for the next tasks at the right."><source src="station-shift/img/video/gameplay.mp4" type="video/mp4"></video>
+</div></article>
+<div class="two">
+<article class="app netce">
+<div><h3 lang="tr">Netçe</h3><p>A study timer that knows your exam date. The hours you studied, your streak and the days left end up on one card that you can share.</p><div class="row"><a class="go fill" href="https://apps.apple.com/app/id6834457137">App Store</a><a class="go" href="netce-site/en/">About the app</a></div></div>
+<div class="phones"><picture><source media="(prefers-color-scheme: dark)" srcset="home/img/netce-dark.webp"><img class="phone" loading="lazy" src="home/img/netce-light.webp" width="560" height="1217" alt="Netçe's first screen: days left to the exam, today's study time and the last seven days (in Turkish)."></picture><img class="phone" loading="lazy" src="home/img/netce-card.webp" width="560" height="1217" alt="The day's card in Netçe: three hours of study, a five-day streak and the days left (in Turkish)."></div>
+</article>
+<article class="app tales">
+<div><h3 lang="en">Pamir Tales</h3><p>Stories, poems and essays written under pen names. A human editor reads every one before it is published.</p><div class="row"><a class="go fill" href="https://apps.apple.com/app/id6842891669">App Store</a><a class="go" href="pamir-tales/en/">About the app</a></div></div>
+<div class="phones"><img class="phone" loading="lazy" src="home/img/pamir-tales.webp" width="560" height="1217" alt="Pamir Tales: the list of new stories and poems (in Turkish)."><img class="phone" loading="lazy" src="home/img/pamir-tales-read.webp" width="560" height="1217" alt="A poem open for reading in Pamir Tales (in Turkish)."></div>
+</article>
+</div>
+</section>
 </main>
+
+<footer class="band ground"><div class="in">
+<p>Pamir Fesçioğlu, Istanbul. This site sets no cookies and has no trackers.</p>
+<p class="links"><a href="https://github.com/Pamirus">GitHub</a><a href="https://www.linkedin.com/in/zekipamir">LinkedIn</a><a href="https://github.com/Pamirus/Pamirus.github.io">Source of this site</a></p>
+</div></footer>
+<script>
+{
+  // The horizon leans a little towards the pointer.
+  const view = document.querySelector('.view');
+  if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)
+    addEventListener('pointermove', e => view.style.setProperty('--bank', (e.clientX / innerWidth * 18 - 17).toFixed(1) + 'deg'), { passive: true });
+  // The game's video plays only while it is on screen, and never for people who prefer less motion.
+  const film = document.querySelector('video.film');
+  if (film && matchMedia('(prefers-reduced-motion:no-preference)').matches)
+    new IntersectionObserver(([it]) => it.isIntersecting ? film.play().catch(() => {}) : film.pause(), { threshold: .4 }).observe(film);
+}
+</script>
 </body>
 </html>

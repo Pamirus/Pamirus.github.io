@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pamir Fesçioğlu</title>
+<meta name="description" content="İstanbul'da C++ ve Qt mühendisi: projeler, CV ve telefon uygulamaları.">
+<meta name="theme-color" content="#0b3568">
+<link rel="canonical" href="https://pamirus.github.io/tr/">
+<link rel="alternate" hreflang="en" href="https://pamirus.github.io/">
+<link rel="alternate" hreflang="tr" href="https://pamirus.github.io/tr/">
+<link rel="alternate" hreflang="x-default" href="https://pamirus.github.io/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Pamir Fesçioğlu">
+<meta property="og:description" content="İstanbul'da C++ ve Qt mühendisi: projeler, CV ve telefon uygulamaları.">
+<meta property="og:url" content="https://pamirus.github.io/tr/">
+<meta property="og:image" content="https://pamirus.github.io/home/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../home/home.css">
+</head>
+<body>
+<a class="skip" href="#projects">İçeriğe geç</a>
+<header class="hero">
+<div class="view" aria-hidden="true"><div class="world sky"></div><svg class="dial turn" viewBox="-250 -250 500 500"><g fill="none" stroke="#fff" stroke-width="2.6"><path d="M-26 -37H26"/><path d="M-26 37H26"/><path d="M-52 -74H52"/><path d="M-52 74H52"/><path d="M-26 -111H26"/><path d="M-26 111H26"/><path d="M-52 -148H52"/><path d="M-52 148H52"/></g><g fill="#fff" font-size="14" font-weight="500" text-anchor="middle"><text x="-68" y="-69">10</text><text x="68" y="-69">10</text><text x="-68" y="79">10</text><text x="68" y="79">10</text><text x="-68" y="-143">20</text><text x="68" y="-143">20</text><text x="-68" y="153">20</text><text x="68" y="153">20</text></g><path fill="#fff" d="M0 -203l-10 17h20z"/></svg><svg class="dial" viewBox="-250 -250 500 500" fill="none" stroke-linecap="round" stroke-linejoin="round"><path stroke="#fff" stroke-width="2.6" d="M-180.1 -104.0A208 208 0 0 1 180.1 -104.0M-180.1 -104.0L-200.9 -116.0M-147.1 -147.1L-157.0 -157.0M-104.0 -180.1L-116.0 -200.9M-71.1 -195.5L-75.9 -208.6M-36.1 -204.8L-38.5 -218.6M0.0 -208.0L0.0 -232.0M36.1 -204.8L38.5 -218.6M71.1 -195.5L75.9 -208.6M104.0 -180.1L116.0 -200.9M147.1 -147.1L157.0 -157.0M180.1 -104.0L200.9 -116.0"/><g stroke="#14202e" stroke-width="13"><path d="M-172 0h92l24 22M172 0H80L56 22"/></g><g stroke="#ffc21a" stroke-width="7"><path d="M-172 0h92l24 22M172 0H80L56 22"/></g><circle r="8" fill="#ffc21a" stroke="#14202e" stroke-width="3"/></svg></div>
+<nav class="top"><a href="#projects">Projeler</a><a href="#cv">CV</a><a href="#apps">Uygulamalar</a><a href="../" hreflang="en" lang="en">English</a></nav>
+<div class="hello">
+<h1>Pamir Fesçioğlu</h1>
+<p>İstanbul'da yaşayan bir yazılım mühendisiyim. C++ ve Qt ile cihazları kontrol eden, canlı veriyi ekrana çizen, ağ üzerinden haberleşen masaüstü yazılımları geliştiriyorum.</p>
+<p>İş dışında <a href="#apps">telefon uygulamaları</a> ve <a href="#station-shift">bir oyun</a> yapıyorum.</p>
+<div class="row"><a class="go main" href="#projects">C++ projeleri</a><a class="go" href="../cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
+</div>
+</header>
+
+<main>
+<section class="band" id="projects"><div class="in projects">
+<h2>C++ ve Qt projeleri</h2>
+<article class="job a">
+<figure class="pic"><picture><source media="(max-width: 640px)" srcset="../home/img/mini-gcs-s.webp" width="910" height="863"><img class="shot" src="../home/img/mini-gcs.webp" width="1600" height="863" alt="mini-gcs, simülasyon uçuşu sırasında: solda görev listesi, ortada haritadaki rota, sağda yapay ufuk ile batarya, bağlantı ve hız göstergeleri."></picture></figure>
+<div class="say"><p class="name">mini-gcs</p><h3>İHA'lar için yer kontrol istasyonu</h3><p>İstasyon, uçuş sırasında aracın yönelimini, bataryasını, bağlantısını ve konumunu gösterir. Haritada bir görev ya da tarama rotası çizilir, araca yüklenir, uçuş canlı izlenir. Uçuşlar kaydedilip yeniden oynatılabilir.</p></div>
+<div class="say"><p>Araç, ayrı bir program olarak çalışan bir simülatör. İkisi UDP üzerinden kendi yazdığım ikili bir protokolle haberleşiyor: CRC denetimi, sıra numaraları ve onay gelene kadar yeniden gönderilen komutlar. Testler bunu paketlerin %30'u düşerken de çalıştırıyor.</p><p>Ağ kendi thread'inde çalışıyor; arayüz yalnız çözülmüş paketleri alıyor.</p><p class="tools">Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/mini-gcs">Kod GitHub'da</a></p></div>
+</article>
+<article class="job b">
+<div class="pic"><figure><img class="shot" loading="lazy" src="../home/img/pixelforge.webp" srcset="../home/img/pixelforge-s.webp 760w, ../home/img/pixelforge.webp 1400w" sizes="(max-width: 860px) 90vw, 700px" width="1400" height="788" alt="Bir kedi fotoğrafı beş eğik şerit hâlinde: özgün hâli, gri tonlama, negatif, eşikleme ve kenarlar."><figcaption>Tek fotoğraf, pixelforge'un kendi filtreleriyle: özgün hâli, gri tonlama, negatif, eşikleme, kenarlar. Fotoğraf: W.carter, CC0.</figcaption></figure><div class="gain"><p>Denenen sürümlerden bazıları kaç kat hızlandı (Apple A18 Pro)</p><dl><div style="--w:100%"><dt>8 bit aritmetikle parlaklık</dt><dd>3,6 kat</dd></div><div style="--w:78%"><dt>Altı thread ile bulanıklaştırma</dt><dd>2,8 kat</dd></div><div style="--w:72%"><dt>Thread başına sayaçla histogram</dt><dd>2,6 kat</dd></div><div style="--w:67%"><dt>Düzlemsel pikselle gri tonlama</dt><dd>2,4 kat</dd></div></dl><p>Tersi de var: atomik sayaçlar histogramı 16 kata kadar yavaşlattı.</p></div></div>
+<div class="say"><p class="name">pixelforge</p><h3>On iki aşamada yeniden yazılıp ölçülen fotoğraf filtreleri</h3><p><code>malloc</code> ve <code>free</code> kullanan düz C ile başlıyor; concept, range ve thread kullanan C++20'ye varıyor. Her aşamanın bir git etiketi, testleri ve aynı 3840 × 2160 fotoğraf üzerinde bir ölçümü var.</p><p><a href="https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md">Sonuç yazısında</a> yanlış çıkan tahminlerim de duruyor.</p><p class="tools">C++20, CMake, GoogleTest, Google Benchmark, sanitizers, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/pixelforge">Kod GitHub'da</a></p></div>
+</article>
+<article class="job c">
+<div class="pic"><pre class="term" tabindex="0" lang="en"><b>&gt; add backup 3 high</b>
+Job backup added.
+<b>&gt; add cleanup 2 low</b>
+Job cleanup added.
+<b>&gt; start</b>
+Scheduler started with workers.
+
+<i>[Worker 1]</i> Started Job 1 (backup)
+<i>[Worker 2]</i> Started Job 2 (cleanup)
+<b>&gt; list</b>
+
+ID    NAME           PRIORITY  STATUS
+-------------------------------------------
+1     backup         HIGH      RUNNING
+2     cleanup        LOW       RUNNING</pre></div>
+<div class="say"><p class="name">mini-job-scheduler</p><h3>Komut satırı için iş zamanlayıcı</h3><p>İşler, thread güvenli bir öncelik kuyruğunda bekler. İki işçi thread bunları sırayla alıp yan yana çalıştırır; bu sırada işler listelenebilir, izlenebilir, iptal edilebilir.</p><p>İçinde: kuyruğun çevresinde mutex ve condition variable, PIMPL ile gizlenen gerçeklemeler ve her komut için ayrı bir sınıf.</p><p class="tools">C++14, std::thread, PIMPL, CMake</p><p class="links"><a href="https://github.com/Pamirus/mini-job-scheduler">Kod GitHub'da</a></p></div>
+</article>
+<article class="job d">
+<div class="pic"><div class="pair"><img loading="lazy" src="../home/img/flappy-play.webp" width="401" height="631" alt="Kuş iki yeşil borunun arasında uçuyor."><img loading="lazy" src="../home/img/flappy-over.webp" width="400" height="630" alt="Kuş boruya çarptıktan sonra oyun bitti ekranı."></div></div>
+<div class="say"><p class="name">flappy-bird</p><h3>Qt Widgets ile Flappy Bird</h3><p>Klasik oyunun <code>QGraphicsScene</code> ile çizilen bir kopyası. Görsellerini kendim yaptım.</p><p class="tools">Qt 5, Qt Widgets, C++, CMake</p><p class="links"><a href="https://github.com/Pamirus/flappy-bird">Kod GitHub'da</a><a href="https://youtube.com/shorts/xDpE3ET5EFU">YouTube'da izle</a></p></div>
+</article>
+</div></section>
+
+<section class="band cv" id="cv"><div class="in">
+<div>
+<h2>CV</h2>
+<p>Elektrik-elektronik mühendisliği okudum, 2022'den beri C++ ve Qt ile çalışıyorum. Bir yandan Gebze Teknik Üniversitesi'nde elektronik mühendisliği yüksek lisansı yapıyorum; derslerimin çoğu görüntü ve sinyal işleme üzerine.</p>
+<div class="row"><a class="go main" href="../cv/">CV'yi oku (İngilizce)</a><a class="go" href="../cv/pamir-fescioglu-cv.pdf">PDF'i indir</a></div>
+</div>
+<ul class="path"><li><span>2024 – bugün</span><b>Mühendis, C++ ve Qt</b><em>Saha cihazlarını kontrol eden ve izleyen masaüstü yazılımları</em></li><li><span>2022 – 2023</span><b>Yazılım mühendisi, C++ ve Qt</b><em>Linux üzerinde kurumsal VoIP masa telefonları</em></li><li><span>2024 – bugün</span><b>Yüksek lisans, elektronik mühendisliği</b><em>Gebze Teknik Üniversitesi</em></li><li><span>2018 – 2022</span><b>Lisans, elektrik-elektronik mühendisliği</b><em>Zonguldak Bülent Ecevit Üniversitesi</em></li></ul>
+</div></section>
+
+<section id="apps">
+<div class="band apps-head"><div class="in"><h2>Uygulamalar</h2><p>Bunları iş dışında, tek başıma yapıp yayımlıyorum.</p></div></div>
+<article class="band station" id="station-shift">
+<div class="sea"><picture><source media="(max-width: 640px)" srcset="../home/img/station-shift-s.webp" width="880" height="1000"><img loading="lazy" src="../home/img/station-shift.webp" width="2000" height="1000" alt="Oyunun dünyası: suların üstünde kalan bir şehrin kuleleri, denizin altında ışıkları yanan bir istasyon."></picture></div>
+<div class="in">
+<div><h3 lang="en">Station Shift</h3><p>Telefonlar için bir mürettebat oyunu. Arkadaşlarınla bir istasyonu 25 dakikalık bir vardiya boyunca ayakta tutuyorsun; istasyon yörüngede ya da denizin altında. Gövde incelir, kablolar bozulur ve biri gidip düzeltmedikçe hiçbir şey düzelmez.</p><p>Erken bir prototip; iPhone'larda TestFlight ile oynanıyor.</p><a class="go" href="../station-shift/tr/">Station Shift'in sitesi</a></div>
+<video class="film" muted loop playsinline preload="none" width="1280" height="576" poster="../station-shift/img/video/poster.jpg" aria-label="Station Shift'ten oynanış: istasyonun botanik odasında çalışan bir mürettebat üyesi, sağda sıradaki işlerin düğmeleri."><source src="../station-shift/img/video/gameplay.mp4" type="video/mp4"></video>
+</div></article>
+<div class="two">
+<article class="app netce">
+<div><h3 lang="tr">Netçe</h3><p>Sınav tarihini bilen çalışma sayacı. Çalıştığın süre, serin ve sınava kalan gün, paylaşabileceğin tek bir kartta toplanır.</p><div class="row"><a class="go fill" href="https://apps.apple.com/tr/app/id6834457137">App Store</a><a class="go" href="../netce-site/">Uygulamayı tanı</a></div></div>
+<div class="phones"><picture><source media="(prefers-color-scheme: dark)" srcset="../home/img/netce-dark.webp"><img class="phone" loading="lazy" src="../home/img/netce-light.webp" width="560" height="1217" alt="Netçe'nin ilk ekranı: sınava kalan gün, bugünkü çalışma süresi ve son yedi gün."></picture><img class="phone" loading="lazy" src="../home/img/netce-card.webp" width="560" height="1217" alt="Netçe'de günün kartı: üç saat çalışma, beş günlük seri ve sınava kalan gün."></div>
+</article>
+<article class="app tales">
+<div><h3 lang="en">Pamir Tales</h3><p>Mahlasla yazılan hikâyeler, şiirler ve denemeler. Her birini yayımlanmadan önce bir editör okur.</p><div class="row"><a class="go fill" href="https://apps.apple.com/tr/app/id6842891669">App Store</a><a class="go" href="../pamir-tales/">Uygulamayı tanı</a></div></div>
+<div class="phones"><img class="phone" loading="lazy" src="../home/img/pamir-tales.webp" width="560" height="1217" alt="Pamir Tales: yeni hikâyelerin ve şiirlerin listesi."><img class="phone" loading="lazy" src="../home/img/pamir-tales-read.webp" width="560" height="1217" alt="Pamir Tales'te okumak için açılmış bir şiir."></div>
+</article>
+</div>
+</section>
+</main>
+
+<footer class="band ground"><div class="in">
+<p>Pamir Fesçioğlu, İstanbul. Bu sitede çerez ve izleyici yok.</p>
+<p class="links"><a href="https://github.com/Pamirus">GitHub</a><a href="https://www.linkedin.com/in/zekipamir">LinkedIn</a><a href="https://github.com/Pamirus/Pamirus.github.io">Bu sitenin kaynağı</a></p>
+</div></footer>
+<script>
+{
+  // The horizon leans a little towards the pointer.
+  const view = document.querySelector('.view');
+  if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)
+    addEventListener('pointermove', e => view.style.setProperty('--bank', (e.clientX / innerWidth * 18 - 17).toFixed(1) + 'deg'), { passive: true });
+  // The game's video plays only while it is on screen, and never for people who prefer less motion.
+  const film = document.querySelector('video.film');
+  if (film && matchMedia('(prefers-reduced-motion:no-preference)').matches)
+    new IntersectionObserver(([it]) => it.isIntersecting ? film.play().catch(() => {}) : film.pause(), { threshold: .4 }).observe(film);
+}
+</script>
+</body>
+</html>
