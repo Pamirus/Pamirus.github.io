@@ -33,7 +33,7 @@ TEXT = {
                   "started": "Started",
                   "intro": "<b>I build screens like this one.</b> It controls a device and draws its data live. Move a slider and the motor follows.",
                   "hint": "The motor is simulated, and this copy runs in your browser. The Qt lines show how such a screen is wired."},
-        "also": "Outside work I make <a href=\"#phone\">phone apps</a> and <a href=\"#station-shift\">a game</a>.",
+        "also": "Outside work I make <a href=\"#mobile\">phone apps</a> and <a href=\"#station-shift\">a game</a>.",
         "see": "C++ projects",
         "projects": "C++ and Qt projects",
         "code": "Code on GitHub",
@@ -103,7 +103,7 @@ TEXT = {
         "about": "About the app",
         "pt_open": "Open Pamir Tales",
         "nc_href": "netce-site/en/",
-        "pt_href": "pamir-tales/en/",
+        "pt_href": "pamir-tales/",
         # Both apps are sold in Turkey only: without /tr/ the link is a 404 abroad.
         "store_url": "https://apps.apple.com/tr/app/id",
         "foot": "Pamir Fesçioğlu, Istanbul. This site sets no cookies and has no trackers.",
@@ -124,7 +124,7 @@ TEXT = {
                   "started": "Başlatıldı",
                   "intro": "<b>Bu tür ekranlar yazıyorum.</b> Ekran bir cihazı yönetir, verisini canlı çizer. Kaydırıcıyı oynat, motor ona uysun.",
                   "hint": "Motor sanal, bu örnek de tarayıcında çalışıyor. Qt satırları böyle bir ekranın nasıl bağlandığını gösteriyor."},
-        "also": "İş dışında <a href=\"#phone\">telefon uygulamaları</a> ve <a href=\"#station-shift\">bir oyun</a> yapıyorum.",
+        "also": "İş dışında <a href=\"#mobile\">telefon uygulamaları</a> ve <a href=\"#station-shift\">bir oyun</a> yapıyorum.",
         "see": "C++ projeleri",
         "projects": "C++ ve Qt projeleri",
         "code": "Kod GitHub'da",
@@ -415,7 +415,7 @@ def page(lang):
 <div><h3 lang="en">Station Shift</h3><p>{t["ss_1"]}</p><p>{t["ss_2"]}</p><a class="go" href="{t["ss_href"]}">{t["ss_go"]}</a></div>
 <video class="film" muted loop playsinline preload="none" width="1280" height="576" poster="{up}station-shift/img/video/poster.jpg" aria-label="{t["ss_alt"]}"><source src="{up}station-shift/img/video/gameplay.mp4" type="video/mp4"></video>
 </div></article>
-<div class="two">
+<div class="two" id="mobile">
 <article class="app netce">
 <div><h3 lang="tr">Netçe</h3><p>{t["nc_1"]}</p><div class="row"><a class="go fill" href="{t["store_url"]}6834457137">{t["store"]}</a><a class="go" href="{t["nc_href"]}">{t["about"]}</a></div></div>
 <div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="{img}netce-dark.webp"><img class="phone" loading="lazy" src="{img}netce-light.webp" width="560" height="1217" alt="{t["nc_alt"]}"></picture><img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
