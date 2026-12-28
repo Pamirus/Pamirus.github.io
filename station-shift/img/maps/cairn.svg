@@ -62,7 +62,7 @@
 <text x="1210.0" y="115.2" font-size="15.0" stroke-width="4.5">Robotics</text>
 <text x="210.0" y="315.2" font-size="15.0" stroke-width="4.5">Chapel</text>
 <text font-size="15.0" stroke-width="4.5"><title>Crew Quarters</title><tspan x="350.0" y="317.0">Crew</tspan><tspan x="350.0" y="333.5">Quarters</tspan></text>
-<text x="590.0" y="395.2" font-size="15.0" stroke-width="4.5">Commons Hub</text>
+<text x="540.0" y="395.2" font-size="15.0" stroke-width="4.5">Commons Hub</text>
 <text x="820.0" y="335.2" font-size="15.0" stroke-width="4.5">Watch Office</text>
 <text x="1030.0" y="315.2" font-size="15.0" stroke-width="4.5">Holding</text>
 <text font-size="13.2" stroke-width="4.0"><title>Advocate's Chambers</title><tspan x="1220.0" y="317.4">Advocate's</tspan><tspan x="1220.0" y="331.9">Chambers</tspan></text>
@@ -142,15 +142,15 @@
 <g class="sign"><title>&lt;- Windlock</title><rect x="460" y="265" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="490" y="272" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">← Windlock</text></g>
 <g class="sign"><title>Plane -&gt;</title><rect x="560" y="265" width="20" height="10" rx="1" fill="#0f7a58" stroke="#0b111b" stroke-width=".6"/><text x="570" y="272" font-size="7" font-weight="700" text-anchor="middle" fill="#ffffff" textLength="17" lengthAdjust="spacingAndGlyphs">Plane →</text></g>
 <g class="sign"><title>Washroom v</title><rect x="360" y="265" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="390" y="272" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">Washroom ↓</text></g>
-<g class="sign"><title>Mess-Bar v</title><rect x="680" y="365" width="60" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="710" y="372" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="57" lengthAdjust="spacingAndGlyphs">Mess-Bar ↓</text></g>
+<g class="sign"><title>Mess-Bar v</title><rect x="620" y="365" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="640" y="372" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Mess-Bar ↓</text></g>
+<g class="sign"><title>One station. One voice.</title><rect x="680" y="365" width="80" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="720" y="372" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="77" lengthAdjust="spacingAndGlyphs">One station. One voice.</text></g>
 <g class="sign"><title>Report doubt as you report a crack.</title><rect x="980" y="265" width="100" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="1030" y="272" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="97" lengthAdjust="spacingAndGlyphs">Report doubt as you report a crack.</text></g>
+<g class="sign"><title>Every ration is written down.</title><rect x="400" y="525" width="60" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="430" y="532" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="57" lengthAdjust="spacingAndGlyphs">Every ration is written down.</text></g>
 <g class="sign"><title>Be grateful for the air you are given.</title><rect x="40" y="745" width="100" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="90" y="752" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="97" lengthAdjust="spacingAndGlyphs">Be grateful for the air you are given.</text></g>
 <g class="sign"><title>A crew that watches is never lost.</title><rect x="160" y="925" width="100" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="210" y="932" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="97" lengthAdjust="spacingAndGlyphs">A crew that watches is never lost.</text></g>
 <g class="sign"><title>Rest is earned. Rest is noted.</title><rect x="280" y="265" width="60" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="310" y="272" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="57" lengthAdjust="spacingAndGlyphs">Rest is earned. Rest is noted.</text></g>
 <g class="sign"><title>Gratitude is the first duty.</title><rect x="180" y="265" width="40" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="200" y="272" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="37" lengthAdjust="spacingAndGlyphs">Gratitude is the first duty.</text></g>
 <g class="sign"><title>The Directorate remembers.</title><rect x="1200" y="505" width="60" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="1230" y="512" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="57" lengthAdjust="spacingAndGlyphs">The Directorate remembers.</text></g>
-<g class="sign"><title>Every ration is written down.</title><rect x="500" y="505" width="40" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="520" y="512" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="37" lengthAdjust="spacingAndGlyphs">Every ration is written down.</text></g>
-<g class="sign"><title>Repair today. Breathe tomorrow.</title><rect x="180" y="45" width="40" height="10" rx="1" fill="#5e1616" stroke="#0b111b" stroke-width=".6"/><text x="200" y="52" font-size="7" font-weight="700" text-anchor="middle" fill="#ddd6c1" textLength="37" lengthAdjust="spacingAndGlyphs">Repair today. Breathe tomorrow.</text></g>
 <rect x="1127" y="147" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="487" y="647" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="1127" y="767" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
@@ -231,7 +231,7 @@
 <rect x="601.5" y="905.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="610.0" y="912.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TRF</text>
 <rect x="641.5" y="865.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="872.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">SWG</text>
 <rect x="641.5" y="845.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="852.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CRN</text>
-<rect x="581.5" y="365.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="590.0" y="372.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
+<rect x="641.5" y="385.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="650.0" y="392.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">RAT</text>
 <rect x="561.5" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="570.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
 <rect x="601.5" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="610.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
 <rect x="681.5" y="765.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="690.0" y="772.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">CTL</text>
@@ -397,7 +397,7 @@
 <rect x="582.9" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="591.4" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">JOB</text>
 <text x="610.4" y="2018.0" font-size="12" fill="#a6b3c4">Job board</text>
 <rect x="692.3" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="700.8" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">TAC</text>
-<text x="719.8" y="2018.0" font-size="12" fill="#a6b3c4">Bridge console</text>
+<text x="719.8" y="2018.0" font-size="12" fill="#a6b3c4">Tactical table</text>
 <rect x="836.9" y="2009.0" width="12.6" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="843.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">ID</text>
 <text x="862.2" y="2018.0" font-size="12" fill="#a6b3c4">ID console</text>
 <rect x="950.7" y="2009.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="959.2" y="2016.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEN</text>
