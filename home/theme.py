@@ -8,7 +8,7 @@ TO = {"en": ("Dark theme", "Light theme"), "tr": ("Koyu tema", "Açık tema")}
 
 
 # The browser's own bar takes the colour behind the menu (--hero-a and --band in home.css); theme.js changes it with the theme.
-BAR = {"home": ("#ffd249", "#06142e"), "cv": ("#1a5ae0", "#0f46ad")}
+BAR = {"home": ("#ffe3d3", "#06142e"), "cv": ("#1a5ae0", "#0f46ad")}
 
 
 def theme_script(up, page="home"):
