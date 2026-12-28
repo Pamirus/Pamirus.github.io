@@ -142,8 +142,9 @@
         panel.classList.add('shown'); put(input, true); await wait(1050);
         const from = +input.value, began = performance.now(), widget = input.closest('.w');
         widget.classList.add('on');
-        for (let part = 0; part < 1 && free();) {
+        for (let part = 0; part < 1;) {
           await new Promise(requestAnimationFrame);
+          if (!free()) break;
           part = Math.min(1, (performance.now() - began) / 900);
           const next = Math.round((from + (goal - from) * (part < .5 ? 2 * part * part : 1 - 2 * (1 - part) ** 2)) / input.step) * input.step;
           if (next !== +input.value) { input.value = next; changed(input.id); }
