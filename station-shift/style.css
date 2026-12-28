@@ -61,7 +61,7 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; scroll-padding-top: 96px; }
-body { position: relative; }
+body { position: relative; min-height: 100vh; min-height: 100dvh; }
 body {
   margin: 0;
   color: var(--text);
@@ -274,7 +274,10 @@ p.mood { color: var(--muted); max-width: 46em; }
 details.roomtable { margin: 12px 0; }
 details summary { cursor: pointer; padding: 6px 0; font-weight: 600; }
 
+/* On a page shorter than the screen the footer goes down to the screen's edge (sticky, one screen from the top, held inside the body). */
 footer {
+  position: sticky;
+  top: 100vh;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
@@ -302,7 +305,7 @@ footer .seal { opacity: 0.9; }
   .cards a.card, ul.jobstrip a, ul.toc a, nav a { transition: border-color 0.15s, color 0.15s; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
-@media print { header { position: static; } .secbtn, .totopwrap { display: none; } }
+@media print { header, footer { position: static; } body { min-height: 0; } .secbtn, .totopwrap { display: none; } }
 
 /* D401: the bar stays on top while the page scrolls (slim on a phone), the Sections button sits in it, a Top button floats bottom right
    after one screen (CSS only: a box laid from two screens down to the end of the page holds a sticky link, clipped, so it shows only
