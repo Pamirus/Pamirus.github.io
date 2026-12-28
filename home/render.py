@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://pamirus.github.io/"
 GITHUB = "https://github.com/Pamirus"
 LINKEDIN = "https://www.linkedin.com/in/zekipamir"
-TALES_WEB = False  # True once pamir-tales/web/ is published
+TALES_WEB = True
 
 TEXT = {
     "en": {
@@ -323,7 +323,8 @@ def page(lang):
     rows = "".join(f"<li><span>{when}</span><b>{what}</b><em>{where}</em></li>" for when, what, where in t["cv_rows"])
 
     store = f'href="{t["store_url"]}6842891669">{t["store"]}</a>'
-    tales = f'<a class="go fill" href="{up}pamir-tales/web/">{t["web"]}</a><a class="go" {store}' if TALES_WEB else f'<a class="go fill" {store}'
+    web = up + "pamir-tales/web/" + ("?lang=en" if lang == "en" else "")
+    tales = f'<a class="go fill" href="{web}">{t["web"]}</a><a class="go" {store}' if TALES_WEB else f'<a class="go fill" {store}'
 
     projects = [
         job("a", "mini-gcs", t["gcs_title"], (f'<p>{t["gcs_1"]}</p>', f'<p>{t["gcs_2"]}</p><p>{t["gcs_3"]}</p>'),
