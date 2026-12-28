@@ -7,10 +7,15 @@ HOME = Path(__file__).resolve().parent
 TO = {"en": ("Dark theme", "Light theme"), "tr": ("Koyu tema", "Açık tema")}
 
 
-def theme_script(up):
+# The browser's own bar takes the colour behind the menu (--hero-a and --band in home.css); theme.js changes it with the theme.
+BAR = {"home": ("#ffd249", "#06142e"), "cv": ("#1a5ae0", "#0f46ad")}
+
+
+def theme_script(up, page="home"):
     """For <head>: theme.js picks the colours before anything is drawn. Without scripts the system's stay."""
     version = hashlib.sha1((HOME / "theme.js").read_bytes()).hexdigest()[:8]
-    return (f'<script src="{up}home/theme.js?v={version}"></script>\n'
+    light, dark = BAR[page]
+    return (f'<meta name="theme-color" content="{light}" data-light="{light}" data-dark="{dark}">\n<script src="{up}home/theme.js?v={version}"></script>\n'
             "<noscript><style>.theme { display: none !important; }</style></noscript>")
 
 

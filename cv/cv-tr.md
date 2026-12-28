@@ -60,7 +60,7 @@ Konsolda çalışan iş zamanlayıcı: thread güvenli öncelik kuyruğu, işçi
 
 ### [flappy-bird](https://github.com/Pamirus/flappy-bird) | Qt 5 Widgets
 
-QGraphicsScene ile 2D oyun: zamanlayıcıyla yürüyen animasyon ve çarpışma algılama.
+QPainter ile çizilen 2D oyun: zamanlayıcıyla yürüyen animasyon ve çarpışma algılama.
 
 ## Yetkinlikler
 

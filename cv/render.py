@@ -201,7 +201,6 @@ def page(lang):
 <title>{title}</title>
 <meta name="description" content="{description}">
 <meta name="author" content="{html.escape(html.unescape(re.sub("<[^>]+>", "", name)))}">
-<meta name="theme-color" content="#124f98">
 <link rel="canonical" href="{SITE}{p["path"]}">
 <link rel="alternate" hreflang="en" href="{SITE}cv/">
 <link rel="alternate" hreflang="tr" href="{SITE}tr/cv/">
@@ -213,7 +212,7 @@ def page(lang):
 <link rel="icon" href="{up}favicon.ico?v=3" sizes="32x32">
 <link rel="icon" href="{up}favicon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{up}apple-touch-icon.png?v=3">
-{theme_script(up)}
+{theme_script(up, "cv")}
 <link rel="stylesheet" href="{up}home/home.css?v={version("home/home.css")}">
 <link rel="stylesheet" href="{up}cv/cv.css?v={version("cv/cv.css")}">
 </head>

@@ -60,7 +60,7 @@ Console job scheduler: thread-safe priority queue, worker threads, PIMPL and the
 
 ### [flappy-bird](https://github.com/Pamirus/flappy-bird) | Qt 5 Widgets
 
-2D game with QGraphicsScene: timer-driven animation and collision detection.
+2D game drawn with QPainter: timer-driven animation and collision detection.
 
 ## Skills
 

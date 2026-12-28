@@ -46,6 +46,9 @@
 
   // ── The chart ─────────────────────────────────────────────────────────
   const pen = plot.getContext('2d');
+  let ink;                                               // The chart's colours: home.css has them, light and dark.
+  const mix = () => { const css = getComputedStyle(document.documentElement), of = name => css.getPropertyValue(`--plot-${name}`).trim(); ink = { grid: of('grid'), words: of('ink'), line: of('line') }; };
+  mix();
   function draw() {
     const w = plot.clientWidth, h = plot.clientHeight, sharp = Math.min(2, devicePixelRatio || 1);
     if (!w) return;
@@ -54,17 +57,17 @@
     const x = at => right + (at - clock - owed) * (right - left) / SPAN, y = rpm => bottom - rpm * (bottom - top) / TOP;
     pen.setTransform(sharp, 0, 0, sharp, 0, 0);
     pen.clearRect(0, 0, w, h);
-    pen.lineWidth = 1; pen.strokeStyle = 'rgb(255 255 255 / .13)'; pen.fillStyle = 'rgb(255 255 255 / .7)';
+    pen.lineWidth = 1; pen.strokeStyle = ink.grid; pen.fillStyle = ink.words;
     pen.font = '500 12.5px Barlow, sans-serif'; pen.textAlign = 'right'; pen.textBaseline = 'middle';
     pen.beginPath();
     for (let rpm = 0; rpm <= 3000; rpm += 1000) { pen.moveTo(left, Math.round(y(rpm)) + .5); pen.lineTo(right, Math.round(y(rpm)) + .5); pen.fillText(count.format(rpm), left - 8, y(rpm)); }
     for (let at = Math.ceil((clock - SPAN) / 2) * 2; at <= clock; at += 2) if (x(at) > left) { pen.moveTo(x(at), top); pen.lineTo(x(at), bottom); }
     pen.stroke();
     const line = key => { pen.beginPath(); for (const point of trace) if (x(point.at) >= left) pen.lineTo(x(point.at), y(point[key])); };
-    line('wanted'); pen.setLineDash([5, 5]); pen.lineWidth = 1.8; pen.strokeStyle = 'rgb(255 255 255 / .85)'; pen.stroke(); pen.setLineDash([]);
-    line('seen'); pen.lineJoin = 'round'; pen.lineWidth = 3; pen.strokeStyle = '#ffc21a'; pen.stroke();
+    line('wanted'); pen.setLineDash([5, 5]); pen.lineWidth = 1.8; pen.strokeStyle = ink.words; pen.stroke(); pen.setLineDash([]);
+    line('seen'); pen.lineJoin = 'round'; pen.lineWidth = 3; pen.strokeStyle = ink.line; pen.stroke();
     const last = trace[trace.length - 1];
-    pen.beginPath(); pen.arc(right, y(last.seen), 5, 0, 7); pen.fillStyle = '#ffc21a'; pen.fill();
+    pen.beginPath(); pen.arc(right, y(last.seen), 5, 0, 7); pen.fillStyle = ink.line; pen.fill();
     el('rpm').textContent = count.format(Math.round(last.seen / 10) * 10);
   }
 
@@ -122,6 +125,9 @@
     last = now; draw(); frame = motor.on || steady < 1 ? requestAnimationFrame(tick) : 0;
   };
   new ResizeObserver(draw).observe(plot);
+  const recolour = () => { mix(); draw(); };
+  new MutationObserver(recolour).observe(document.documentElement, { attributeFilter: ['data-theme'] });
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change', recolour);
 
   // Someone at the controls: the pointer keeps away until they have been gone for a while.
   let inside = false, touched = -1e9;

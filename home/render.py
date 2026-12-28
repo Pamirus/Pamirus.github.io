@@ -44,7 +44,12 @@ TEXT = {
         "gcs_2": "The aircraft is a simulator that runs as a separate program. The two talk over UDP with a binary "
                  "protocol of my own: CRC checks, sequence numbers, and commands that are sent again until they are "
                  "acknowledged. The tests also run it with 30% of the packets dropped.",
-        "gcs_3": "Networking has its own thread; the interface only receives decoded packets.",
+        "gcs_why": [("Why Qt", "The UDP socket, the timers, the network thread and the screen all come from one library. "
+                     "Decoded packets cross from the network thread to the interface as queued signals, so the code "
+                     "needs no locks of its own."),
+                    ("What I made faster", "A packet only marks the data as changed. The telemetry on the screen is refreshed "
+                     "at most 30 times a second, however fast packets arrive. The map has two layers: the terrain "
+                     "is drawn again only when the view moves.")],
         "gcs_alt": "mini-gcs during a simulated flight: mission list on the left, the route on the map, an artificial "
                    "horizon and battery, link and speed readouts on the right.",
         "px_title": "Photo filters, rewritten and measured in twelve stages",
@@ -53,6 +58,9 @@ TEXT = {
                 "3840 × 2160 photo.",
         "px_2": "The <a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">write-up</a> also "
                 "lists the guesses that turned out wrong.",
+        "px_why": [("Why brightness got faster", "The first version widened every byte to 32 bits, so one instruction handled 4 "
+                    "values. In 8-bit arithmetic it handles 16. I had blamed the memory; the measurement and the assembly "
+                    "showed otherwise.")],
         "px_gain": "How much faster some of the variants ran, on an Apple A18 Pro",
         "px_rows": [("Brightness in 8-bit arithmetic", "3.6×", 3.6), ("Blur on six threads", "2.8×", 2.8),
                     ("Histogram with counters per thread", "2.6×", 2.6), ("Grayscale on planar pixels", "2.4×", 2.4)],
@@ -63,10 +71,12 @@ TEXT = {
         "js_title": "A job scheduler for the command line",
         "js_1": "Jobs wait in a thread-safe priority queue. Two worker threads take them in order and run them side by "
                 "side, and you can list, follow and cancel jobs meanwhile.",
-        "js_2": "Inside: a mutex and a condition variable around the queue, implementations hidden with PIMPL, and one "
-                "class per command.",
+        "js_why": [("How it waits", "Workers with nothing to do sleep on a condition variable instead of asking the queue "
+                    "again and again. The queue is not locked while a job runs, so jobs can be added and cancelled meanwhile.")],
         "fb_title": "Flappy Bird in Qt Widgets",
-        "fb_1": "A clone of the arcade game, drawn with <code>QGraphicsScene</code>. I made the textures myself.",
+        "fb_1": "A clone of the arcade game, with textures I made myself.",
+        "fb_why": [("Why Qt Widgets", "A game this small needs no engine. <code>QPainter</code> draws the scene, a "
+                    "<code>QTimer</code> moves it on every 16 ms, and signals carry the score and the end of the game to the window.")],
         "fb_video": "Watch it on YouTube",
         "fb_alt": ("The bird flying between two green pipes.", "The game over screen after the bird hit a pipe."),
         "cv": "CV",
@@ -135,7 +145,11 @@ TEXT = {
         "gcs_2": "Araç, ayrı bir program olarak çalışan bir simülatör. İkisi UDP üzerinden kendi yazdığım ikili bir "
                  "protokolle haberleşiyor: CRC denetimi, sıra numaraları ve onay gelene kadar yeniden gönderilen "
                  "komutlar. Testler bunu paketlerin %30'u düşerken de çalıştırıyor.",
-        "gcs_3": "Ağ kendi thread'inde çalışıyor; arayüz yalnız çözülmüş paketleri alıyor.",
+        "gcs_why": [("Neden Qt?", "UDP soketi, zamanlayıcılar, ağ thread'i ve ekran tek kütüphaneden geliyor. Çözülen paketler "
+                     "ağ thread'inden arayüze kuyruklu sinyalle geçiyor; bu yüzden kendi kodumda tek bir kilit yok."),
+                    ("Neyi hızlandırdım?", "Gelen paket yalnız verinin değiştiğini işaretliyor. Ekrandaki telemetri, paketler ne "
+                     "kadar hızlı gelirse gelsin saniyede en çok 30 kez yenileniyor. Harita iki katman: zemin yalnız "
+                     "görünüm değişince yeniden çiziliyor.")],
         "gcs_alt": "mini-gcs, simülasyon uçuşu sırasında: solda görev listesi, ortada haritadaki rota, sağda yapay ufuk ile "
                    "batarya, bağlantı ve hız göstergeleri.",
         "px_title": "On iki aşamada yeniden yazılıp ölçülen fotoğraf filtreleri",
@@ -144,6 +158,8 @@ TEXT = {
                 "üzerinde bir ölçümü var.",
         "px_2": "<a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">Sonuç yazısında</a> yanlış "
                 "çıkan tahminlerim de duruyor.",
+        "px_why": [("Parlaklık neden hızlandı?", "İlk sürüm her baytı 32 bite genişletiyordu, bir komut 4 değer işliyordu. 8 bit "
+                    "aritmetikte 16 değer işliyor. Ben suçu bellekte aramıştım; ölçüm ve assembly çıktısı öyle olmadığını gösterdi.")],
         "px_gain": "Denenen sürümlerden bazıları kaç kat hızlandı (Apple A18 Pro)",
         "px_rows": [("8 bit aritmetikle parlaklık", "3,6 kat", 3.6), ("Altı thread ile bulanıklaştırma", "2,8 kat", 2.8),
                     ("Thread başına sayaçla histogram", "2,6 kat", 2.6), ("Düzlemsel pikselle gri tonlama", "2,4 kat", 2.4)],
@@ -154,10 +170,12 @@ TEXT = {
         "js_title": "Komut satırı için iş zamanlayıcı",
         "js_1": "İşler, thread güvenli bir öncelik kuyruğunda bekler. İki işçi thread bunları sırayla alıp yan yana "
                 "çalıştırır; bu sırada işler listelenebilir, izlenebilir, iptal edilebilir.",
-        "js_2": "İçinde: kuyruğun çevresinde mutex ve condition variable, PIMPL ile gizlenen gerçeklemeler ve her komut "
-                "için ayrı bir sınıf.",
+        "js_why": [("Nasıl bekliyor?", "İşi olmayan thread, kuyruğu sürekli yoklamak yerine condition variable üzerinde uyuyor. "
+                    "Kuyruk iş çalışırken kilitli kalmıyor; o sırada yeni iş eklenebiliyor, bekleyen iptal edilebiliyor.")],
         "fb_title": "Qt Widgets ile Flappy Bird",
-        "fb_1": "Klasik oyunun <code>QGraphicsScene</code> ile çizilen bir kopyası. Görsellerini kendim yaptım.",
+        "fb_1": "Klasik oyunun bir kopyası. Görsellerini kendim yaptım.",
+        "fb_why": [("Neden Qt Widgets?", "Bu kadar küçük bir oyun için oyun motoru gerekmiyor. Sahneyi <code>QPainter</code> çiziyor, "
+                    "<code>QTimer</code> 16 ms'de bir ilerletiyor; skor ve oyunun bitişi pencereye sinyalle gidiyor.")],
         "fb_video": "YouTube'da izle",
         "fb_alt": ("Kuş iki yeşil borunun arasında uçuyor.", "Kuş boruya çarptıktan sonra oyun bitti ekranı."),
         "cv": "CV",
@@ -289,7 +307,6 @@ def head(lang, t, path, up):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t["title"]}</title>
 <meta name="description" content="{t["description"]}">
-<meta name="theme-color" content="#0b2850">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{SITE}">
 <link rel="alternate" hreflang="tr" href="{SITE}tr/">
@@ -307,6 +324,17 @@ def head(lang, t, path, up):
 <link rel="preload" href="{up}home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}home/home.css?v={version("home.css")}">
 </head>"""
+
+
+def why(notes):
+    """Short notes on the choices behind a project."""
+    return '<dl class="why">' + "".join(f"<div><dt>{q}</dt><dd>{a}</dd></div>" for q, a in notes) + "</dl>"
+
+
+def phone(img, up, alt):
+    """A phone's screen that follows the theme."""
+    return (f'<picture><source data-dark media="(prefers-color-scheme: dark)" srcset="{img}{up}-dark.webp">'
+            f'<img class="phone" loading="lazy" src="{img}{up}-light.webp" width="560" height="1217" alt="{alt}"></picture>')
 
 
 def job(kind, name, title, body, tools, links, picture):
@@ -355,22 +383,22 @@ def page(lang):
     tales = f'<a class="go fill" href="{t["pt_href"]}">{t["pt_open"]}</a><a class="go" {store}'
 
     projects = [
-        job("a", "mini-gcs", t["gcs_title"], (f'<p>{t["gcs_1"]}</p>', f'<p>{t["gcs_2"]}</p><p>{t["gcs_3"]}</p>'),
+        job("a", "mini-gcs", t["gcs_title"], (f'<p>{t["gcs_1"]}</p>', f'<p>{t["gcs_2"]}</p>{why(t["gcs_why"])}'),
             "Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions", [(GITHUB + "/mini-gcs", t["code"])],
             f'<picture><source media="(max-width: 640px)" srcset="{img}mini-gcs-s.webp" width="910" height="863">'
             f'<img class="shot" src="{img}mini-gcs.webp" width="1600" height="863" alt="{t["gcs_alt"]}"></picture>'),
         job("b", "pixelforge", t["px_title"],
             (f'<p>{t["px_1"]}</p><p>{t["px_2"]}</p>',
-             ""),
+             why(t["px_why"])),
             "C++20, CMake, GoogleTest, Google Benchmark, sanitizers, GitHub Actions", [(GITHUB + "/pixelforge", t["code"])],
             f'<figure><img class="shot" loading="lazy" src="{img}pixelforge.webp" srcset="{img}pixelforge-s.webp 760w, {img}pixelforge.webp 1400w" '
             f'sizes="(max-width: 860px) 90vw, 700px" width="1400" height="788" alt="{t["px_alt"]}">'
             f'<figcaption>{t["px_cap"]}</figcaption></figure>'
             f'<div class="gain"><p>{t["px_gain"]}</p><dl>{gains}</dl><p>{t["px_but"]}</p></div>'),
-        job("c", "mini-job-scheduler", t["js_title"], (f'<p>{t["js_1"]}</p>', f'<p>{t["js_2"]}</p>'),
+        job("c", "mini-job-scheduler", t["js_title"], (f'<p>{t["js_1"]}</p>', why(t["js_why"])),
             "C++14, std::thread, PIMPL, CMake", [(GITHUB + "/mini-job-scheduler", t["code"])],
             f'<pre class="term" tabindex="0" lang="en">{TERMINAL}</pre>'),
-        job("d", "flappy-bird", t["fb_title"], (f'<p>{t["fb_1"]}</p>', ""),
+        job("d", "flappy-bird", t["fb_title"], (f'<p>{t["fb_1"]}</p>', why(t["fb_why"])),
             "Qt 5, Qt Widgets, C++, CMake", [(GITHUB + "/flappy-bird", t["code"]), ("https://youtube.com/shorts/xDpE3ET5EFU", t["fb_video"])],
             f'<div class="pair"><img loading="lazy" src="{img}flappy-play.webp" width="401" height="631" alt="{t["fb_alt"][0]}">'
             f'<img loading="lazy" src="{img}flappy-over.webp" width="400" height="630" alt="{t["fb_alt"][1]}"></div>'),
@@ -418,11 +446,11 @@ def page(lang):
 <div class="two" id="mobile">
 <article class="app netce">
 <div><h3 lang="tr">Netçe</h3><p>{t["nc_1"]}</p><div class="row"><a class="go fill" href="{t["store_url"]}6834457137">{t["store"]}</a><a class="go" href="{t["nc_href"]}">{t["about"]}</a></div></div>
-<div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="{img}netce-dark.webp"><img class="phone" loading="lazy" src="{img}netce-light.webp" width="560" height="1217" alt="{t["nc_alt"]}"></picture><img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
+<div class="phones">{phone(img, "netce", t["nc_alt"])}<img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
 </article>
 <article class="app tales">
 <div><h3 lang="en">Pamir Tales</h3><p>{t["pt_1"]}</p><div class="row">{tales}</div></div>
-<div class="phones"><img class="phone" loading="lazy" src="{img}pamir-tales.webp" width="560" height="1217" alt="{t["pt_alt"]}"><img class="phone" loading="lazy" src="{img}pamir-tales-read.webp" width="560" height="1217" alt="{t["pt_alt2"]}"></div>
+<div class="phones">{phone(img, "pamir-tales", t["pt_alt"])}{phone(img, "pamir-tales-read", t["pt_alt2"])}</div>
 </article>
 </div>
 </section>

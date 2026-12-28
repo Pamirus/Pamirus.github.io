@@ -1,5 +1,5 @@
 /* The CV, in both languages: on the screen, and on A4 when it is printed to PDF. */
-.top-bar { background: var(--sky); color: #fff; padding: 0 var(--gutter) clamp(32px, 4vw, 52px); }
+.top-bar { background: var(--band); color: #fff; padding: 0 var(--gutter) clamp(32px, 4vw, 52px); }
 .top-bar .in, .sheet { max-width: 900px; margin-inline: auto; }
 .top-bar .top { justify-content: space-between; }
 .top-bar .top { flex-wrap: nowrap; }
@@ -13,7 +13,7 @@
 .sheet { padding: clamp(32px, 4vw, 56px) 0 clamp(48px, 7vw, 96px); }
 .wrap { padding-inline: var(--gutter); }
 .sheet section + section { margin-top: 40px; }
-.sheet h2 { font-size: 27px; padding-bottom: 9px; border-bottom: 2px solid var(--rule, var(--sky)); }
+.sheet h2 { font-size: 27px; padding-bottom: 9px; border-bottom: 2px solid var(--rule); }
 .sheet h3 { font-size: 20px; line-height: 1.25; letter-spacing: 0; }
 .sheet p { margin-top: 12px; }
 .post { margin-top: 20px; }
@@ -38,7 +38,7 @@
 @page { size: A4; margin: 13mm 15mm 12mm; }
 @media print {
   /* Always light on paper, whatever is chosen on the screen. */
-  :root:not(#x) { color-scheme: light; --paper: #fff; --ink: #14202e; --soft: #44525f; --line: #c9d3dc; --link: #0f4a94; --sky: #124f98; --rule: #124f98; }
+  :root:not(#x) { color-scheme: light; --paper: #fff; --ink: #14202e; --soft: #44525f; --line: #c9d3dc; --link: #0f4a94; --rule: #124f98; }
   body { font-size: 9.7pt; line-height: 1.36; }
   a { text-decoration: none; }
   .top, .skip, .screen { display: none !important; }

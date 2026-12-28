@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pamir Fesçioğlu</title>
 <meta name="description" content="İstanbul'da C++ ve Qt mühendisi: projeler, CV ve telefon uygulamaları.">
-<meta name="theme-color" content="#0b2850">
 <link rel="canonical" href="https://pamirus.github.io/tr/">
 <link rel="alternate" hreflang="en" href="https://pamirus.github.io/">
 <link rel="alternate" hreflang="tr" href="https://pamirus.github.io/tr/">
@@ -21,10 +20,11 @@
 <link rel="icon" href="../favicon.ico?v=3" sizes="32x32">
 <link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
-<script src="../home/theme.js?v=15263e4c"></script>
+<meta name="theme-color" content="#ffd249" data-light="#ffd249" data-dark="#06142e">
+<script src="../home/theme.js?v=4777ca7c"></script>
 <noscript><style>.theme { display: none !important; }</style></noscript>
 <link rel="preload" href="../home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home/home.css?v=2390e9d7">
+<link rel="stylesheet" href="../home/home.css?v=f0cafb93">
 </head>
 <body>
 <a class="skip" href="#cpp">İçeriğe geç</a>
@@ -50,11 +50,11 @@ connect(<i>motor</i>, &amp;<b>Motor::measured</b>,
 <article class="job a">
 <figure class="pic"><picture><source media="(max-width: 640px)" srcset="../home/img/mini-gcs-s.webp" width="910" height="863"><img class="shot" src="../home/img/mini-gcs.webp" width="1600" height="863" alt="mini-gcs, simülasyon uçuşu sırasında: solda görev listesi, ortada haritadaki rota, sağda yapay ufuk ile batarya, bağlantı ve hız göstergeleri."></picture></figure>
 <div class="say"><p class="name">mini-gcs</p><h3>İHA'lar için yer kontrol istasyonu</h3><p>İstasyon, uçuş sırasında aracın yönelimini, bataryasını, bağlantısını ve konumunu gösterir. Haritada bir görev ya da tarama rotası çizilir, araca yüklenir, uçuş canlı izlenir. Uçuşlar kaydedilip yeniden oynatılabilir.</p></div>
-<div class="say"><p>Araç, ayrı bir program olarak çalışan bir simülatör. İkisi UDP üzerinden kendi yazdığım ikili bir protokolle haberleşiyor: CRC denetimi, sıra numaraları ve onay gelene kadar yeniden gönderilen komutlar. Testler bunu paketlerin %30'u düşerken de çalıştırıyor.</p><p>Ağ kendi thread'inde çalışıyor; arayüz yalnız çözülmüş paketleri alıyor.</p><p class="tools">Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/mini-gcs">Kod GitHub'da</a></p></div>
+<div class="say"><p>Araç, ayrı bir program olarak çalışan bir simülatör. İkisi UDP üzerinden kendi yazdığım ikili bir protokolle haberleşiyor: CRC denetimi, sıra numaraları ve onay gelene kadar yeniden gönderilen komutlar. Testler bunu paketlerin %30'u düşerken de çalıştırıyor.</p><dl class="why"><div><dt>Neden Qt?</dt><dd>UDP soketi, zamanlayıcılar, ağ thread'i ve ekran tek kütüphaneden geliyor. Çözülen paketler ağ thread'inden arayüze kuyruklu sinyalle geçiyor; bu yüzden kendi kodumda tek bir kilit yok.</dd></div><div><dt>Neyi hızlandırdım?</dt><dd>Gelen paket yalnız verinin değiştiğini işaretliyor. Ekrandaki telemetri, paketler ne kadar hızlı gelirse gelsin saniyede en çok 30 kez yenileniyor. Harita iki katman: zemin yalnız görünüm değişince yeniden çiziliyor.</dd></div></dl><p class="tools">Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/mini-gcs">Kod GitHub'da</a></p></div>
 </article>
 <article class="job b">
 <div class="pic"><figure><img class="shot" loading="lazy" src="../home/img/pixelforge.webp" srcset="../home/img/pixelforge-s.webp 760w, ../home/img/pixelforge.webp 1400w" sizes="(max-width: 860px) 90vw, 700px" width="1400" height="788" alt="Bir kedi fotoğrafı beş eğik şerit hâlinde: özgün hâli, gri tonlama, negatif, eşikleme ve kenarlar."><figcaption>Tek fotoğraf, pixelforge'un kendi filtreleriyle: özgün hâli, gri tonlama, negatif, eşikleme, kenarlar. Fotoğraf: W.carter, CC0.</figcaption></figure><div class="gain"><p>Denenen sürümlerden bazıları kaç kat hızlandı (Apple A18 Pro)</p><dl><div style="--w:100%"><dt>8 bit aritmetikle parlaklık</dt><dd>3,6 kat</dd></div><div style="--w:78%"><dt>Altı thread ile bulanıklaştırma</dt><dd>2,8 kat</dd></div><div style="--w:72%"><dt>Thread başına sayaçla histogram</dt><dd>2,6 kat</dd></div><div style="--w:67%"><dt>Düzlemsel pikselle gri tonlama</dt><dd>2,4 kat</dd></div></dl><p>Tersi de var: atomik sayaçlar histogramı 16 kata kadar yavaşlattı.</p></div></div>
-<div class="say"><p class="name">pixelforge</p><h3>On iki aşamada yeniden yazılıp ölçülen fotoğraf filtreleri</h3><p><code>malloc</code> ve <code>free</code> kullanan düz C ile başlıyor; concept, range ve thread kullanan C++20'ye varıyor. Her aşamanın bir git etiketi, testleri ve aynı 3840 × 2160 fotoğraf üzerinde bir ölçümü var.</p><p><a href="https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md">Sonuç yazısında</a> yanlış çıkan tahminlerim de duruyor.</p><p class="tools">C++20, CMake, GoogleTest, Google Benchmark, sanitizers, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/pixelforge">Kod GitHub'da</a></p></div>
+<div class="say"><p class="name">pixelforge</p><h3>On iki aşamada yeniden yazılıp ölçülen fotoğraf filtreleri</h3><p><code>malloc</code> ve <code>free</code> kullanan düz C ile başlıyor; concept, range ve thread kullanan C++20'ye varıyor. Her aşamanın bir git etiketi, testleri ve aynı 3840 × 2160 fotoğraf üzerinde bir ölçümü var.</p><p><a href="https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md">Sonuç yazısında</a> yanlış çıkan tahminlerim de duruyor.</p><dl class="why"><div><dt>Parlaklık neden hızlandı?</dt><dd>İlk sürüm her baytı 32 bite genişletiyordu, bir komut 4 değer işliyordu. 8 bit aritmetikte 16 değer işliyor. Ben suçu bellekte aramıştım; ölçüm ve assembly çıktısı öyle olmadığını gösterdi.</dd></div></dl><p class="tools">C++20, CMake, GoogleTest, Google Benchmark, sanitizers, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/pixelforge">Kod GitHub'da</a></p></div>
 </article>
 <article class="job c">
 <div class="pic"><pre class="term" tabindex="0" lang="en"><b>&gt; add backup 3 high</b>
@@ -72,11 +72,11 @@ ID    NAME           PRIORITY  STATUS
 -------------------------------------------
 1     backup         HIGH      RUNNING
 2     cleanup        LOW       RUNNING</pre></div>
-<div class="say"><p class="name">mini-job-scheduler</p><h3>Komut satırı için iş zamanlayıcı</h3><p>İşler, thread güvenli bir öncelik kuyruğunda bekler. İki işçi thread bunları sırayla alıp yan yana çalıştırır; bu sırada işler listelenebilir, izlenebilir, iptal edilebilir.</p><p>İçinde: kuyruğun çevresinde mutex ve condition variable, PIMPL ile gizlenen gerçeklemeler ve her komut için ayrı bir sınıf.</p><p class="tools">C++14, std::thread, PIMPL, CMake</p><p class="links"><a href="https://github.com/Pamirus/mini-job-scheduler">Kod GitHub'da</a></p></div>
+<div class="say"><p class="name">mini-job-scheduler</p><h3>Komut satırı için iş zamanlayıcı</h3><p>İşler, thread güvenli bir öncelik kuyruğunda bekler. İki işçi thread bunları sırayla alıp yan yana çalıştırır; bu sırada işler listelenebilir, izlenebilir, iptal edilebilir.</p><dl class="why"><div><dt>Nasıl bekliyor?</dt><dd>İşi olmayan thread, kuyruğu sürekli yoklamak yerine condition variable üzerinde uyuyor. Kuyruk iş çalışırken kilitli kalmıyor; o sırada yeni iş eklenebiliyor, bekleyen iptal edilebiliyor.</dd></div></dl><p class="tools">C++14, std::thread, PIMPL, CMake</p><p class="links"><a href="https://github.com/Pamirus/mini-job-scheduler">Kod GitHub'da</a></p></div>
 </article>
 <article class="job d">
 <div class="pic"><div class="pair"><img loading="lazy" src="../home/img/flappy-play.webp" width="401" height="631" alt="Kuş iki yeşil borunun arasında uçuyor."><img loading="lazy" src="../home/img/flappy-over.webp" width="400" height="630" alt="Kuş boruya çarptıktan sonra oyun bitti ekranı."></div></div>
-<div class="say"><p class="name">flappy-bird</p><h3>Qt Widgets ile Flappy Bird</h3><p>Klasik oyunun <code>QGraphicsScene</code> ile çizilen bir kopyası. Görsellerini kendim yaptım.</p><p class="tools">Qt 5, Qt Widgets, C++, CMake</p><p class="links"><a href="https://github.com/Pamirus/flappy-bird">Kod GitHub'da</a><a href="https://youtube.com/shorts/xDpE3ET5EFU">YouTube'da izle</a></p></div>
+<div class="say"><p class="name">flappy-bird</p><h3>Qt Widgets ile Flappy Bird</h3><p>Klasik oyunun bir kopyası. Görsellerini kendim yaptım.</p><dl class="why"><div><dt>Neden Qt Widgets?</dt><dd>Bu kadar küçük bir oyun için oyun motoru gerekmiyor. Sahneyi <code>QPainter</code> çiziyor, <code>QTimer</code> 16 ms'de bir ilerletiyor; skor ve oyunun bitişi pencereye sinyalle gidiyor.</dd></div></dl><p class="tools">Qt 5, Qt Widgets, C++, CMake</p><p class="links"><a href="https://github.com/Pamirus/flappy-bird">Kod GitHub'da</a><a href="https://youtube.com/shorts/xDpE3ET5EFU">YouTube'da izle</a></p></div>
 </article>
 </div></section>
 
@@ -104,7 +104,7 @@ ID    NAME           PRIORITY  STATUS
 </article>
 <article class="app tales">
 <div><h3 lang="en">Pamir Tales</h3><p>Mahlasla yazılan hikâyeler, şiirler ve denemeler. Her birini yayımlanmadan önce bir editör okur.</p><div class="row"><a class="go fill" href="../pamir-tales/">Pamir Tales'i aç</a><a class="go" href="https://apps.apple.com/tr/app/id6842891669">App Store</a></div></div>
-<div class="phones"><img class="phone" loading="lazy" src="../home/img/pamir-tales.webp" width="560" height="1217" alt="Pamir Tales: yeni hikâyelerin ve şiirlerin listesi."><img class="phone" loading="lazy" src="../home/img/pamir-tales-read.webp" width="560" height="1217" alt="Pamir Tales'te okumak için açılmış bir şiir."></div>
+<div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../home/img/pamir-tales-dark.webp"><img class="phone" loading="lazy" src="../home/img/pamir-tales-light.webp" width="560" height="1217" alt="Pamir Tales: yeni hikâyelerin ve şiirlerin listesi."></picture><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../home/img/pamir-tales-read-dark.webp"><img class="phone" loading="lazy" src="../home/img/pamir-tales-read-light.webp" width="560" height="1217" alt="Pamir Tales'te okumak için açılmış bir şiir."></picture></div>
 </article>
 </div>
 </section>
@@ -114,7 +114,7 @@ ID    NAME           PRIORITY  STATUS
 <p>Pamir Fesçioğlu, İstanbul. Bu sitede çerez ve izleyici yok.</p>
 <p class="links"><a href="https://github.com/Pamirus">GitHub</a><a href="https://www.linkedin.com/in/zekipamir">LinkedIn</a><a href="https://github.com/Pamirus/Pamirus.github.io">Bu sitenin kaynağı</a></p>
 </div></footer>
-<script src="../home/panel.js?v=5d610cde"></script>
+<script src="../home/panel.js?v=43cd4c47"></script>
 <script>
 {
   // The menu scrolls without leaving the section in the address: opening the page again starts at the top.
