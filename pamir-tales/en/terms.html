@@ -22,7 +22,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css?v=f86ec4ac">
+<link rel="stylesheet" href="../style.css?v=f077617b">
+<noscript><style>.site-header .theme { display: none; }</style></noscript>
 </head>
 <body class="doc-page" id="tanitim">
 <a class="skip" href="#main">Skip to content</a>
@@ -34,8 +35,9 @@
 <a href="../web/kitaplik/?lang=en">Library</a>
 </nav>
 <div class="end">
-<a class="language" href="../terms.html" hreflang="tr" lang="tr" data-lang="tr"><span class="long">Türkçe</span><span class="short">TR</span></a>
 <a class="search" href="../web/ara/?lang=en" aria-label="Search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zm5-2 5 5"/></svg></a>
+<a class="language" href="../terms.html" hreflang="tr" lang="tr" data-lang="tr"><span class="long">Türkçe</span><span class="short">TR</span></a>
+<button type="button" class="theme"><span class="in-light"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M20.500 14.500A8.500 8.500 0 0 1 9.500 3.500a8.500 8.500 0 1 0 11 11z"/></svg><span class="unseen">Dark theme</span></span><span class="in-dark"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16.500a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM12 2v2M12 20v2M2 12h2M20 12h2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg><span class="unseen">Light theme</span></span></button>
 <a class="sign-in" href="../web/giris/?lang=en">Sign in</a>
 <a class="account" href="../web/hesap/?lang=en">Account</a>
 </div>
@@ -133,32 +135,20 @@
 <a href="../panel/">Editor panel</a>
 <a href="./" data-intro>About the app</a>
 </nav>
-<div class="prefs">
-<div role="group" aria-label="Language">
-<a class="chip" href="../terms.html" hreflang="tr" lang="tr" data-lang="tr">Türkçe</a>
-<span class="chip" aria-current="true">English</span>
-</div>
-<div role="group" aria-label="Theme" class="themes" hidden>
-<button type="button" class="chip" data-choice="system" aria-pressed="false">System</button>
-<button type="button" class="chip" data-choice="light" aria-pressed="false">Light</button>
-<button type="button" class="chip" data-choice="dark" aria-pressed="false">Dark</button>
-</div>
-</div>
 <p>Pamir Tales · Zeki Pamir Fesçioğlu, individual developer<br>
 <a href="mailto:pamirtales@gmail.com">pamirtales@gmail.com</a>
 <a href="https://pamirus.github.io/">pamirus.github.io</a></p>
 </div></footer>
 <script>
 {
-  const root = document.documentElement, chips = document.querySelectorAll('[data-choice]');
+  const root = document.documentElement, system = matchMedia('(prefers-color-scheme: dark)');
   const keep = (key, value) => { try { localStorage.setItem(key, value); } catch { /* Applied to this page only. */ } };
-  const show = () => chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.choice === (root.dataset.theme ?? 'system')));
-  chips.forEach(c => c.addEventListener('click', () => {
-    if (c.dataset.choice === 'system') delete root.dataset.theme; else root.dataset.theme = c.dataset.choice;
-    keep('pamir.theme', c.dataset.choice); show();
-  }));
-  show(); addEventListener('pageshow', show);
-  document.querySelector('.themes').hidden = false;
+  document.querySelector('.theme').addEventListener('click', () => {
+    const has = system.matches ? 'dark' : 'light', next = (root.dataset.theme ?? has) === 'dark' ? 'light' : 'dark';
+    // What the system has anyway is not kept as a choice.
+    if (next === has) delete root.dataset.theme; else root.dataset.theme = next;
+    keep('pamir.theme', next === has ? 'system' : next);
+  });
   // To the introduction, also for someone signed in, whom its plain address would take to the feed.
   document.querySelectorAll('[data-intro]').forEach(a => a.addEventListener('click', () => { if ('signedIn' in root.dataset) a.hash = 'tanitim'; }));
   document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => keep('pamir.lang', a.dataset.lang)));

@@ -3,6 +3,8 @@
 
 :root {
   color-scheme: light;
+  --in-light: inline-flex;
+  --in-dark: none;
   --c-page: 244 241 234;
   --c-surface: 251 249 244;
   --c-raised: 255 255 255;
@@ -24,6 +26,8 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme='light']) {
     color-scheme: dark;
+    --in-light: none;
+    --in-dark: inline-flex;
     --c-page: 26 25 23;
     --c-surface: 35 34 32;
     --c-raised: 44 42 39;
@@ -45,6 +49,8 @@
 
 :root[data-theme='dark'] {
   color-scheme: dark;
+  --in-light: none;
+  --in-dark: inline-flex;
   --c-page: 26 25 23;
   --c-surface: 35 34 32;
   --c-raised: 44 42 39;
@@ -111,7 +117,7 @@ h1, h2, h3, dt, summary, .brand, .lead { font-family: var(--serif); }
 h1, h2, h3 { text-wrap: balance; }
 
 a { color: var(--link); text-underline-offset: 0.15em; }
-a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+a:focus-visible, summary:focus-visible, button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 
 .tap { display: inline-flex; align-items: center; min-height: 44px; }
 
@@ -140,8 +146,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
 /* Header, as in the web version */
 
 .site-header { background: var(--surface); border-bottom: 1px solid var(--border); font-size: 1rem; line-height: 1.5; }
-.site-header .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; min-height: 64px; }
-.site-header a {
+.site-header .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; min-height: 64px; }
+.site-header a, .site-header .theme {
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -151,7 +157,13 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
   text-decoration: none;
   border-radius: 8px;
 }
-.site-header a:hover { color: var(--text); }
+.site-header .theme { padding: 0; border: 0; background: none; cursor: pointer; }
+.site-header .theme > span { align-items: center; }
+/* One half of the button, by the colours in use (web.css). */
+.theme .in-light { display: var(--in-light); }
+.theme .in-dark { display: var(--in-dark); }
+.unseen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.site-header a:hover, .site-header .theme:hover { color: var(--text); }
 .site-header a.brand {
   color: var(--text);
   font-size: 1.25rem;
@@ -159,8 +171,8 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
   letter-spacing: 0.05em;
   white-space: nowrap;
 }
-.site-header nav { display: none; gap: 4px; margin-left: 16px; }
-.site-header nav a, .site-header .account, .site-header .language { padding: 0 12px; }
+.site-header nav { display: none; gap: 4px; }
+.site-header nav a, .site-header .account { padding: 0 12px; }
 .site-header .end { display: flex; align-items: center; gap: 4px; margin-left: auto; }
 .site-header .search { display: none; }
 .site-header .long { display: none; }
@@ -176,19 +188,30 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
 [data-signed-in] .site-header .sign-in { display: none; }
 [data-signed-in] .site-header .account { display: inline-flex; }
 
-@media (max-width: 359px) {
-  .site-header .bar { column-gap: 8px; }
-  .site-header .sign-in { padding: 0 10px; }
+@media (max-width: 379px) {
+  .site-header a.brand { font-size: 1.125rem; letter-spacing: 0.02em; }
+  .site-header .end { gap: 0; }
+  .site-header .sign-in { padding: 0 9px; font-size: 0.9375rem; }
+}
+@media (max-width: 339px) {
+  .site-header a.brand { font-size: 1.0625rem; letter-spacing: 0; }
+  .site-header .bar { column-gap: 4px; }
 }
 @media (min-width: 480px) {
-  .site-header .long { display: inline; }
-  .site-header .short { display: none; }
   .site-header .sign-in { padding: 0 20px; }
 }
 @media (min-width: 768px) {
   .site-header nav { display: flex; }
   .site-header .search { display: inline-flex; }
-  .site-header .end { gap: 12px; }
+  .site-header .account, .site-header .sign-in { margin-left: 4px; }
+}
+@media (min-width: 1024px) {
+  .site-header .bar { column-gap: 16px; }
+  .site-header nav { margin-left: 16px; }
+  .site-header .account, .site-header .sign-in { margin-left: 12px; }
+  .site-header .language { padding: 0 8px; }
+  .site-header .long { display: inline; }
+  .site-header .short { display: none; }
 }
 
 main { flex: 1; width: 100%; }
@@ -260,30 +283,6 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-botto
 .site-footer nav a[aria-current] { color: var(--text); font-weight: 600; }
 .site-footer p { margin: 0; }
 .site-footer p a { margin-right: 20px; }
-.prefs, .prefs > div { display: flex; flex-wrap: wrap; gap: 12px 32px; }
-.prefs > div { gap: 8px; }
-.prefs > div[hidden] { display: none; }
-.site-footer .chip {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 16px;
-  border: 1px solid var(--border);
-  border-radius: 999px;
-  background: var(--surface);
-  color: var(--text-2);
-  font: inherit;
-  cursor: pointer;
-}
-.site-footer .chip:hover { color: var(--text); text-decoration: none; }
-.site-footer .chip[aria-pressed="true"], .site-footer .chip[aria-current] {
-  border-color: var(--link);
-  background: var(--raised);
-  color: var(--link);
-  font-weight: 600;
-}
-.site-footer .chip[aria-current] { cursor: default; }
-
 /* Landing */
 
 .landing section { padding: 56px 0; }
