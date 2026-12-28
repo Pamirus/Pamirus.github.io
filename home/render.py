@@ -20,7 +20,7 @@ TEXT = {
         "title": "Pamir Fesçioğlu",
         "description": "C++ and Qt engineer in Istanbul: projects, CV and phone apps.",
         "skip": "Skip to the content",
-        "nav": [("#projects", "Projects"), ("#cv", "CV"), ("#apps", "Apps")],
+        "nav": [("#home", "Home"), ("#cpp", "Projects"), ("#resume", "CV"), ("#phone", "Apps")],
         "other": ("tr/", "tr", "Türkçe"),
         "lead": "I am a software engineer in Istanbul. I build desktop interfaces in C++ and Qt: software that controls "
                 "devices, draws live data and talks over the network.",
@@ -29,8 +29,9 @@ TEXT = {
                   "plot": "Chart: the motor's speed over the last 12 seconds, next to its target", "log": "Events",
                   "aimed": "Target {n} rpm", "reached": "Reached in {n} s", "loaded": "Load {n}", "stopped": "Stopped",
                   "started": "Started",
-                  "hint": "Try the sliders. This small one runs in your browser; the real ones, below, are in C++ and Qt."},
-        "also": "Outside work I make <a href=\"#apps\">phone apps</a> and <a href=\"#station-shift\">a game</a>.",
+                  "intro": "<b>I build screens like this one.</b> It controls a device and draws its data live. Move a slider and the motor follows.",
+                  "hint": "The motor is simulated, and this copy runs in your browser. The Qt lines show how such a screen is wired."},
+        "also": "Outside work I make <a href=\"#phone\">phone apps</a> and <a href=\"#station-shift\">a game</a>.",
         "see": "C++ projects",
         "projects": "C++ and Qt projects",
         "code": "Code on GitHub",
@@ -109,7 +110,7 @@ TEXT = {
         "title": "Pamir Fesçioğlu",
         "description": "İstanbul'da C++ ve Qt mühendisi: projeler, CV ve telefon uygulamaları.",
         "skip": "İçeriğe geç",
-        "nav": [("#projects", "Projeler"), ("#cv", "CV"), ("#apps", "Uygulamalar")],
+        "nav": [("#home", "Ana sayfa"), ("#cpp", "Projeler"), ("#resume", "CV"), ("#phone", "Uygulamalar")],
         "other": ("../", "en", "English"),
         "lead": "İstanbul'da yazılım mühendisiyim. C++ ve Qt ile masaüstü arayüzleri yapıyorum: cihazları kontrol eden, "
                 "canlı veri çizen ve ağ üzerinden konuşan yazılımlar.",
@@ -118,8 +119,9 @@ TEXT = {
                   "plot": "Grafik: motorun son 12 saniyedeki hızı ve hedefi", "log": "Olaylar",
                   "aimed": "Hedef {n} dev/dk", "reached": "{n} saniyede ulaştı", "loaded": "Yük {n}", "stopped": "Durduruldu",
                   "started": "Başlatıldı",
-                  "hint": "Kaydırıcıları oynat. Bu küçük örnek tarayıcında çalışıyor; C++ ve Qt ile yazdığım gerçekleri aşağıda."},
-        "also": "İş dışında <a href=\"#apps\">telefon uygulamaları</a> ve <a href=\"#station-shift\">bir oyun</a> yapıyorum.",
+                  "intro": "<b>Bu tür ekranlar yazıyorum.</b> Ekran bir cihazı yönetir, verisini canlı çizer. Kaydırıcıyı oynat, motor ona uysun.",
+                  "hint": "Motor sanal, bu örnek de tarayıcında çalışıyor. Qt satırları böyle bir ekranın nasıl bağlandığını gösteriyor."},
+        "also": "İş dışında <a href=\"#phone\">telefon uygulamaları</a> ve <a href=\"#station-shift\">bir oyun</a> yapıyorum.",
         "see": "C++ projeleri",
         "projects": "C++ ve Qt projeleri",
         "code": "Kod GitHub'da",
@@ -237,7 +239,7 @@ def panel(t):
     )
     words = "".join(f' data-{key}="{w[key]}"' for key in ("unit", "stop", "start", "aimed", "reached", "loaded", "stopped", "started"))
     return (
-        f'<section class="panel" aria-label="{w["title"]}"{words}>' + window(w["title"], body)
+        f'<section class="panel" aria-label="{w["title"]}"{words}><p class="intro">{w["intro"]}</p>' + window(w["title"], body)
         + f'<p class="hint">{w["hint"]}</p>{code}'
         '<svg class="ghost" viewBox="0 0 24 28" width="24" height="28" aria-hidden="true"><path d="M3 2v20l5.200-4.600 3.500 8.200 3.900-1.700-3.500-8H19z" fill="#fff" stroke="#14202e" stroke-width="1.800" stroke-linejoin="round"/></svg></section>'
     )
@@ -245,12 +247,28 @@ def panel(t):
 
 SCRIPT = """<script>
 {
+  // The menu scrolls without leaving the section in the address: opening the page again starts at the top.
+  for (const link of document.querySelectorAll('a[href^="#"]')) link.addEventListener('click', e => {
+    const to = document.getElementById(link.hash.slice(1));
+    if (!to || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault();
+    if (link.hash === '#home') scrollTo({ top: 0 }); else to.scrollIntoView();
+    to.tabIndex = -1; to.focus({ preventScroll: true });
+    history.replaceState(null, '', location.pathname + location.search);
+  });
   // The game's video plays only while it is on screen, and never for people who prefer less motion.
   const film = document.querySelector('video.film');
   if (film && matchMedia('(prefers-reduced-motion:no-preference)').matches)
     new IntersectionObserver(([it]) => it.isIntersecting ? film.play().catch(() => {}) : film.pause(), { threshold: .4 }).observe(film);
 }
 </script>"""
+
+
+def icons(up):
+    # Browsers keep an icon for weeks: raise the number when it changes.
+    return (f'<link rel="icon" href="{up}favicon.ico?v=3" sizes="32x32">\n'
+            f'<link rel="icon" href="{up}favicon.svg?v=3" type="image/svg+xml">\n'
+            f'<link rel="apple-touch-icon" href="{up}apple-touch-icon.png?v=3">')
 
 
 def head(lang, t, path, up):
@@ -275,8 +293,7 @@ def head(lang, t, path, up):
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="{up}favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{up}apple-touch-icon.png">
+{icons(up)}
 <link rel="preload" href="{up}home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}home/home.css">
 </head>"""
@@ -351,27 +368,27 @@ def page(lang):
 
     return f"""{head(lang, t, "" if lang == "en" else "tr/", up)}
 <body>
-<a class="skip" href="#projects">{t["skip"]}</a>
-<header class="hero">
-<nav class="top">{nav}<a href="{other[0]}" hreflang="{other[1]}" lang="{other[1]}">{other[2]}</a></nav>
+<a class="skip" href="#cpp">{t["skip"]}</a>
+<div class="stay"><nav class="top">{nav}<a href="{other[0]}" hreflang="{other[1]}" lang="{other[1]}">{other[2]}</a></nav></div>
+<header class="hero" id="home">
 <div class="first">
 <div class="hello">
 <h1>Pamir Fesçioğlu</h1>
 <p>{t["lead"]}</p>
 <p>{t["also"]}</p>
-<div class="row"><a class="go main" href="#projects">{t["see"]}</a><a class="go" href="{up}cv/">CV</a><a class="go" href="{GITHUB}">GitHub</a><a class="go" href="{LINKEDIN}">LinkedIn</a></div>
+<div class="row"><a class="go main" href="#cpp">{t["see"]}</a><a class="go" href="{up}cv/">CV</a><a class="go" href="{GITHUB}">GitHub</a><a class="go" href="{LINKEDIN}">LinkedIn</a></div>
 </div>
 {panel(t)}
 </div>
 </header>
 
 <main>
-<section class="band" id="projects"><div class="in projects">
+<section class="band" id="cpp"><div class="in projects">
 <h2>{t["projects"]}</h2>
 {chr(10).join(projects)}
 </div></section>
 
-<section class="band cv" id="cv"><div class="in">
+<section class="band cv" id="resume"><div class="in">
 <div>
 <h2>{t["cv"]}</h2>
 <p>{t["cv_1"]}</p>
@@ -380,7 +397,7 @@ def page(lang):
 <ul class="path">{rows}</ul>
 </div></section>
 
-<section id="apps">
+<section id="phone">
 <div class="band apps-head"><div class="in"><h2>{t["apps"]}</h2><p>{t["apps_1"]}</p></div></div>
 <article class="band station" id="station-shift">
 <div class="sea"><picture><source media="(max-width: 640px)" srcset="{img}station-shift-s.webp" width="880" height="1000"><img loading="lazy" src="{img}station-shift.webp" width="2000" height="1000" alt="{t["sea_alt"]}"></picture></div>
@@ -428,7 +445,7 @@ def not_found():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Page not found</title>
 <meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+{icons("/")}
 <link rel="stylesheet" href="/home/home.css">
 </head>
 <body>
