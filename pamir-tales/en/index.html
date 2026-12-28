@@ -4,10 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" media="(prefers-color-scheme: light)" content="#F4F1EA">
-<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#1A1917">
+<script>(function(){var d=document.documentElement,into="../web/?lang=en";function set(name,value){if(value===null)d.removeAttribute(name);else d.setAttribute(name,value)}function look(){try{var theme=localStorage.getItem('pamir.theme'),s=JSON.parse(localStorage.getItem('sb-hyorqpogdblzmmqwjwwz-auth-token')||'null'),here=!!(s&&s.user&&s.user.id);set('data-theme',theme==='light'||theme==='dark'?theme:null);set('data-signed-in',here?'':null);if(here&&into&&!location.hash){set('data-leaving','');setTimeout(function(){set('data-leaving',null)},3000);location.replace(into)}}catch(e){}}look();addEventListener('pageshow',function(e){if(e.persisted)look()})})()</script>
 <title>Pamir Tales: stories, poems and essays</title>
-<meta name="description" content="Stories, poems and essays written under pen names, each read by a human editor before it is published. A free iPhone app and web version.">
+<meta name="description" content="Stories, poems and essays written under pen names, each read by a human editor before it is published. Free, in an iPhone app and in your browser.">
 <link rel="canonical" href="https://pamirus.github.io/pamir-tales/en/">
 <link rel="alternate" hreflang="tr" href="https://pamirus.github.io/pamir-tales/">
 <link rel="alternate" hreflang="en" href="https://pamirus.github.io/pamir-tales/en/">
@@ -15,7 +14,7 @@
 <meta property="og:site_name" content="Pamir Tales">
 <meta property="og:locale" content="en_GB">
 <meta property="og:title" content="Pamir Tales: stories, poems and essays">
-<meta property="og:description" content="Stories, poems and essays written under pen names, each read by a human editor before it is published. A free iPhone app and web version.">
+<meta property="og:description" content="Stories, poems and essays written under pen names, each read by a human editor before it is published. Free, in an iPhone app and in your browser.">
 <meta property="og:url" content="https://pamirus.github.io/pamir-tales/en/">
 <meta property="og:image" content="https://pamirus.github.io/pamir-tales/og-en.jpg">
 <meta property="og:image:width" content="1200">
@@ -23,18 +22,23 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../icon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=f86ec4ac">
 </head>
-<body class="landing-page">
+<body class="landing-page" id="tanitim">
 <a class="skip" href="#main">Skip to content</a>
 <header class="site-header"><div class="bar">
-<a class="brand" href="index.html"><img class="mark" src="../icon.png" alt="" width="32" height="32"><span>Pamir Tales</span></a>
-<nav aria-label="Site">
-<a href="privacy.html">Privacy</a>
-<a href="terms.html">Terms</a>
-<a href="support.html">Help</a>
-<a href="../index.html" hreflang="tr" lang="tr">Türkçe</a>
+<a class="brand" href="./">Pamir Tales</a>
+<nav aria-label="Main menu">
+<a href="../web/?lang=en">Home</a>
+<a href="../web/yaz/?lang=en">Write</a>
+<a href="../web/kitaplik/?lang=en">Library</a>
 </nav>
+<div class="end">
+<a class="language" href="../" hreflang="tr" lang="tr" data-lang="tr" data-intro><span class="long">Türkçe</span><span class="short">TR</span></a>
+<a class="search" href="../web/ara/?lang=en" aria-label="Search"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M11 18a7 7 0 1 0 0-14 7 7 0 0 0 0 14zm5-2 5 5"/></svg></a>
+<a class="sign-in" href="../web/giris/?lang=en">Sign in</a>
+<a class="account" href="../web/hesap/?lang=en">Account</a>
+</div>
 </div></header>
 <main id="main" class="landing">
 <section class="hero" aria-labelledby="title">
@@ -43,8 +47,8 @@
 <h1 id="title">Pamir Tales</h1>
 <p class="lead">Stories, poems and essays written under pen names. A human editor reads every work before it is published.</p>
 <p class="actions"><a class="button" href="https://apps.apple.com/tr/app/id6842891669">Download on the App Store</a>
-<a class="button second" href="../web/?lang=en">Read on the web</a></p>
-<p class="small">Free, with no ads and no payments. You don&#x27;t need an account to read.<br>Coming soon to Google Play.</p>
+<a class="button second" href="../web/?lang=en">Read now</a></p>
+<p class="small">Free, with no ads and no payments. You don't need an account to read; to write, <a href="../web/giris/?lang=en">sign in</a>.<br>Coming soon to Google Play.</p>
 <p class="small">The app is in Turkish and English. The screens here are the Turkish ones.</p>
 </div>
 <div class="hero-shot"><img src="../img/akis.webp" alt="The app&#x27;s feed: cards for stories, poems and essays under the Latest tab, shown in Turkish" width="780" height="1549" fetchpriority="high"></div>
@@ -69,9 +73,9 @@
 <div>
 <h2 id="readers">For readers</h2>
 <dl>
-<div><dt>Four feeds</dt><dd>Latest, Following, Popular and For you. On the web, Following and For you need a sign-in.</dd></div>
+<div><dt>Four feeds</dt><dd>Latest, Following, Popular and For you. In the browser, Following and For you need a sign-in.</dd></div>
 <div><dt>Topics and search</dt><dd>Filter the feed by topic, or search for a work, an author or a topic.</dd></div>
-<div><dt>Continue reading</dt><dd>A work you left halfway waits in your Library, and opens where you stopped. On the web, the Library needs a sign-in.</dd></div>
+<div><dt>Continue reading</dt><dd>A work you left halfway waits in your Library, and opens where you stopped. In the browser, the Library needs a sign-in.</dd></div>
 <div><dt>Save and follow</dt><dd>Save a work to your library and follow its author.</dd></div>
 <div><dt>Light and dark</dt><dd>The interface is in Turkish and English.</dd></div>
 <div><dt>Report and block</dt><dd>You can report an inappropriate work and block an author.</dd></div>
@@ -106,10 +110,10 @@
 </section>
 <section class="where" aria-labelledby="where">
 <div class="wrap narrow">
-<h2 id="where">On your phone or on the web</h2>
-<p>The web version has the same works and the same account.</p>
+<h2 id="where">On your phone or in your browser</h2>
+<p>This site has the same works and the same account.</p>
 <table class="compare">
-<thead><tr><td></td><th scope="col">App</th><th scope="col">Web</th></tr></thead>
+<thead><tr><td></td><th scope="col">App</th><th scope="col">This site</th></tr></thead>
 <tbody>
 <tr><th scope="row">Read without signing in</th><td>Yes</td><td>Yes</td></tr>
 <tr><th scope="row">Sign-in</th><td>Apple or Google</td><td>Google only</td></tr>
@@ -120,7 +124,7 @@
 </table>
 <p>Accounts opened with Apple work only in the app for now.</p>
 <p class="actions"><a class="button" href="https://apps.apple.com/tr/app/id6842891669">Download on the App Store</a>
-<a class="button second" href="../web/?lang=en">Read on the web</a></p>
+<a class="button second" href="../web/?lang=en">Read now</a></p>
 </div>
 </section>
 <section class="faq" aria-labelledby="faq">
@@ -150,15 +154,43 @@
 </section>
 </main>
 <footer class="site-footer"><div class="bar">
-<p class="foot-links">
-<a href="privacy.html">Privacy Policy</a>
-<a href="terms.html">Terms of Use</a>
+<nav aria-label="Site links">
+<a href="privacy.html">Privacy</a>
+<a href="terms.html">Terms</a>
 <a href="support.html">Help</a>
+<a href="../panel/">Editor panel</a>
+<a href="./" data-intro aria-current="page">About the app</a>
+</nav>
+<div class="prefs">
+<div role="group" aria-label="Language">
+<a class="chip" href="../" hreflang="tr" lang="tr" data-lang="tr" data-intro>Türkçe</a>
+<span class="chip" aria-current="true">English</span>
+</div>
+<div role="group" aria-label="Theme" class="themes" hidden>
+<button type="button" class="chip" data-choice="system" aria-pressed="false">System</button>
+<button type="button" class="chip" data-choice="light" aria-pressed="false">Light</button>
+<button type="button" class="chip" data-choice="dark" aria-pressed="false">Dark</button>
+</div>
+</div>
+<p>Pamir Tales · Zeki Pamir Fesçioğlu, individual developer<br>
 <a href="mailto:pamirtales@gmail.com">pamirtales@gmail.com</a>
-<a href="../index.html" hreflang="tr" lang="tr">Türkçe</a>
-<a href="https://pamirus.github.io/">pamirus.github.io</a>
-</p>
-<p>Pamir Tales · Zeki Pamir Fesçioğlu, individual developer</p>
+<a href="https://pamirus.github.io/">pamirus.github.io</a></p>
 </div></footer>
+<script>
+{
+  const root = document.documentElement, chips = document.querySelectorAll('[data-choice]');
+  const keep = (key, value) => { try { localStorage.setItem(key, value); } catch { /* Applied to this page only. */ } };
+  const show = () => chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.choice === (root.dataset.theme ?? 'system')));
+  chips.forEach(c => c.addEventListener('click', () => {
+    if (c.dataset.choice === 'system') delete root.dataset.theme; else root.dataset.theme = c.dataset.choice;
+    keep('pamir.theme', c.dataset.choice); show();
+  }));
+  show(); addEventListener('pageshow', show);
+  document.querySelector('.themes').hidden = false;
+  // To the introduction, also for someone signed in, whom its plain address would take to the feed.
+  document.querySelectorAll('[data-intro]').forEach(a => a.addEventListener('click', () => { if ('signedIn' in root.dataset) a.hash = 'tanitim'; }));
+  document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => keep('pamir.lang', a.dataset.lang)));
+}
+</script>
 </body>
 </html>

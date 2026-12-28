@@ -10,8 +10,9 @@ My personal site and the web pages of my apps, served by GitHub Pages at https:/
   (its rules, texts and map) and published by its `tools/publish_site.sh`; edit the game, not these files.
 - `netce-site/`: Netçe's landing page, privacy policy, terms and support page (Turkish, English under `en/`).
   Rendered from the app's own repository and published by its `scripts/publish-site.sh`.
-- `pamir-tales/`: Pamir Tales. The landing page and the legal and support pages (Turkish, English under `en/`), the web
-  version of the app (`web/`) and the editor panel (`panel/`), all built in the app's own repository and published by its
+- `pamir-tales/`: Pamir Tales, one site with one header: the introduction for visitors, the app itself (`web/`) for whoever
+  is signed in, the legal and support pages (Turkish, English under `en/`) and the editor panel (`panel/`). All of it is
+  built in the app's own repository, from the app's own texts and colours, and published by its
   `scripts/publish-site.sh` and `scripts/deploy-web.sh`.
 
 The typeface is Barlow, under the SIL Open Font License (`home/fonts/OFL.txt`). The cat photo is by W.carter (CC0).

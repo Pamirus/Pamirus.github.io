@@ -1,46 +1,97 @@
-/* Pamir Tales site. Paper and terracotta from apps/mobile/src/theme/colors.ts. */
+/* Written by docs/legal/render.py: the colours of apps/web/src/app/web/web.css,
+   then docs/legal/style.css. Edit those. */
 
 :root {
-  color-scheme: light dark;
-  --bg: #F4F1EA;
-  --surface: #FBF9F4;
-  --surface-2: #EDE8DD;
-  --border: #E5DFD3;
-  --text: #2A2723;
-  --text-2: #5F594D;
-  --accent: #B5623F;
-  --link: #8F4A2E;
-  --button: #8F4A2E;
-  --button-ink: #F7F3EA;
-  --shelf: #E5DFD3;
+  color-scheme: light;
+  --c-page: 244 241 234;
+  --c-surface: 251 249 244;
+  --c-raised: 255 255 255;
+  --c-line: 229 223 211;
+  --c-fg: 42 39 35;
+  --c-soft: 107 101 88;
+  --c-accent: 181 98 63;
+  --c-accent-text: 143 74 46;
+  --c-accent-fill: 165 86 54;
+  --c-on-accent: 247 243 234;
+  --c-danger: 170 62 39;
+  --c-ok: 45 109 70;
+  --c-warn: 138 94 20;
+  --c-like: 194 78 96;
+  --add: 62 142 92;
+  --cut: 193 73 47;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --c-page: 26 25 23;
+    --c-surface: 35 34 32;
+    --c-raised: 44 42 39;
+    --c-line: 56 53 47;
+    --c-fg: 237 233 224;
+    --c-soft: 166 160 147;
+    --c-accent: 181 98 63;
+    --c-accent-text: 221 148 114;
+    --c-accent-fill: 165 86 54;
+    --c-on-accent: 247 243 234;
+    --c-danger: 236 128 108;
+    --c-ok: 112 180 136;
+    --c-warn: 224 168 60;
+    --c-like: 217 106 122;
+    --add: 95 163 119;
+    --cut: 217 99 78;
+  }
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --c-page: 26 25 23;
+  --c-surface: 35 34 32;
+  --c-raised: 44 42 39;
+  --c-line: 56 53 47;
+  --c-fg: 237 233 224;
+  --c-soft: 166 160 147;
+  --c-accent: 181 98 63;
+  --c-accent-text: 221 148 114;
+  --c-accent-fill: 165 86 54;
+  --c-on-accent: 247 243 234;
+  --c-danger: 236 128 108;
+  --c-ok: 112 180 136;
+  --c-warn: 224 168 60;
+  --c-like: 217 106 122;
+  --add: 95 163 119;
+  --cut: 217 99 78;
+}
+
+/* The introduction, the legal pages and the help page. The colours (--c-…) come from
+   the web version; render.py puts them in front of this file. */
+
+:root {
+  --bg: rgb(var(--c-page));
+  --surface: rgb(var(--c-surface));
+  --raised: rgb(var(--c-raised));
+  --border: rgb(var(--c-line));
+  --text: rgb(var(--c-fg));
+  --text-2: rgb(var(--c-soft));
+  --accent: rgb(var(--c-accent));
+  --link: rgb(var(--c-accent-text));
+  --button: rgb(var(--c-accent-fill));
+  --button-ink: rgb(var(--c-on-accent));
   --plank: #C7BBA5;
   --writers: #7E4129;
   --writers-ink: #F7F3EA;
-  --footer: #2A2723;
-  --footer-ink: #D9D3C6;
   --serif: Georgia, "Noto Serif", "Times New Roman", serif;
 }
 
 @media (prefers-color-scheme: dark) {
-  :root {
-    --bg: #1A1917;
-    --surface: #232220;
-    --surface-2: #2C2A27;
-    --border: #38352F;
-    --text: #EDE9E0;
-    --text-2: #B3AD9F;
-    --accent: #D68A66;
-    --link: #D68A66;
-    --button: #D68A66;
-    --button-ink: #1A1917;
-    --shelf: #2C2A27;
-    --plank: #4A463E;
-    --writers: #3B251C;
-    --writers-ink: #EDE9E0;
-    --footer: #121110;
-    --footer-ink: #B3AD9F;
-  }
+  :root:not([data-theme='light']) { --plank: #4A463E; --writers: #3B251C; --writers-ink: #EDE9E0; }
+  :root:not([data-theme='light']) :is(.hero-shot, .screen, .screens) img { filter: brightness(0.9); }
 }
+:root[data-theme='dark'] { --plank: #4A463E; --writers: #3B251C; --writers-ink: #EDE9E0; }
+:root[data-theme='dark'] :is(.hero-shot, .screen, .screens) img { filter: brightness(0.9); }
+
+/* On the way to the web version: do not flash the introduction. */
+html[data-leaving] body { visibility: hidden; }
 
 *, *::before, *::after { box-sizing: border-box; }
 
@@ -82,49 +133,63 @@ a:focus-visible, summary:focus-visible { outline: 3px solid var(--accent); outli
 .bar, .wrap {
   max-width: 1040px;
   margin: 0 auto;
-  padding-left: 20px;
-  padding-right: 20px;
+  padding-left: 16px;
+  padding-right: 16px;
 }
 
-/* Header */
+/* Header, as in the web version */
 
-.site-header .bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 4px 16px;
-  padding-top: 10px;
-  padding-bottom: 10px;
-}
-
-.brand {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  min-height: 44px;
-  color: var(--text);
-  font-weight: 700;
-  font-size: 1.125rem;
-  text-decoration: none;
-}
-.mark { width: 32px; height: 32px; flex: none; border-radius: 8px; }
-
-.site-header nav { display: flex; flex-wrap: wrap; margin: 0 -10px; }
-.site-header nav a {
+.site-header { background: var(--surface); border-bottom: 1px solid var(--border); font-size: 1rem; line-height: 1.5; }
+.site-header .bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0 16px; min-height: 64px; }
+.site-header a {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   min-height: 44px;
   min-width: 44px;
-  padding: 0 10px;
   color: var(--text-2);
   text-decoration: none;
-  font-size: 0.94rem;
   border-radius: 8px;
 }
-.site-header nav a:hover { color: var(--text); text-decoration: underline; }
-.site-header nav a[aria-current="page"] { color: var(--text); box-shadow: inset 0 -2px var(--accent); border-radius: 0; }
+.site-header a:hover { color: var(--text); }
+.site-header a.brand {
+  color: var(--text);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+.site-header nav { display: none; gap: 4px; margin-left: 16px; }
+.site-header nav a, .site-header .account, .site-header .language { padding: 0 12px; }
+.site-header .end { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.site-header .search { display: none; }
+.site-header .long { display: none; }
+.site-header .account { display: none; }
+.site-header .sign-in {
+  padding: 0 14px;
+  border: 1px solid var(--border);
+  background: var(--raised);
+  color: var(--text);
+  font-weight: 600;
+}
+.site-header .sign-in:hover { border-color: var(--accent); }
+[data-signed-in] .site-header .sign-in { display: none; }
+[data-signed-in] .site-header .account { display: inline-flex; }
+
+@media (max-width: 359px) {
+  .site-header .bar { column-gap: 8px; }
+  .site-header .sign-in { padding: 0 10px; }
+}
+@media (min-width: 480px) {
+  .site-header .long { display: inline; }
+  .site-header .short { display: none; }
+  .site-header .sign-in { padding: 0 20px; }
+}
+@media (min-width: 768px) {
+  .site-header nav { display: flex; }
+  .site-header .search { display: inline-flex; }
+  .site-header .end { gap: 12px; }
+}
 
 main { flex: 1; width: 100%; }
 
@@ -133,7 +198,7 @@ main { flex: 1; width: 100%; }
 .doc {
   max-width: 720px;
   margin: 0 auto;
-  padding: 8px 20px 56px;
+  padding: 8px 16px 56px;
 }
 .doc h1 { font-size: clamp(2.25rem, 7vw, 2.75rem); line-height: 1.08; margin: 24px 0 12px; }
 .doc h2 { font-size: 1.4rem; line-height: 1.25; margin: 2.2em 0 0.6em; scroll-margin-top: 16px; }
@@ -159,7 +224,7 @@ main { flex: 1; width: 100%; }
 table { border-collapse: collapse; width: 100%; font-size: 0.95rem; }
 th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
 .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); margin: 1em 0; }
-.table-wrap th { background: var(--surface-2); }
+.table-wrap th { background: var(--bg); }
 .table-wrap tr:last-child td { border-bottom: 0; }
 
 /* Narrow screens: each row becomes a block, each cell labelled with its column. */
@@ -185,14 +250,39 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-botto
   }
 }
 
-/* Footer */
+/* Footer, as in the web version */
 
-.site-footer { background: var(--footer); color: var(--footer-ink); font-size: 0.94rem; }
-.site-footer .bar { padding-top: 24px; padding-bottom: 32px; }
-.site-footer p { margin: 0.5em 0 0; }
-.site-footer a { color: var(--footer-ink); }
-.foot-links { display: flex; flex-wrap: wrap; column-gap: 24px; }
-.foot-links a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
+.site-footer { border-top: 1px solid var(--border); font-size: 0.875rem; line-height: 1.45; color: var(--text-2); }
+.site-footer .bar { display: flex; flex-direction: column; gap: 16px; padding-top: 24px; padding-bottom: 24px; }
+.site-footer nav { display: flex; flex-wrap: wrap; column-gap: 20px; }
+.site-footer a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; color: var(--text-2); text-decoration: none; }
+.site-footer a:hover { color: var(--text); text-decoration: underline; text-underline-offset: 4px; }
+.site-footer nav a[aria-current] { color: var(--text); font-weight: 600; }
+.site-footer p { margin: 0; }
+.site-footer p a { margin-right: 20px; }
+.prefs, .prefs > div { display: flex; flex-wrap: wrap; gap: 12px 32px; }
+.prefs > div { gap: 8px; }
+.prefs > div[hidden] { display: none; }
+.site-footer .chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--text-2);
+  font: inherit;
+  cursor: pointer;
+}
+.site-footer .chip:hover { color: var(--text); text-decoration: none; }
+.site-footer .chip[aria-pressed="true"], .site-footer .chip[aria-current] {
+  border-color: var(--link);
+  background: var(--raised);
+  color: var(--link);
+  font-weight: 600;
+}
+.site-footer .chip[aria-current] { cursor: default; }
 
 /* Landing */
 
@@ -225,7 +315,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-botto
   min-height: 48px;
   padding: 0 22px;
   border: 2px solid var(--button);
-  border-radius: 12px;
+  border-radius: 8px;
   background: var(--button);
   color: var(--button-ink);
   font-weight: 600;
@@ -234,7 +324,7 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-botto
 .button.second { background: transparent; color: var(--link); }
 .button:hover { text-decoration: underline; }
 
-.shelf { background: var(--shelf); }
+.shelf { background: var(--border); }
 .covers {
   list-style: none;
   margin: 32px 0 0;
@@ -348,10 +438,6 @@ th, td { text-align: left; vertical-align: top; padding: 10px 12px; border-botto
 .faq summary { cursor: pointer; min-height: 44px; padding: 14px 0; font-weight: 700; font-size: 1.1rem; }
 .faq details p { margin: 0 0 16px; }
 .landing .editor { margin: 32px 0 0; color: var(--text-2); }
-
-@media (prefers-color-scheme: dark) {
-  .hero-shot img, .screen img, .screens img { filter: brightness(0.9); }
-}
 
 @media (min-width: 860px) {
   .landing section { padding: 80px 0; }

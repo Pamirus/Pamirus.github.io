@@ -15,7 +15,6 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://pamirus.github.io/"
 GITHUB = "https://github.com/Pamirus"
 LINKEDIN = "https://www.linkedin.com/in/zekipamir"
-TALES_WEB = True
 
 TEXT = {
     "en": {
@@ -101,7 +100,7 @@ TEXT = {
         "pt_alt2": "A poem open for reading in Pamir Tales (in Turkish).",
         "store": "App Store (Turkey)",
         "about": "About the app",
-        "web": "Read on the web",
+        "pt_open": "Open Pamir Tales",
         "nc_href": "netce-site/en/",
         "pt_href": "pamir-tales/en/",
         # Both apps are sold in Turkey only: without /tr/ the link is a 404 abroad.
@@ -191,7 +190,7 @@ TEXT = {
         "pt_alt2": "Pamir Tales'te okumak için açılmış bir şiir.",
         "store": "App Store",
         "about": "Uygulamayı tanı",
-        "web": "Web'de oku",
+        "pt_open": "Pamir Tales'i aç",
         "nc_href": "../netce-site/",
         "pt_href": "../pamir-tales/",
         "store_url": "https://apps.apple.com/tr/app/id",
@@ -350,8 +349,8 @@ def page(lang):
     rows = "".join(f"<li><span>{when}</span><b>{what}</b><em>{where}</em></li>" for when, what, where in t["cv_rows"])
 
     store = f'href="{t["store_url"]}6842891669">{t["store"]}</a>'
-    web = up + "pamir-tales/web/" + ("?lang=en" if lang == "en" else "")
-    tales = f'<a class="go fill" href="{web}">{t["web"]}</a><a class="go" {store}' if TALES_WEB else f'<a class="go fill" {store}'
+    # One address for Pamir Tales: the introduction, or the feed for whoever is signed in there.
+    tales = f'<a class="go fill" href="{t["pt_href"]}">{t["pt_open"]}</a><a class="go" {store}'
 
     projects = [
         job("a", "mini-gcs", t["gcs_title"], (f'<p>{t["gcs_1"]}</p>', f'<p>{t["gcs_2"]}</p><p>{t["gcs_3"]}</p>'),
@@ -420,7 +419,7 @@ def page(lang):
 <div class="phones"><picture><source media="(prefers-color-scheme: dark)" srcset="{img}netce-dark.webp"><img class="phone" loading="lazy" src="{img}netce-light.webp" width="560" height="1217" alt="{t["nc_alt"]}"></picture><img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
 </article>
 <article class="app tales">
-<div><h3 lang="en">Pamir Tales</h3><p>{t["pt_1"]}</p><div class="row">{tales}<a class="go" href="{t["pt_href"]}">{t["about"]}</a></div></div>
+<div><h3 lang="en">Pamir Tales</h3><p>{t["pt_1"]}</p><div class="row">{tales}</div></div>
 <div class="phones"><img class="phone" loading="lazy" src="{img}pamir-tales.webp" width="560" height="1217" alt="{t["pt_alt"]}"><img class="phone" loading="lazy" src="{img}pamir-tales-read.webp" width="560" height="1217" alt="{t["pt_alt2"]}"></div>
 </article>
 </div>
