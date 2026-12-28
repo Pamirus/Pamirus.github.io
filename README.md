@@ -12,6 +12,5 @@ My personal site and the web pages of my apps, served by GitHub Pages at https:/
 - `pamir-tales/`: Pamir Tales. The landing page and the legal and support pages (Turkish, English under `en/`), the web
   version of the app (`web/`) and the editor panel (`panel/`), all built in the app's own repository and published by its
   `scripts/publish-site.sh` and `scripts/deploy-web.sh`.
-- `post-bot/`: a note that this trial has ended; its two addresses are kept so that old links still work.
 
 The typeface is Barlow, under the SIL Open Font License (`home/fonts/OFL.txt`). The cat photo is by W.carter (CC0).
