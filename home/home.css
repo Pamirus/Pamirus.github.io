@@ -10,6 +10,7 @@
 
 :root {
   color-scheme: light dark;
+  --in-light: block; --in-dark: none;
   --paper: #fff;
   --ink: #14202e;
   --soft: #4a5a6b;
@@ -22,8 +23,10 @@
   --gutter: max(20px, 5vw);
   --pane: #f4f7fa; --edge: #dbe4ed; --track: #bccad8; --tint: #1b62ae; --on-pane: #14202e;
 }
+/* Dark: the system's choice, unless the visitor picked light (theme.js). */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
+    --in-light: none; --in-dark: block;
     --paper: #0f151c;
     --ink: #e9eef4;
     --soft: #a7b4c2;
@@ -32,9 +35,24 @@
     --bar: #1d3a59;
     --sky: #0e3c74;
     --deep: #081b36;
-    --pane: #1b2632; --edge: #2a3846; --track: #4b5d70; --tint: #5aa7ec; --on-pane: #e9eef4;
+    --rule: #3f7fbf; --pane: #1b2632; --edge: #2a3846; --track: #4b5d70; --tint: #5aa7ec; --on-pane: #e9eef4;
   }
 }
+/* The same values again, for a visitor who picked dark. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --in-light: none; --in-dark: block;
+  --paper: #0f151c;
+  --ink: #e9eef4;
+  --soft: #a7b4c2;
+  --line: #2b3743;
+  --link: #82c0f7;
+  --bar: #1d3a59;
+  --sky: #0e3c74;
+  --deep: #081b36;
+  --rule: #3f7fbf; --pane: #1b2632; --edge: #2a3846; --track: #4b5d70; --tint: #5aa7ec; --on-pane: #e9eef4;
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; min-width: 0; }
 html { scroll-behavior: smooth; scroll-padding-top: 52px; -webkit-text-size-adjust: 100%; }
@@ -67,6 +85,10 @@ h3 { font-size: clamp(26px, 2.9vw, 36px); }
 .top { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0 26px; padding: 14px 0; max-width: 1240px; width: 100%; margin-inline: auto; }
 .top a { color: #fff; text-decoration: none; font-weight: 500; padding: 12px 0; min-height: 44px; }
 .top a:hover { text-decoration: underline; }
+.theme { flex: none; display: grid; place-items: center; width: 44px; min-height: 44px; margin: 0 -11px 0 -8px; padding: 0; border: 0; background: none; color: #fff; cursor: pointer; }
+.theme:hover svg { color: var(--yellow); }
+.theme span { display: var(--in-light); } .theme .to-light { display: var(--in-dark); }
+.theme .unseen { display: block; position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .first { flex: 1; display: grid; gap: 44px clamp(28px, 4.4vw, 68px); align-items: center; width: 100%; max-width: 1240px; margin-inline: auto; padding: 8px 0 clamp(36px, 6vh, 64px); }
 .hello h1 { font-weight: 600; font-size: clamp(44px, 6.2vw, 84px); line-height: .98; letter-spacing: -.02em; }
 .hello p { max-width: 27em; font-size: clamp(18px, 1.6vw, 21px); line-height: 1.45; margin-top: 20px; }
@@ -236,6 +258,7 @@ figcaption { color: var(--soft); font-size: 15px; margin-top: 10px; }
   html { scroll-behavior: auto; }
   .work > .w, .knobs > .w, .status { animation: none; }
 }
-@media (max-width: 430px) { .stay .top { font-size: 16px; gap: 0 8px; } }
+@media (min-width: 431px) { .stay .short { display: none; } }
+@media (max-width: 430px) { .stay .top { font-size: 16px; gap: 0 8px; } .stay .long { display: none; } .stay a { min-width: 24px; text-align: center; } .stay .theme { width: 36px; margin: 0 -7px 0 -3px; } }
 @media (max-width: 370px) { .stay .top { font-size: 14.5px; } }
 @media (max-width: 345px) { .stay .top { font-size: 13px; gap: 0 6px; } .status { font-size: 13px; padding-inline: 14px; } }

@@ -3,13 +3,14 @@
 
     python3 home/render.py
 
-The texts are in TEXT below, one dictionary per language. The CV (cv/index.html
-and tr/cv/index.html) is written by hand; each PDF is its page printed from a browser
-(A4, no headers).
+The texts are in TEXT below, one dictionary per language. The CV has its own
+script, cv/render.py: run that too after a change in home.css or theme.js.
 """
 
 import hashlib
 from pathlib import Path
+
+from theme import theme_button, theme_script
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://pamirus.github.io/"
@@ -302,6 +303,7 @@ def head(lang, t, path, up):
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 {icons(up)}
+{theme_script(up)}
 <link rel="preload" href="{up}home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}home/home.css?v={version("home.css")}">
 </head>"""
@@ -377,7 +379,7 @@ def page(lang):
     return f"""{head(lang, t, "" if lang == "en" else "tr/", up)}
 <body>
 <a class="skip" href="#cpp">{t["skip"]}</a>
-<div class="stay"><nav class="top">{nav}<a href="{other[0]}" hreflang="{other[1]}" lang="{other[1]}">{other[2]}</a></nav></div>
+<div class="stay"><nav class="top">{nav}<a href="{other[0]}" hreflang="{other[1]}" lang="{other[1]}"><span class="long">{other[2]}</span><span class="short">{other[1].upper()}</span></a>{theme_button(lang)}</nav></div>
 <header class="hero" id="home">
 <div class="first">
 <div class="hello">
@@ -416,7 +418,7 @@ def page(lang):
 <div class="two">
 <article class="app netce">
 <div><h3 lang="tr">Netçe</h3><p>{t["nc_1"]}</p><div class="row"><a class="go fill" href="{t["store_url"]}6834457137">{t["store"]}</a><a class="go" href="{t["nc_href"]}">{t["about"]}</a></div></div>
-<div class="phones"><picture><source media="(prefers-color-scheme: dark)" srcset="{img}netce-dark.webp"><img class="phone" loading="lazy" src="{img}netce-light.webp" width="560" height="1217" alt="{t["nc_alt"]}"></picture><img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
+<div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="{img}netce-dark.webp"><img class="phone" loading="lazy" src="{img}netce-light.webp" width="560" height="1217" alt="{t["nc_alt"]}"></picture><img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
 </article>
 <article class="app tales">
 <div><h3 lang="en">Pamir Tales</h3><p>{t["pt_1"]}</p><div class="row">{tales}</div></div>
@@ -454,6 +456,7 @@ def not_found():
 <title>Page not found</title>
 <meta name="robots" content="noindex">
 {icons("/")}
+{theme_script("/")}
 <link rel="stylesheet" href="/home/home.css?v={version("home.css")}">
 </head>
 <body>

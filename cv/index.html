@@ -1,4 +1,5 @@
 <!doctype html>
+<!-- Written by cv/render.py from cv/cv-en.md: edit that file. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -18,15 +19,17 @@
 <link rel="icon" href="../favicon.ico?v=3" sizes="32x32">
 <link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="../home/home.css">
-<link rel="stylesheet" href="cv.css">
+<script src="../home/theme.js?v=15263e4c"></script>
+<noscript><style>.theme { display: none !important; }</style></noscript>
+<link rel="stylesheet" href="../home/home.css?v=2390e9d7">
+<link rel="stylesheet" href="../cv/cv.css?v=4acb3b97">
 </head>
 <body>
 <header class="top-bar"><div class="in">
-<nav class="top"><a href="../">Home</a><span><a href="../tr/cv/" hreflang="tr" lang="tr">Türkçe</a><a href="pamir-fescioglu-cv.pdf">Download the PDF</a></span></nav>
+<nav class="top"><a href="../">Home</a><span><a href="../tr/cv/" hreflang="tr" lang="tr">Türkçe</a><a href="pamir-fescioglu-cv.pdf">Download the PDF</a><button type="button" class="theme"><span class="to-dark" title="Dark theme"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.500 14.500A8.500 8.500 0 0 1 9.500 3.500a8.500 8.500 0 1 0 11 11z"/></svg><span class="unseen">Dark theme</span></span><span class="to-light" title="Light theme"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 16.500a4.500 4.500 0 1 0 0-9 4.500 4.500 0 0 0 0 9zM12 2v2M12 20v2M2 12h2M20 12h2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></svg><span class="unseen">Light theme</span></span></button></span></nav>
 <h1>Pamir Fesçioğlu</h1>
 <p>Electrical and electronics engineer. C++, Qt and QML, Linux. Istanbul, Türkiye.</p>
-<p class="contact"><a href="https://pamirus.github.io/">pamirus.github.io</a><a href="https://github.com/Pamirus">github.com/Pamirus</a><a href="https://www.linkedin.com/in/zekipamir">linkedin.com/in/zekipamir</a></p>
+<p class="contact"><a href="mailto:pamirfescioglu@gmail.com">pamirfescioglu@gmail.com</a><a href="tel:+905464653287">+90 546 465 32 87</a><a href="https://www.linkedin.com/in/zekipamir">linkedin.com/in/zekipamir</a><a href="https://github.com/Pamirus">github.com/Pamirus</a><a href="https://pamirus.github.io/">pamirus.github.io</a></p>
 </div></header>
 
 <main class="wrap"><div class="sheet">
@@ -39,7 +42,7 @@
 <h2>Experience</h2>
 <article class="post">
 <header><h3>Electrical and Electronics Engineer (Software Development)</h3><p class="when">June 2024 – present</p></header>
-<p style="margin-top:0" class="with">Industrial electronics company, Türkiye</p>
+<p class="with">Antsis Elektronik, Gebze, Kocaeli, Türkiye</p>
 <ul>
 <li>Develop and maintain desktop software in C++17 with Qt 5 and Qt 6 that controls and monitors field equipment: a shared library and more than ten applications.</li>
 <li>Move the build from qmake to CMake in a code base that supports Qt 5 and Qt 6 side by side, with both builds giving the same output; shorten builds with ccache and lld; convert classes to the PIMPL idiom.</li>
@@ -53,7 +56,7 @@
 </article>
 <article class="post">
 <header><h3>Software Engineer</h3><p class="when">August 2022 – December 2023</p></header>
-<p style="margin-top:0" class="with">Software company, Istanbul</p>
+<p class="with">ICterra Information and Communication Technologies, Istanbul</p>
 <ul>
 <li>Developed the C++ and Qt interface of enterprise VoIP desk phones and their control systems on Linux.</li>
 <li>Object-oriented design, refactoring and unit tests in a C++ code base with more than 40 million lines.</li>
@@ -102,12 +105,27 @@
 <h2>Education</h2>
 <article class="post">
 <header><h3>MSc, Electronics Engineering</h3><p class="when">2026 – present</p></header>
-<p style="margin-top:0" class="with">Gebze Technical University</p>
-<p>Completed: Image Processing, Digital Signal Processing, Statistical Signal Processing, Pattern Recognition, Deep Learning and Applications. Fall 2026: Machine Learning for Signal Processing, Advanced C++ for Applied Sciences I.</p>
+<p class="with">Gebze Technical University</p>
+<p class="label">Completed courses</p>
+<ul class="courses">
+<li><span>CSE655</span> Deep Learning and Applications</li>
+<li><span>ELEC562</span> Statistical Signal Processing</li>
+<li><span>ELEC769</span> Pattern Recognition</li>
+<li><span>ELM567</span> Digital Signal Processing</li>
+<li><span>ELM568</span> Image Processing</li>
+<li><span>ELM591</span> Seminar I</li>
+<li><span>FBE501</span> Scientific Research Techniques and Publication Ethics</li>
+</ul>
+<p class="label">Fall 2026</p>
+<ul class="courses">
+<li><span>ELEC642</span> Machine Learning for Signal Processing</li>
+<li><span>ELM657</span> Advanced C++ for Applied Sciences I</li>
+<li><span>ELM599</span> Specialization Course</li>
+</ul>
 </article>
 <article class="post">
 <header><h3>BSc, Electrical and Electronics Engineering</h3><p class="when">2018 – 2022</p></header>
-<p style="margin-top:0" class="with">Zonguldak Bülent Ecevit University</p>
+<p class="with">Zonguldak Bülent Ecevit University</p>
 </article>
 </section>
 

@@ -1,0 +1,51 @@
+# A change in cv/cv-en.md or cv/cv-tr.md is enough: this writes the two CV pages
+# and prints their PDFs again, and then has the site published.
+name: CV
+
+on:
+  push:
+    branches: [main]
+    paths: ['cv/cv-*.md']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: cv
+
+jobs:
+  cv:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Write the pages
+        id: pages
+        run: |
+          python3 cv/render.py
+          if [ "$GITHUB_EVENT_NAME" = push ] && git diff --quiet; then
+            echo "The pages say this already."
+          else
+            echo "changed=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Print the PDFs
+        if: steps.pages.outputs.changed
+        run: python3 cv/render.py --pdf
+
+      - name: Publish
+        if: steps.pages.outputs.changed
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add cv tr/cv
+          git commit -m "CV: pages and PDFs from the Markdown"
+          git pull --rebase
+          git push
+          # A push made by a workflow does not start the site's own build.
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
