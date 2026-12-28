@@ -98,7 +98,9 @@
   }
   function toggle() {
     motor.on = !motor.on; motor.sum = motor.on ? motor.sum : 0; since = motor.on ? clock : null; steady = 0; watch();
-    power.textContent = motor.on ? words.stop : words.start; report(motor.on ? words.started : words.stopped); wire('power');
+    power.textContent = motor.on ? words.stop : words.start;
+    el('status').textContent = motor.on ? words.status : words.halted; panel.classList.toggle('halted', !motor.on);
+    report(motor.on ? words.started : words.stopped); wire('power');
     if (calm) { run(5); draw(); }
   }
   speed.addEventListener('input', () => changed('speed'));

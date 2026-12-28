@@ -22,7 +22,7 @@
 <link rel="icon" href="../favicon.svg?v=3" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=3">
 <link rel="preload" href="../home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home/home.css?v=41d458e8">
+<link rel="stylesheet" href="../home/home.css?v=9542bc3e">
 </head>
 <body>
 <a class="skip" href="#cpp">İçeriğe geç</a>
@@ -33,9 +33,9 @@
 <h1>Pamir Fesçioğlu</h1>
 <p>İstanbul'da yazılım mühendisiyim. C++ ve Qt ile masaüstü arayüzleri yapıyorum: cihazları kontrol eden, canlı veri çizen ve ağ üzerinden konuşan yazılımlar.</p>
 <p>İş dışında <a href="#phone">telefon uygulamaları</a> ve <a href="#station-shift">bir oyun</a> yapıyorum.</p>
-<div class="row"><a class="go main" href="#cpp">C++ projeleri</a><a class="go" href="../cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
+<div class="row"><a class="go main" href="#cpp">C++ projeleri</a><a class="go" href="cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
 </div>
-<section class="panel" aria-label="Motor paneli" data-unit="dev/dk" data-stop="Durdur" data-start="Başlat" data-aimed="Hedef {n} dev/dk" data-reached="{n} saniyede ulaştı" data-loaded="Yük {n}" data-stopped="Durduruldu" data-started="Başlatıldı"><p class="intro"><b>Bu tür ekranlar yazıyorum.</b> Ekran bir cihazı yönetir, verisini canlı çizer. Kaydırıcıyı oynat, motor ona uysun.</p><div class="win "><div class="bar"><span>Motor paneli</span><svg viewBox="0 0 74 12" width="74" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h10M32.500 1.500h9v9h-9zM63 1l10 10M73 1L63 11"/></svg></div><div class="work"><div class="knobs"><div class="w rpm" data-qt="QLabel" style="--i:0"><b data-is="rpm">1800</b> dev/dk</div><div class="w " data-qt="QSlider" style="--i:1"><label for="speed">Hedef hız</label><span class="now" data-is="speed-value" aria-hidden="true"></span><input type="range" id="speed" data-is="speed" min="0" max="3000" step="50" value="1800"></div><div class="w " data-qt="QSlider" style="--i:2"><label for="load">Yük</label><span class="now" data-is="load-value" aria-hidden="true"></span><input type="range" id="load" data-is="load" min="0" max="100" step="5" value="20"></div><div class="w " data-qt="QPushButton" style="--i:3"><button type="button" data-is="power">Durdur</button></div></div><div class="w plot" data-qt="Plot : QWidget" style="--i:4"><canvas data-is="plot" role="img" aria-label="Grafik: motorun son 12 saniyedeki hızı ve hedefi"></canvas><p class="key"><i></i>ölçülen<i class="dash"></i>hedef</p></div><div class="w log" data-qt="QListView" style="--i:5"><ul data-is="log" aria-label="Olaylar"></ul></div></div><div class="w status" data-qt="QStatusBar" style="--i:6"><i></i>Sanal motor, saniyede 50 ölçüm</div></div><div class="under"><p class="hint">Motor sanal, bu örnek de tarayıcında çalışıyor. Qt satırları böyle bir ekranın nasıl bağlandığını gösteriyor.</p><pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,
+<section class="panel" aria-label="Motor paneli" data-unit="dev/dk" data-stop="Durdur" data-start="Başlat" data-aimed="Hedef {n} dev/dk" data-reached="{n} saniyede ulaştı" data-loaded="Yük {n}" data-stopped="Durduruldu" data-started="Başlatıldı" data-status="Sanal motor, saniyede 50 ölçüm" data-halted="Motor durduruldu"><p class="intro"><b>Bu tür ekranlar yazıyorum.</b> Ekran bir cihazı yönetir, verisini canlı çizer. Kaydırıcıyı oynat, motor ona uysun.</p><div class="win "><div class="bar"><span>Motor paneli</span><svg viewBox="0 0 74 12" width="74" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h10M32.500 1.500h9v9h-9zM63 1l10 10M73 1L63 11"/></svg></div><div class="work"><div class="knobs"><div class="w rpm" data-qt="QLabel" style="--i:0"><b data-is="rpm">1800</b> dev/dk</div><div class="w " data-qt="QSlider" style="--i:1"><label for="speed">Hedef hız</label><span class="now" data-is="speed-value" aria-hidden="true"></span><input type="range" id="speed" data-is="speed" min="0" max="3000" step="50" value="1800"></div><div class="w " data-qt="QSlider" style="--i:2"><label for="load">Yük</label><span class="now" data-is="load-value" aria-hidden="true"></span><input type="range" id="load" data-is="load" min="0" max="100" step="5" value="20"></div><div class="w " data-qt="QPushButton" style="--i:3"><button type="button" data-is="power">Durdur</button></div></div><div class="w plot" data-qt="Plot : QWidget" style="--i:4"><canvas data-is="plot" role="img" aria-label="Grafik: motorun son 12 saniyedeki hızı ve hedefi"></canvas><p class="key"><i></i>ölçülen<i class="dash"></i>hedef</p></div><div class="w log" data-qt="QListView" style="--i:5"><ul data-is="log" aria-label="Olaylar"></ul></div></div><div class="w status" data-qt="QStatusBar" style="--i:6"><i></i><span data-is="status" role="status">Sanal motor, saniyede 50 ölçüm</span></div></div><div class="under"><p class="hint">Motor sanal, bu örnek de tarayıcında çalışıyor. Qt satırları böyle bir ekranın nasıl bağlandığını gösteriyor.</p><pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,
         <i>motor</i>, &amp;<b data-is="slot">Motor::setTarget</b>);</span>
 connect(<i>motor</i>, &amp;<b>Motor::measured</b>,
         <i>plot</i>,  &amp;<b>Plot::append</b>);</pre></div><svg class="ghost" viewBox="0 0 24 28" width="24" height="28" aria-hidden="true"><path d="M3 2v20l5.200-4.600 3.500 8.200 3.900-1.700-3.500-8H19z" fill="#fff" stroke="#14202e" stroke-width="1.800" stroke-linejoin="round"/></svg></section>
@@ -82,9 +82,9 @@ ID    NAME           PRIORITY  STATUS
 <div>
 <h2>CV</h2>
 <p>Elektrik-elektronik mühendisliği okudum, 2022'den beri C++ ve Qt ile çalışıyorum. Bir yandan Gebze Teknik Üniversitesi'nde elektronik mühendisliği yüksek lisansı yapıyorum; derslerimin çoğu görüntü ve sinyal işleme üzerine.</p>
-<div class="row"><a class="go main" href="../cv/">CV'yi oku (İngilizce)</a><a class="go" href="../cv/pamir-fescioglu-cv.pdf">PDF'i indir</a></div>
+<div class="row"><a class="go main" href="cv/">CV'yi oku</a><a class="go" href="cv/pamir-fescioglu-cv-tr.pdf">PDF'i indir</a></div>
 </div>
-<ul class="path"><li><span>2024 – bugün</span><b>Mühendis, C++ ve Qt</b><em>Saha cihazlarını kontrol eden ve izleyen masaüstü yazılımları</em></li><li><span>2022 – 2023</span><b>Yazılım mühendisi, C++ ve Qt</b><em>Linux üzerinde kurumsal VoIP masa telefonları</em></li><li><span>2024 – bugün</span><b>Yüksek lisans, elektronik mühendisliği</b><em>Gebze Teknik Üniversitesi</em></li><li><span>2018 – 2022</span><b>Lisans, elektrik-elektronik mühendisliği</b><em>Zonguldak Bülent Ecevit Üniversitesi</em></li></ul>
+<ul class="path"><li><span>2024 – bugün</span><b>Mühendis, C++ ve Qt</b><em>Saha cihazlarını kontrol eden ve izleyen masaüstü yazılımları</em></li><li><span>2022 – 2023</span><b>Yazılım mühendisi, C++ ve Qt</b><em>Linux üzerinde kurumsal VoIP masa telefonları</em></li><li><span>2026 – bugün</span><b>Yüksek lisans, elektronik mühendisliği</b><em>Gebze Teknik Üniversitesi</em></li><li><span>2018 – 2022</span><b>Lisans, elektrik-elektronik mühendisliği</b><em>Zonguldak Bülent Ecevit Üniversitesi</em></li></ul>
 </div></section>
 
 <section id="phone">
@@ -112,7 +112,7 @@ ID    NAME           PRIORITY  STATUS
 <p>Pamir Fesçioğlu, İstanbul. Bu sitede çerez ve izleyici yok.</p>
 <p class="links"><a href="https://github.com/Pamirus">GitHub</a><a href="https://www.linkedin.com/in/zekipamir">LinkedIn</a><a href="https://github.com/Pamirus/Pamirus.github.io">Bu sitenin kaynağı</a></p>
 </div></footer>
-<script src="../home/panel.js?v=d6548458"></script>
+<script src="../home/panel.js?v=5d610cde"></script>
 <script>
 {
   // The menu scrolls without leaving the section in the address: opening the page again starts at the top.

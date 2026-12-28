@@ -3,8 +3,9 @@
 
     python3 home/render.py
 
-The texts are in TEXT below, one dictionary per language. The CV (cv/index.html)
-is written by hand; its PDF is that page printed from a browser (A4, no headers).
+The texts are in TEXT below, one dictionary per language. The CV (cv/index.html
+and tr/cv/index.html) is written by hand; each PDF is its page printed from a browser
+(A4, no headers).
 """
 
 import hashlib
@@ -26,7 +27,7 @@ TEXT = {
         "lead": "I am a software engineer in Istanbul. I build desktop interfaces in C++ and Qt: software that controls "
                 "devices, draws live data and talks over the network.",
         "panel": {"title": "Motor panel", "speed": "Target", "load": "Load", "stop": "Stop", "start": "Start",
-                  "unit": "rpm", "measured": "measured", "target": "target", "status": "Simulated motor, 50 samples a second",
+                  "unit": "rpm", "measured": "measured", "target": "target", "status": "Simulated motor, 50 samples a second", "halted": "Motor stopped",
                   "plot": "Chart: the motor's speed over the last 12 seconds, next to its target", "log": "Events",
                   "aimed": "Target {n} rpm", "reached": "Reached in {n} s", "loaded": "Load {n}", "stopped": "Stopped",
                   "started": "Started",
@@ -73,10 +74,11 @@ TEXT = {
                 "doing a master's in electronics engineering at Gebze Technical University; most of my courses are on "
                 "image and signal processing.",
         "cv_read": "Read the CV",
+        "cv_file": "pamir-fescioglu-cv.pdf",
         "cv_pdf": "Download the PDF",
         "cv_rows": [("2024 – today", "Engineer, C++ and Qt", "Desktop software that controls and monitors field equipment"),
                     ("2022 – 2023", "Software engineer, C++ and Qt", "Enterprise VoIP desk phones, on Linux"),
-                    ("2024 – today", "MSc, electronics engineering", "Gebze Technical University"),
+                    ("2026 – today", "MSc, electronics engineering", "Gebze Technical University"),
                     ("2018 – 2022", "BSc, electrical and electronics engineering", "Zonguldak Bülent Ecevit University")],
         "apps": "Apps",
         "apps_1": "I make and publish these on my own, outside work.",
@@ -116,7 +118,7 @@ TEXT = {
         "lead": "İstanbul'da yazılım mühendisiyim. C++ ve Qt ile masaüstü arayüzleri yapıyorum: cihazları kontrol eden, "
                 "canlı veri çizen ve ağ üzerinden konuşan yazılımlar.",
         "panel": {"title": "Motor paneli", "speed": "Hedef hız", "load": "Yük", "stop": "Durdur", "start": "Başlat",
-                  "unit": "dev/dk", "measured": "ölçülen", "target": "hedef", "status": "Sanal motor, saniyede 50 ölçüm",
+                  "unit": "dev/dk", "measured": "ölçülen", "target": "hedef", "status": "Sanal motor, saniyede 50 ölçüm", "halted": "Motor durduruldu",
                   "plot": "Grafik: motorun son 12 saniyedeki hızı ve hedefi", "log": "Olaylar",
                   "aimed": "Hedef {n} dev/dk", "reached": "{n} saniyede ulaştı", "loaded": "Yük {n}", "stopped": "Durduruldu",
                   "started": "Başlatıldı",
@@ -162,11 +164,12 @@ TEXT = {
         "cv_1": "Elektrik-elektronik mühendisliği okudum, 2022'den beri C++ ve Qt ile çalışıyorum. Bir yandan Gebze Teknik "
                 "Üniversitesi'nde elektronik mühendisliği yüksek lisansı yapıyorum; derslerimin çoğu görüntü ve sinyal "
                 "işleme üzerine.",
-        "cv_read": "CV'yi oku (İngilizce)",
+        "cv_read": "CV'yi oku",
+        "cv_file": "pamir-fescioglu-cv-tr.pdf",
         "cv_pdf": "PDF'i indir",
         "cv_rows": [("2024 – bugün", "Mühendis, C++ ve Qt", "Saha cihazlarını kontrol eden ve izleyen masaüstü yazılımları"),
                     ("2022 – 2023", "Yazılım mühendisi, C++ ve Qt", "Linux üzerinde kurumsal VoIP masa telefonları"),
-                    ("2024 – bugün", "Yüksek lisans, elektronik mühendisliği", "Gebze Teknik Üniversitesi"),
+                    ("2026 – bugün", "Yüksek lisans, elektronik mühendisliği", "Gebze Teknik Üniversitesi"),
                     ("2018 – 2022", "Lisans, elektrik-elektronik mühendisliği", "Zonguldak Bülent Ecevit Üniversitesi")],
         "apps": "Uygulamalar",
         "apps_1": "Bunları iş dışında, tek başıma yapıp yayımlıyorum.",
@@ -231,14 +234,14 @@ def panel(t):
                  f'<p class="key"><i></i>{w["measured"]}<i class="dash"></i>{w["target"]}</p>', "plot")
         + widget("QListView", 5, f'<ul data-is="log" aria-label="{w["log"]}"></ul>', "log")
         + "</div>"
-        + widget("QStatusBar", 6, f'<i></i>{w["status"]}', "status")
+        + widget("QStatusBar", 6, f'<i></i><span data-is="status" role="status">{w["status"]}</span>', "status")
     )
     code = (
         '<pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,\n'
         '        <i>motor</i>, &amp;<b data-is="slot">Motor::setTarget</b>);</span>\n'
         'connect(<i>motor</i>, &amp;<b>Motor::measured</b>,\n        <i>plot</i>,  &amp;<b>Plot::append</b>);</pre>'
     )
-    words = "".join(f' data-{key}="{w[key]}"' for key in ("unit", "stop", "start", "aimed", "reached", "loaded", "stopped", "started"))
+    words = "".join(f' data-{key}="{w[key]}"' for key in ("unit", "stop", "start", "aimed", "reached", "loaded", "stopped", "started", "status", "halted"))
     return (
         f'<section class="panel" aria-label="{w["title"]}"{words}><p class="intro">{w["intro"]}</p>' + window(w["title"], body)
         + f'<div class="under"><p class="hint">{w["hint"]}</p>{code}</div>'
@@ -382,7 +385,7 @@ def page(lang):
 <h1>Pamir Fesçioğlu</h1>
 <p>{t["lead"]}</p>
 <p>{t["also"]}</p>
-<div class="row"><a class="go main" href="#cpp">{t["see"]}</a><a class="go" href="{up}cv/">CV</a><a class="go" href="{GITHUB}">GitHub</a><a class="go" href="{LINKEDIN}">LinkedIn</a></div>
+<div class="row"><a class="go main" href="#cpp">{t["see"]}</a><a class="go" href="cv/">CV</a><a class="go" href="{GITHUB}">GitHub</a><a class="go" href="{LINKEDIN}">LinkedIn</a></div>
 </div>
 {panel(t)}
 </div>
@@ -398,7 +401,7 @@ def page(lang):
 <div>
 <h2>{t["cv"]}</h2>
 <p>{t["cv_1"]}</p>
-<div class="row"><a class="go main" href="{up}cv/">{t["cv_read"]}</a><a class="go" href="{up}cv/pamir-fescioglu-cv.pdf">{t["cv_pdf"]}</a></div>
+<div class="row"><a class="go main" href="cv/">{t["cv_read"]}</a><a class="go" href="cv/{t["cv_file"]}">{t["cv_pdf"]}</a></div>
 </div>
 <ul class="path">{rows}</ul>
 </div></section>

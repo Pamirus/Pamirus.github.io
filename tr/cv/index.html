@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pamir Fesçioğlu, CV</title>
+<meta name="description" content="Pamir Fesçioğlu'nun özgeçmişi: C++ ve Qt ile çalışan elektrik-elektronik mühendisi.">
+<meta name="author" content="Pamir Fesçioğlu">
+<meta name="theme-color" content="#124f98">
+<link rel="canonical" href="https://pamirus.github.io/tr/cv/">
+<link rel="alternate" hreflang="en" href="https://pamirus.github.io/cv/">
+<link rel="alternate" hreflang="tr" href="https://pamirus.github.io/tr/cv/">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Pamir Fesçioğlu, CV">
+<meta property="og:description" content="C++ ve Qt ile çalışan elektrik-elektronik mühendisi.">
+<meta property="og:url" content="https://pamirus.github.io/tr/cv/">
+<meta property="og:image" content="https://pamirus.github.io/home/img/og.jpg">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="32x32">
+<link rel="icon" href="../../favicon.svg?v=3" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="../../home/home.css">
+<link rel="stylesheet" href="../../cv/cv.css">
+</head>
+<body>
+<header class="top-bar"><div class="in">
+<nav class="top"><a href="../">Ana sayfa</a><span><a href="../../cv/" hreflang="en" lang="en">English</a><a href="pamir-fescioglu-cv-tr.pdf">PDF'i indir</a></span></nav>
+<h1>Pamir Fesçioğlu</h1>
+<p>Elektrik-elektronik mühendisi. C++, Qt ve QML, Linux. İstanbul.</p>
+<p class="contact"><a href="https://pamirus.github.io/tr/">pamirus.github.io</a><a href="https://github.com/Pamirus">github.com/Pamirus</a><a href="https://www.linkedin.com/in/zekipamir">linkedin.com/in/zekipamir</a></p>
+</div></header>
+
+<main class="wrap"><div class="sheet">
+
+<section>
+<p>Dört yıldır C++ ve Qt (Widgets ve QML) ile çalışan bir mühendisim. Çoğunlukla Linux üzerinde, grafik arayüzü olan, çok thread'li ve ağ üzerinden haberleşen masaüstü ve gömülü yazılımlar geliştiriyorum. Biri 40 milyon satırı aşan büyük C++ kod tabanlarında özellik geliştirdim, refactoring yaptım, birim testleri yazdım ve CI otomasyonunda çalıştım. Yüksek lisans derslerim görüntü işleme, derin öğrenme ve sayısal işaret işleme üzerine. İlgi alanlarım otonom platformlar, yer kontrol yazılımları ve faydalı yük kontrolü; Qt ve QML ile yazdığım yer kontrol istasyonu prototipi <a href="https://github.com/Pamirus/mini-gcs">mini-gcs</a> bu ilgiden doğdu.</p>
+</section>
+
+<section>
+<h2>Deneyim</h2>
+<article class="post">
+<header><h3>Elektrik-Elektronik Mühendisi (Yazılım Geliştirme)</h3><p class="when">Haziran 2024 – devam ediyor</p></header>
+<p style="margin-top:0" class="with">Endüstriyel elektronik şirketi, Türkiye</p>
+<ul>
+<li>Saha cihazlarını kontrol eden ve izleyen masaüstü yazılımlarının C++17, Qt 5 ve Qt 6 ile geliştirilmesi ve bakımı: ortak bir kütüphane ve ondan fazla uygulama.</li>
+<li>Qt 5 ile Qt 6'yı yan yana destekleyen kod tabanının qmake'ten CMake'e, iki derleme de aynı çıktıyı verecek biçimde taşınması; derlemelerin ccache ve lld ile kısaltılması; sınıfların PIMPL yapısına geçirilmesi.</li>
+<li>Seri port ve HID üzerinden ikili protokollerle (çerçeveleme, onay, yeniden gönderme) cihaz haberleşmesi; bağlantı kopması ve yeniden bağlanma hatalarının giderilmesi; gerçek donanımın yerine kullanılan bir sanal cihaz; firmware güncelleme akışı.</li>
+<li>Saha verisini sürümler arasında okunabilir tutan sürümlü bir ikili dosya biçimi; checksum testleriyle kilitlendi, gerçek iş verisiyle doğrulandı.</li>
+<li>Hızlı veri akışlarının Qwt ile canlı çizilmesi; yavaş bağlantılarda uzaktan izleme sağlayan WebSocket sunucusunda geri basınç ve zaman aşımı hatalarının giderilmesi; MQTT ve REST ile veri aktarımı.</li>
+<li>ctest ile çalışan Qt Test paketleri; ThreadSanitizer ile bulunan veri yarışları; Gherkin senaryolarıyla yazılmış otomatik uçtan uca arayüz testleri.</li>
+<li>MSYS2 ile Windows kurulum paketleri, Linux .deb paketleri, GitLab'de sürümler ve sürüm notları.</li>
+</ul>
+<p class="with">C++17, Qt 5 ve 6, CMake, qmake, Qwt, HID, UART, SQLite, MQTT, GitLab CI, Docker, MSYS2</p>
+</article>
+<article class="post">
+<header><h3>Yazılım Mühendisi</h3><p class="when">Ağustos 2022 – Aralık 2023</p></header>
+<p style="margin-top:0" class="with">Yazılım şirketi, İstanbul</p>
+<ul>
+<li>Kurumsal VoIP masa telefonlarının ve kontrol sistemlerinin C++ ve Qt arayüzünün Linux üzerinde geliştirilmesi.</li>
+<li>40 milyon satırı aşan bir C++ kod tabanında nesne yönelimli tasarım, refactoring ve birim testleri.</li>
+<li>VoIP ve SIP için soket programlamaya dayanan yazılım bileşenleri.</li>
+<li>Jenkins ve FitNesse ile sürekli entegrasyonun yürütülmesi; uluslararası ekiplerle İngilizce çalışma.</li>
+</ul>
+<p class="with">C++11, Qt 4.8, Linux, SIP, Jenkins, Git, FitNesse</p>
+</article>
+</section>
+
+<section>
+<h2>Projeler</h2>
+<article class="post">
+<header><h3><a href="https://github.com/Pamirus/mini-gcs">mini-gcs</a></h3><p>Qt 6, QML, C++20</p></header>
+<p>UDP üzerinden haberleşen bir yer kontrol istasyonu prototipi ve ayrı bir İHA simülatörü. Yapay ufuk ve telemetri, harita üzerinde görev planlama, tarama rotası ve geofence, uçuş kaydı ve yeniden oynatma. CRC16, sıra numarası, onay ve yeniden gönderme içeren ikili protokol; %30 paket kaybıyla test edildi. Ağ kendi thread'inde; gerçek UDP üzerinde entegrasyon testi de içeren Qt Test paketleri; GitHub Actions ile CI.</p>
+</article>
+<article class="post">
+<header><h3><a href="https://github.com/Pamirus/pixelforge">pixelforge</a></h3><p>C++20, CMake</p></header>
+<p>Komut satırında çalışan fotoğraf filtreleri; düz C'den C++20'ye, her biri git etiketiyle işaretli on iki aşamada yeniden yazıldı ve her aşama aynı 4K fotoğrafta ölçüldü. Sonuçlardan bazıları: düzlemsel piksel düzeni gri tonlamayı 2,4 kat, 8 bit aritmetik parlaklığı 3,6 kat, thread başına sayaçlar histogramı 2,6 kat hızlandırdı; atomik sayaçlar ise histogramı 16 kata kadar yavaşlattı. Google Benchmark, vektörleştirme raporları ve assembly, GoogleTest, adres, tanımsız davranış ve thread sanitizer'ları; Ubuntu'da GCC, macOS'ta Clang ile CI.</p>
+</article>
+<article class="post">
+<header><h3><a href="https://github.com/Pamirus/mini-job-scheduler">mini-job-scheduler</a></h3><p>C++14, CMake</p></header>
+<p>Konsolda çalışan iş zamanlayıcı: thread güvenli öncelik kuyruğu, işçi thread'ler, PIMPL ve Command deseni.</p>
+</article>
+<article class="post">
+<header><h3><a href="https://github.com/Pamirus/flappy-bird">flappy-bird</a></h3><p>Qt 5 Widgets</p></header>
+<p>QGraphicsScene ile 2D oyun: zamanlayıcıyla yürüyen animasyon ve çarpışma algılama.</p>
+</article>
+</section>
+
+<section>
+<h2>Yetkinlikler</h2>
+<dl class="skills">
+<div><dt>Diller</dt><dd>C++ (C++98'den C++20'ye), C, Java, Python (temel)</dd></div>
+<div><dt>Qt ve derleme</dt><dd>Qt 5 ve 6 (Widgets, QML ve Qt Quick, model/view, Qt Test), Qwt, CMake, qmake, ccache, lld</dd></div>
+<div><dt>Sistem</dt><dd>Linux (Ubuntu, Debian), POSIX, çok thread'li programlama, soketler, seri port ve HID cihazları, hem Windows hem Linux için yazılım</dd></div>
+<div><dt>Ağ</dt><dd>UDP ve TCP, ikili protokol tasarımı (çerçeveleme, CRC, onay ve yeniden gönderme), WebSocket, MQTT, REST, SIP ve VoIP</dd></div>
+<div><dt>Tasarım</dt><dd>Nesne yönelimli tasarım, tasarım desenleri ve deyimleri (Command, Observer, PIMPL), veri yapıları ve algoritmalar</dd></div>
+<div><dt>Test</dt><dd>Qt Test, GoogleTest, ctest, FitNesse, Gherkin ile uçtan uca testler, ThreadSanitizer, AddressSanitizer, clang-tidy</dd></div>
+<div><dt>Araçlar</dt><dd>Git, GitLab CI, GitHub Actions, Jenkins, Gerrit, Docker, MSYS2, .deb paketleme, SQLite, Jira, Confluence, Doxygen, PlantUML</dd></div>
+<div><dt>Görüntü işleme</dt><dd>OpenCV, görüntü işleme, örüntü tanıma, makine öğrenmesi (yüksek lisans derslerinde)</dd></div>
+</dl>
+</section>
+
+<section>
+<h2>Eğitim</h2>
+<article class="post">
+<header><h3>Yüksek lisans, Elektronik Mühendisliği</h3><p class="when">2026 – devam ediyor</p></header>
+<p style="margin-top:0" class="with">Gebze Teknik Üniversitesi</p>
+<p>Tamamlanan dersler: Görüntü İşleme, Sayısal İşaret İşleme, İstatistiksel İşaret İşleme, Örüntü Tanıma, Derin Öğrenme ve Uygulamaları. 2026 güz: Sinyal İşleme için Makine Öğrenmesi, Uygulamalı Bilimlerde İleri C++ Kullanım Biçimleri I.</p>
+</article>
+<article class="post">
+<header><h3>Lisans, Elektrik-Elektronik Mühendisliği</h3><p class="when">2018 – 2022</p></header>
+<p style="margin-top:0" class="with">Zonguldak Bülent Ecevit Üniversitesi</p>
+</article>
+</section>
+
+<section>
+<h2>Yabancı dil</h2>
+<p>İngilizce (ileri, B2 – C1: teknik doküman, uluslararası ekiplerle yazılı ve sözlü çalışma). Ana dilim Türkçe.</p>
+</section>
+
+</div></main>
+<footer class="band end screen"><div class="in" style="max-width:900px"><p><a href="../">Ana sayfaya dön</a></p><p><a href="pamir-fescioglu-cv-tr.pdf">PDF'i indir</a></p></div></footer>
+</body>
+</html>
