@@ -7,7 +7,6 @@ The texts are in TEXT below, one dictionary per language. The CV (cv/index.html)
 is written by hand; its PDF is that page printed from a browser (A4, no headers).
 """
 
-import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,8 +22,14 @@ TEXT = {
         "skip": "Skip to the content",
         "nav": [("#projects", "Projects"), ("#cv", "CV"), ("#apps", "Apps")],
         "other": ("tr/", "tr", "Türkçe"),
-        "lead": "I am a software engineer in Istanbul. I write desktop software in C++ and Qt that controls devices, "
-                "draws live data and talks over the network.",
+        "lead": "I am a software engineer in Istanbul. I build desktop interfaces in C++ and Qt: software that controls "
+                "devices, draws live data and talks over the network.",
+        "panel": {"title": "Motor panel", "speed": "Target", "load": "Load", "stop": "Stop", "start": "Start",
+                  "unit": "rpm", "measured": "measured", "target": "target", "status": "Simulated motor, 50 samples a second",
+                  "plot": "Chart: the motor's speed over the last 12 seconds, next to its target", "log": "Events",
+                  "aimed": "Target {n} rpm", "reached": "Reached in {n} s", "loaded": "Load {n}", "stopped": "Stopped",
+                  "started": "Started",
+                  "hint": "Try the sliders. This small one runs in your browser; the real ones, below, are in C++ and Qt."},
         "also": "Outside work I make <a href=\"#apps\">phone apps</a> and <a href=\"#station-shift\">a game</a>.",
         "see": "C++ projects",
         "projects": "C++ and Qt projects",
@@ -105,8 +110,14 @@ TEXT = {
         "skip": "İçeriğe geç",
         "nav": [("#projects", "Projeler"), ("#cv", "CV"), ("#apps", "Uygulamalar")],
         "other": ("../", "en", "English"),
-        "lead": "İstanbul'da yaşayan bir yazılım mühendisiyim. C++ ve Qt ile cihazları kontrol eden, canlı veriyi ekrana "
-                "çizen, ağ üzerinden haberleşen masaüstü yazılımları geliştiriyorum.",
+        "lead": "İstanbul'da yazılım mühendisiyim. C++ ve Qt ile masaüstü arayüzleri yapıyorum: cihazları kontrol eden, "
+                "canlı veri çizen ve ağ üzerinden konuşan yazılımlar.",
+        "panel": {"title": "Motor paneli", "speed": "Hedef hız", "load": "Yük", "stop": "Durdur", "start": "Başlat",
+                  "unit": "dev/dk", "measured": "ölçülen", "target": "hedef", "status": "Sanal motor, saniyede 50 ölçüm",
+                  "plot": "Grafik: motorun son 12 saniyedeki hızı ve hedefi", "log": "Olaylar",
+                  "aimed": "Hedef {n} dev/dk", "reached": "{n} saniyede ulaştı", "loaded": "Yük {n}", "stopped": "Durduruldu",
+                  "started": "Başlatıldı",
+                  "hint": "Kaydırıcıları oynat. Bu küçük örnek tarayıcında çalışıyor; C++ ve Qt ile yazdığım gerçekleri aşağıda."},
         "also": "İş dışında <a href=\"#apps\">telefon uygulamaları</a> ve <a href=\"#station-shift\">bir oyun</a> yapıyorum.",
         "see": "C++ projeleri",
         "projects": "C++ ve Qt projeleri",
@@ -183,48 +194,56 @@ TEXT = {
 }
 
 
-def dial():
-    """The two drawings of the attitude indicator: the part that turns with the horizon and the part that does not."""
-    lines = []
-    for deg in (5, 10, 15, 20):
-        y = deg * 7.4
-        half = 52 if deg % 10 == 0 else 26
-        for sign in (-1, 1):
-            lines.append(f'<path d="M{-half} {sign * y:.0f}H{half}"/>')
-            if deg % 10 == 0:
-                lines += [f'<text x="{side * (half + 16)}" y="{sign * y + 5:.0f}">{deg}</text>' for side in (-1, 1)]
-    turning = (
-        '<svg class="dial turn" viewBox="-250 -250 500 500"><g fill="none" stroke="#fff" stroke-width="2.6">'
-        + "".join(p for p in lines if p.startswith("<path"))
-        + '</g><g fill="#fff" font-size="14" font-weight="500" text-anchor="middle">'
-        + "".join(t for t in lines if t.startswith("<text"))
-        + '</g><path fill="#fff" d="M0 -203l-10 17h20z"/></svg>'
+def window(title, body, kind=""):
+    """A desktop window: the title bar with its three buttons, and what is in it."""
+    return (
+        f'<div class="win {kind}"><div class="bar"><span>{title}</span>'
+        '<svg viewBox="0 0 74 12" width="74" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">'
+        '<path d="M1 6h10M32.500 1.500h9v9h-9zM63 1l10 10M73 1L63 11"/></svg></div>' + body + "</div>"
     )
-    ticks = []
-    for deg in (-60, -45, -30, -20, -10, 0, 10, 20, 30, 45, 60):
-        a = math.radians(deg)
-        long = 24 if abs(deg) in (0, 30, 60) else 14
-        x1, y1 = 208 * math.sin(a), -208 * math.cos(a)
-        x2, y2 = (208 + long) * math.sin(a), -(208 + long) * math.cos(a)
-        ticks.append(f"M{x1:.1f} {y1:.1f}L{x2:.1f} {y2:.1f}")
-    a = math.radians(60)
-    arc = f"M{-208 * math.sin(a):.1f} {-208 * math.cos(a):.1f}A208 208 0 0 1 {208 * math.sin(a):.1f} {-208 * math.cos(a):.1f}"
-    fixed = (
-        f'<svg class="dial" viewBox="-250 -250 500 500" fill="none" stroke-linecap="round" stroke-linejoin="round">'
-        f'<path stroke="#fff" stroke-width="2.6" d="{arc}{"".join(ticks)}"/>'
-        '<g stroke="#14202e" stroke-width="13"><path d="M-172 0h92l24 22M172 0H80L56 22"/></g>'
-        '<g stroke="#ffc21a" stroke-width="7"><path d="M-172 0h92l24 22M172 0H80L56 22"/></g>'
-        '<circle r="8" fill="#ffc21a" stroke="#14202e" stroke-width="3"/></svg>'
+
+
+def panel(t):
+    """The interface on the first screen. home/panel.js brings it to life."""
+    w = t["panel"]
+
+    def widget(qt, order, body, kind=""):
+        return f'<div class="w {kind}" data-qt="{qt}" style="--i:{order}">{body}</div>'
+
+    def slider(name, label, value, highest, step):
+        return (
+            f'<label for="{name}">{label}</label><span class="now" data-is="{name}-value" aria-hidden="true"></span>'
+            f'<input type="range" id="{name}" data-is="{name}" min="0" max="{highest}" step="{step}" value="{value}">'
+        )
+
+    body = (
+        '<div class="work"><div class="knobs">'
+        + widget("QLabel", 0, f'<b data-is="rpm">1800</b> {w["unit"]}', "rpm")
+        + widget("QSlider", 1, slider("speed", w["speed"], 1800, 3000, 50))
+        + widget("QSlider", 2, slider("load", w["load"], 20, 100, 5))
+        + widget("QPushButton", 3, f'<button type="button" data-is="power">{w["stop"]}</button>')
+        + "</div>"
+        + widget("Plot : QWidget", 4, f'<canvas data-is="plot" role="img" aria-label="{w["plot"]}"></canvas>'
+                 f'<p class="key"><i></i>{w["measured"]}<i class="dash"></i>{w["target"]}</p>', "plot")
+        + widget("QListView", 5, f'<ul data-is="log" aria-label="{w["log"]}"></ul>', "log")
+        + "</div>"
+        + widget("QStatusBar", 6, f'<i></i>{w["status"]}', "status")
     )
-    return turning + fixed
+    code = (
+        '<pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,\n'
+        '        <i>motor</i>, &amp;<b data-is="slot">Motor::setTarget</b>);</span>\n'
+        'connect(<i>motor</i>, &amp;<b>Motor::measured</b>,\n        <i>plot</i>,  &amp;<b>Plot::append</b>);</pre>'
+    )
+    words = "".join(f' data-{key}="{w[key]}"' for key in ("unit", "stop", "start", "aimed", "reached", "loaded", "stopped", "started"))
+    return (
+        f'<section class="panel" aria-label="{w["title"]}"{words}>' + window(w["title"], body)
+        + f'<p class="hint">{w["hint"]}</p>{code}'
+        '<svg class="ghost" viewBox="0 0 24 28" width="24" height="28" aria-hidden="true"><path d="M3 2v20l5.200-4.600 3.500 8.200 3.900-1.700-3.500-8H19z" fill="#fff" stroke="#14202e" stroke-width="1.800" stroke-linejoin="round"/></svg></section>'
+    )
 
 
 SCRIPT = """<script>
 {
-  // The horizon leans a little towards the pointer.
-  const view = document.querySelector('.view');
-  if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches)
-    addEventListener('pointermove', e => view.style.setProperty('--bank', (e.clientX / innerWidth * 18 - 17).toFixed(1) + 'deg'), { passive: true });
   // The game's video plays only while it is on screen, and never for people who prefer less motion.
   const film = document.querySelector('video.film');
   if (film && matchMedia('(prefers-reduced-motion:no-preference)').matches)
@@ -242,7 +261,7 @@ def head(lang, t, path, up):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{t["title"]}</title>
 <meta name="description" content="{t["description"]}">
-<meta name="theme-color" content="#0b3568">
+<meta name="theme-color" content="#0b2850">
 <link rel="canonical" href="{url}">
 <link rel="alternate" hreflang="en" href="{SITE}">
 <link rel="alternate" hreflang="tr" href="{SITE}tr/">
@@ -332,13 +351,15 @@ def page(lang):
 <body>
 <a class="skip" href="#projects">{t["skip"]}</a>
 <header class="hero">
-<div class="view" aria-hidden="true"><div class="world sky"></div>{dial()}</div>
 <nav class="top">{nav}<a href="{other[0]}" hreflang="{other[1]}" lang="{other[1]}">{other[2]}</a></nav>
+<div class="first">
 <div class="hello">
 <h1>Pamir Fesçioğlu</h1>
 <p>{t["lead"]}</p>
 <p>{t["also"]}</p>
 <div class="row"><a class="go main" href="#projects">{t["see"]}</a><a class="go" href="{up}cv/">CV</a><a class="go" href="{GITHUB}">GitHub</a><a class="go" href="{LINKEDIN}">LinkedIn</a></div>
+</div>
+{panel(t)}
 </div>
 </header>
 
@@ -378,10 +399,11 @@ def page(lang):
 </section>
 </main>
 
-<footer class="band ground"><div class="in">
+<footer class="band end"><div class="in">
 <p>{t["foot"]}</p>
 <p class="links"><a href="{GITHUB}">GitHub</a><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}/Pamirus.github.io">{t["source"]}</a></p>
 </div></footer>
+<script src="{up}home/panel.js"></script>
 {SCRIPT}
 </body>
 </html>
@@ -390,6 +412,13 @@ def page(lang):
 
 def not_found():
     # Served for every missing address of the whole site, so all links are absolute.
+    box = window(
+        "404",
+        '<div class="ask"><h1>Page not found</h1>'
+        '<p>There is no page at this address. <span lang="tr">Bu adreste bir sayfa yok.</span></p>'
+        '<div class="row"><a class="go" href="/tr/" lang="tr">Ana sayfa</a><a class="go main" href="/">Home page</a></div></div>',
+        "box",
+    )
     return f"""<!doctype html>
 <html lang="en">
 <head>
@@ -402,12 +431,7 @@ def not_found():
 </head>
 <body>
 <main class="hero lost">
-<div class="view" aria-hidden="true"><div class="world sky"></div>{dial()}</div>
-<div class="hello">
-<h1>Page not found</h1>
-<p>There is no page at this address. <span lang="tr">Bu adreste bir sayfa yok.</span></p>
-<div class="row"><a class="go main" href="/">Home page</a><a class="go" href="/tr/" lang="tr">Ana sayfa</a></div>
-</div>
+{box}
 </main>
 </body>
 </html>
