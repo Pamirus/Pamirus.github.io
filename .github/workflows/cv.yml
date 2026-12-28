@@ -47,5 +47,5 @@ jobs:
           git commit -m "CV: pages and PDFs from the Markdown"
           git pull --rebase
           git push
-          # A push made by a workflow does not start the site's own build.
+          # The site is not always built after a workflow's own push: ask for it.
           gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"

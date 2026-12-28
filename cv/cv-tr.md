@@ -1,6 +1,6 @@
 <!--
 Bu dosyayı düzenleyip kaydet (GitHub'da: Commit changes). https://pamirus.github.io/tr/cv/ sayfası
-ve PDF'i yaklaşık üç dakika içinde buradan yeniden yazılır.
+ve PDF'i birkaç dakika içinde buradan yeniden yazılır.
 "### Başlık | sağdaki yazı" satırı bir iş ya da projedir; tamamı *yıldız* içindeki satır küçük gri yazıdır.
 İngilizce CV cv-en.md dosyasında: bir değişiklik ikisine de yazılır.
 -->

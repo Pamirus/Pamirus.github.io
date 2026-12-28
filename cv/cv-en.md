@@ -1,6 +1,6 @@
 <!--
 Edit this file and save it (on GitHub: Commit changes). The page https://pamirus.github.io/cv/
-and its PDF are then written again from it, in about three minutes.
+and its PDF are then written again from it, in a few minutes.
 A line "### Title | on the right" is a job or a project; a line all in *stars* is the small grey text.
 The Turkish CV is cv-tr.md: a change goes into both.
 -->
@@ -21,7 +21,7 @@ Engineer with four years of professional C++ and Qt (Widgets and QML). I build m
 
 ### Electrical and Electronics Engineer (Software Development) | June 2024 – present
 
-*Antsis Elektronik, Gebze, Kocaeli, Türkiye*
+*Antsis Elektronik, Kocaeli, Türkiye*
 
 - Develop and maintain desktop software in C++17 with Qt 5 and Qt 6 that controls and monitors field equipment: a shared library and more than ten applications.
 - Move the build from qmake to CMake in a code base that supports Qt 5 and Qt 6 side by side, with both builds giving the same output; shorten builds with ccache and lld; convert classes to the PIMPL idiom.
