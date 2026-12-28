@@ -7,6 +7,7 @@ The texts are in TEXT below, one dictionary per language. The CV (cv/index.html)
 is written by hand; its PDF is that page printed from a browser (A4, no headers).
 """
 
+import hashlib
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -240,7 +241,7 @@ def panel(t):
     words = "".join(f' data-{key}="{w[key]}"' for key in ("unit", "stop", "start", "aimed", "reached", "loaded", "stopped", "started"))
     return (
         f'<section class="panel" aria-label="{w["title"]}"{words}><p class="intro">{w["intro"]}</p>' + window(w["title"], body)
-        + f'<p class="hint">{w["hint"]}</p>{code}'
+        + f'<div class="under"><p class="hint">{w["hint"]}</p>{code}</div>'
         '<svg class="ghost" viewBox="0 0 24 28" width="24" height="28" aria-hidden="true"><path d="M3 2v20l5.200-4.600 3.500 8.200 3.900-1.700-3.500-8H19z" fill="#fff" stroke="#14202e" stroke-width="1.800" stroke-linejoin="round"/></svg></section>'
     )
 
@@ -262,6 +263,11 @@ SCRIPT = """<script>
     new IntersectionObserver(([it]) => it.isIntersecting ? film.play().catch(() => {}) : film.pause(), { threshold: .4 }).observe(film);
 }
 </script>"""
+
+
+def version(name):
+    # In the address, so that nobody gets a new page with an old style sheet.
+    return hashlib.sha1((ROOT / "home" / name).read_bytes()).hexdigest()[:8]
 
 
 def icons(up):
@@ -295,7 +301,7 @@ def head(lang, t, path, up):
 <meta name="twitter:card" content="summary_large_image">
 {icons(up)}
 <link rel="preload" href="{up}home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="{up}home/home.css">
+<link rel="stylesheet" href="{up}home/home.css?v={version("home.css")}">
 </head>"""
 
 
@@ -422,7 +428,7 @@ def page(lang):
 <p>{t["foot"]}</p>
 <p class="links"><a href="{GITHUB}">GitHub</a><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}/Pamirus.github.io">{t["source"]}</a></p>
 </div></footer>
-<script src="{up}home/panel.js"></script>
+<script src="{up}home/panel.js?v={version("panel.js")}"></script>
 {SCRIPT}
 </body>
 </html>
@@ -446,7 +452,7 @@ def not_found():
 <title>Page not found</title>
 <meta name="robots" content="noindex">
 {icons("/")}
-<link rel="stylesheet" href="/home/home.css">
+<link rel="stylesheet" href="/home/home.css?v={version("home.css")}">
 </head>
 <body>
 <main class="hero lost">
