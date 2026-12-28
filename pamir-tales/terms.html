@@ -132,7 +132,7 @@
 <a href="privacy.html">Gizlilik</a>
 <a href="terms.html" aria-current="page">Koşullar</a>
 <a href="support.html">Yardım</a>
-<a href="panel/">Editör paneli</a>
+<a href="web/panel/">Editör paneli</a>
 <a href="./" data-intro>Uygulama hakkında</a>
 </nav>
 <p>Pamir Tales · Zeki Pamir Fesçioğlu, bireysel geliştirici<br>
@@ -151,7 +151,7 @@
   });
   // To the introduction, also for someone signed in, whom its plain address would take to the feed.
   document.querySelectorAll('[data-intro]').forEach(a => a.addEventListener('click', () => { if ('signedIn' in root.dataset) a.hash = 'tanitim'; }));
-  document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => keep('pamir.lang', a.dataset.lang)));
+  document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => keep('pamir.dil', a.dataset.lang)));
 }
 </script>
 </body>

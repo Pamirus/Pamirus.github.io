@@ -151,7 +151,7 @@
 <p>Authors are not paid at the moment. If a revenue-sharing programme is opened in future, it will be announced separately. Details are in the <a href="terms.html">Terms of Use</a>.</p>
 </details>
 <p><a class="tap" href="support.html">More questions and contact</a></p>
-<p class="editor">Are you an editor? <a class="tap" href="../panel/">Editor sign-in</a></p>
+<p class="editor">Are you an editor? <a class="tap" href="../web/panel/?lang=en">Editor sign-in</a></p>
 </div>
 </section>
 </main>
@@ -160,7 +160,7 @@
 <a href="privacy.html">Privacy</a>
 <a href="terms.html">Terms</a>
 <a href="support.html">Help</a>
-<a href="../panel/">Editor panel</a>
+<a href="../web/panel/?lang=en">Editor panel</a>
 <a href="./" data-intro aria-current="page">About the app</a>
 </nav>
 <p>Pamir Tales · Zeki Pamir Fesçioğlu, individual developer<br>
@@ -179,7 +179,7 @@
   });
   // To the introduction, also for someone signed in, whom its plain address would take to the feed.
   document.querySelectorAll('[data-intro]').forEach(a => a.addEventListener('click', () => { if ('signedIn' in root.dataset) a.hash = 'tanitim'; }));
-  document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => keep('pamir.lang', a.dataset.lang)));
+  document.querySelectorAll('[data-lang]').forEach(a => a.addEventListener('click', () => keep('pamir.dil', a.dataset.lang)));
 }
 </script>
 </body>
