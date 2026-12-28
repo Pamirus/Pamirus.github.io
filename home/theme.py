@@ -7,8 +7,8 @@ HOME = Path(__file__).resolve().parent
 TO = {"en": ("Dark theme", "Light theme"), "tr": ("Koyu tema", "Açık tema")}
 
 
-# The browser's own bar takes the colour behind the menu (--hero-a and --band in home.css); theme.js changes it with the theme.
-BAR = {"home": ("#ffe3d3", "#06142e"), "cv": ("#1a5ae0", "#0f46ad")}
+# The browser's own bar takes the colour behind the menu (--paper and --note in home.css); theme.js changes it with the theme.
+BAR = {"home": ("#ffffff", "#090b14"), "cv": ("#f6f8fd", "#10131f")}
 
 
 def theme_script(up, page="home"):

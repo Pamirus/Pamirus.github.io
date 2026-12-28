@@ -209,9 +209,9 @@ def page(lang):
 <meta property="og:description" content="{html.escape(p["short"])}">
 <meta property="og:url" content="{SITE}{p["path"]}">
 <meta property="og:image" content="{SITE}home/img/og.jpg">
-<link rel="icon" href="{up}favicon.ico?v=3" sizes="32x32">
-<link rel="icon" href="{up}favicon.svg?v=3" type="image/svg+xml">
-<link rel="apple-touch-icon" href="{up}apple-touch-icon.png?v=3">
+<link rel="icon" href="{up}favicon.ico?v=4" sizes="32x32">
+<link rel="icon" href="{up}favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{up}apple-touch-icon.png?v=4">
 {theme_script(up, "cv")}
 <link rel="stylesheet" href="{up}home/home.css?v={version("home/home.css")}">
 <link rel="stylesheet" href="{up}cv/cv.css?v={version("cv/cv.css")}">

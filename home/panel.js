@@ -58,7 +58,7 @@
     pen.setTransform(sharp, 0, 0, sharp, 0, 0);
     pen.clearRect(0, 0, w, h);
     pen.lineWidth = 1; pen.strokeStyle = ink.grid; pen.fillStyle = ink.words;
-    pen.font = '500 12.5px Barlow, sans-serif'; pen.textAlign = 'right'; pen.textBaseline = 'middle';
+    pen.font = '500 12px Geist, sans-serif'; pen.textAlign = 'right'; pen.textBaseline = 'middle';
     pen.beginPath();
     for (let rpm = 0; rpm <= 3000; rpm += 1000) { pen.moveTo(left, Math.round(y(rpm)) + .5); pen.lineTo(right, Math.round(y(rpm)) + .5); pen.fillText(count.format(rpm), left - 8, y(rpm)); }
     for (let at = Math.ceil((clock - SPAN) / 2) * 2; at <= clock; at += 2) if (x(at) > left) { pen.moveTo(x(at), top); pen.lineTo(x(at), bottom); }

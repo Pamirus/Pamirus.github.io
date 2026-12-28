@@ -3,7 +3,7 @@
 My personal site and the web pages of my apps, served by GitHub Pages at https://pamirus.github.io/.
 
 - `index.html`, `tr/index.html` and `404.html` are written by `home/render.py`; the texts are in that script, the style
-  and pictures in `home/`. The small working interface on the first screen is `home/panel.js`, the light and dark choice `home/theme.js`. The Station Shift picture and video come from `station-shift/img/video/`.
+  and pictures in `home/`. The small working interface on the first screen is `home/panel.js`, the lines behind it `home/signal.js`, the light and dark choice `home/theme.js`. The Station Shift picture and video come from `station-shift/img/video/`.
 - `cv/cv-en.md` and `cv/cv-tr.md`: my CV in English and Turkish. Only these two are edited: a workflow
   (`.github/workflows/cv.yml`) then writes the pages (`cv/`, `tr/cv/`) and prints their PDFs with `cv/render.py`. By hand:
   `python3 cv/render.py --pdf`.
@@ -16,4 +16,4 @@ My personal site and the web pages of my apps, served by GitHub Pages at https:/
   built in the app's own repository, from the app's own texts and colours, and published by its
   `scripts/publish-site.sh` and `scripts/deploy-web.sh`.
 
-The typeface is Barlow, under the SIL Open Font License (`home/fonts/OFL.txt`). The cat photo is by W.carter (CC0).
+The typeface is Geist, under the SIL Open Font License (`home/fonts/OFL.txt`). The cat photo is by W.carter (CC0).

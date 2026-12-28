@@ -1,19 +1,18 @@
 /* The CV, in both languages: on the screen, and on A4 when it is printed to PDF. */
-.top-bar { background: var(--band); color: #fff; padding: 0 var(--gutter) clamp(32px, 4vw, 52px); }
+.top-bar { background: var(--note); border-bottom: 1px solid var(--hair); padding: 0 var(--gutter) clamp(32px, 4vw, 52px); }
 .top-bar .in, .sheet { max-width: 900px; margin-inline: auto; }
 .top-bar .top { justify-content: space-between; }
 .top-bar .top { flex-wrap: nowrap; }
 .top-bar .top > span { display: flex; gap: 0 26px; }
 @media (max-width: 430px) { .top-bar .top { font-size: 16px; } .top-bar .top > span { gap: 0 14px; } }
 @media (max-width: 345px) { .top-bar .top { font-size: 15px; } .top-bar .top > span { gap: 0 10px; } }
-.top-bar h1 { font-weight: 600; font-size: clamp(38px, 5.4vw, 58px); line-height: 1; letter-spacing: -.018em; margin-top: 18px; }
+.top-bar h1 { font-weight: 600; font-size: clamp(38px, 5.4vw, 58px); line-height: 1; letter-spacing: -.045em; margin-top: 18px; }
 .top-bar p { margin-top: 12px; }
-.top-bar p a { color: #fff; }
-.top-bar .contact { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 17px; }
+.top-bar .contact { display: flex; flex-wrap: wrap; gap: 4px 20px; font-size: 16px; }
 .sheet { padding: clamp(32px, 4vw, 56px) 0 clamp(48px, 7vw, 96px); }
 .wrap { padding-inline: var(--gutter); }
 .sheet section + section { margin-top: 40px; }
-.sheet h2 { font-size: 27px; padding-bottom: 9px; border-bottom: 2px solid var(--rule); }
+.sheet h2 { font-size: 25px; padding-bottom: 9px; border-bottom: 1px solid var(--rule); }
 .sheet h3 { font-size: 20px; line-height: 1.25; letter-spacing: 0; }
 .sheet p { margin-top: 12px; }
 .post { margin-top: 20px; }
@@ -38,18 +37,17 @@
 @page { size: A4; margin: 13mm 15mm 12mm; }
 @media print {
   /* Always light on paper, whatever is chosen on the screen. */
-  :root:not(#x) { color-scheme: light; --paper: #fff; --ink: #14202e; --soft: #44525f; --line: #c9d3dc; --link: #0f4a94; --rule: #124f98; }
-  body { font-size: 9.7pt; line-height: 1.36; }
+  :root:not(#x) { color-scheme: light; --paper: #fff; --ink: #14202e; --soft: #44525f; --line: #c9d3dc; --link: #2348e8; --rule: #2348e8; }
+  body { font-size: 9.5pt; line-height: 1.38; }
   a { text-decoration: none; }
   .top, .skip, .screen { display: none !important; }
-  .top-bar { background: none; color: var(--ink); padding: 0; }
+  .top-bar { background: none; border: 0; padding: 0; }
   .top-bar h1 { font-size: 24pt; margin: 0; }
   .top-bar p { margin-top: 3pt; }
-  .top-bar p a { color: var(--link); }
   .wrap { padding: 0; }
   .sheet { padding: 0; max-width: none; }
   .sheet section, .sheet section + section { margin-top: 11pt; }
-  .sheet h2 { font-size: 13pt; padding-bottom: 2.5pt; border-bottom: 1.2pt solid #124f98; break-after: avoid; }
+  .sheet h2 { font-size: 13pt; padding-bottom: 2.5pt; border-bottom: 1.2pt solid var(--rule); break-after: avoid; }
   .sheet h3 { font-size: 10.6pt; }
   .sheet p { margin-top: 4.5pt; }
   .post { margin-top: 7.5pt; }
@@ -58,7 +56,7 @@
   .post li { margin-top: 1.8pt; break-inside: avoid; }
   .with { font-size: 9.2pt; }
   .post .courses { grid-template-columns: 1fr 1fr; margin-top: 1.5pt; gap: 1pt 18pt; }
-  .top-bar .contact { gap: 0 13pt; font-size: inherit; }
+  .top-bar .contact { gap: 0 9pt; font-size: 9.2pt; }
   .skills { margin-top: 5pt; gap: 2.4pt; }
   .skills div { grid-template-columns: 9.5em 1fr; }
 }

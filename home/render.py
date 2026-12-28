@@ -293,9 +293,9 @@ def version(name):
 
 def icons(up):
     # Browsers keep an icon for weeks: raise the number when it changes.
-    return (f'<link rel="icon" href="{up}favicon.ico?v=3" sizes="32x32">\n'
-            f'<link rel="icon" href="{up}favicon.svg?v=3" type="image/svg+xml">\n'
-            f'<link rel="apple-touch-icon" href="{up}apple-touch-icon.png?v=3">')
+    return (f'<link rel="icon" href="{up}favicon.ico?v=4" sizes="32x32">\n'
+            f'<link rel="icon" href="{up}favicon.svg?v=4" type="image/svg+xml">\n'
+            f'<link rel="apple-touch-icon" href="{up}apple-touch-icon.png?v=4">')
 
 
 def head(lang, t, path, up):
@@ -321,7 +321,7 @@ def head(lang, t, path, up):
 <meta name="twitter:card" content="summary_large_image">
 {icons(up)}
 {theme_script(up)}
-<link rel="preload" href="{up}home/fonts/barlow-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{up}home/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{up}home/home.css?v={version("home.css")}">
 </head>"""
 
@@ -380,7 +380,7 @@ def page(lang):
 
     store = f'href="{t["store_url"]}6842891669">{t["store"]}</a>'
     # One address for Pamir Tales: the introduction, or the feed for whoever is signed in there.
-    tales = f'<a class="go fill" href="{t["pt_href"]}">{t["pt_open"]}</a><a class="go" {store}'
+    tales = f'<a class="go main" href="{t["pt_href"]}">{t["pt_open"]}</a><a class="go" {store}'
 
     projects = [
         job("a", "mini-gcs", t["gcs_title"], (f'<p>{t["gcs_1"]}</p>', f'<p>{t["gcs_2"]}</p>{why(t["gcs_why"])}'),
@@ -445,7 +445,7 @@ def page(lang):
 </div></article>
 <div class="two" id="mobile">
 <article class="app netce">
-<div><h3 lang="tr">Netçe</h3><p>{t["nc_1"]}</p><div class="row"><a class="go fill" href="{t["store_url"]}6834457137">{t["store"]}</a><a class="go" href="{t["nc_href"]}">{t["about"]}</a></div></div>
+<div><h3 lang="tr">Netçe</h3><p>{t["nc_1"]}</p><div class="row"><a class="go main" href="{t["store_url"]}6834457137">{t["store"]}</a><a class="go" href="{t["nc_href"]}">{t["about"]}</a></div></div>
 <div class="phones">{phone(img, "netce", t["nc_alt"])}<img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
 </article>
 <article class="app tales">
@@ -461,6 +461,7 @@ def page(lang):
 <p class="links"><a href="{GITHUB}">GitHub</a><a href="{LINKEDIN}">LinkedIn</a><a href="{GITHUB}/Pamirus.github.io">{t["source"]}</a></p>
 </div></footer>
 <script src="{up}home/panel.js?v={version("panel.js")}"></script>
+<script src="{up}home/signal.js?v={version("signal.js")}"></script>
 {SCRIPT}
 </body>
 </html>
