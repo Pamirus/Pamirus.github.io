@@ -13,7 +13,7 @@
   // ── The motor and its controller ──────────────────────────────────────
   const STEP = 1 / 50, SPAN = 12, TOP = 3200;          // seconds, seconds on the chart, rpm at its top
   const motor = { rpm: 0, sum: 0, on: true, target: 1000, load: .2 };
-  let clock = 0, trace = [], since = null, steady = 0;
+  let clock = 0, trace = [], since = null, steady = 0, owed = 0;   // owed: time gone by that is not a whole step yet
 
   function step() {
     clock += STEP;
@@ -51,7 +51,7 @@
     if (!w) return;
     if (plot.width !== Math.round(w * sharp) || plot.height !== Math.round(h * sharp)) { plot.width = Math.round(w * sharp); plot.height = Math.round(h * sharp); }
     const left = 46, right = w - 16, top = 34, bottom = h - 16;
-    const x = at => right + (at - clock) * (right - left) / SPAN, y = rpm => bottom - rpm * (bottom - top) / TOP;
+    const x = at => right + (at - clock - owed) * (right - left) / SPAN, y = rpm => bottom - rpm * (bottom - top) / TOP;
     pen.setTransform(sharp, 0, 0, sharp, 0, 0);
     pen.clearRect(0, 0, w, h);
     pen.lineWidth = 1; pen.strokeStyle = 'rgb(255 255 255 / .13)'; pen.fillStyle = 'rgb(255 255 255 / .7)';
@@ -70,7 +70,7 @@
 
   let frame = 0, last = 0, seen = false;
   function watch() {
-    cancelAnimationFrame(frame); last = 0; frame = 0;
+    cancelAnimationFrame(frame); last = 0; owed = 0; frame = 0;
     if (seen && !calm) frame = requestAnimationFrame(tick);
   }
 
@@ -91,8 +91,10 @@
     motor.target = +speed.value; motor.load = load.value / 100;
     show(); wire(name); clearTimeout(told);
     if (name === 'speed') { since = clock; steady = 0; }
-    told = setTimeout(() => report(name === 'speed' ? words.aimed.replace('{n}', count.format(speed.value)) : words.loaded.replace('{n}', share.format(load.value / 100))), 260);
-    if (calm) { run(5); draw(); }
+    told = setTimeout(() => {
+      report(name === 'speed' ? words.aimed.replace('{n}', count.format(speed.value)) : words.loaded.replace('{n}', share.format(load.value / 100)));
+      if (calm) { run(5); draw(); }
+    }, calm ? 120 : 260);
   }
   function toggle() {
     motor.on = !motor.on; motor.sum = motor.on ? motor.sum : 0; since = motor.on ? clock : null; steady = 0; watch();
@@ -113,7 +115,8 @@
   // ── Moving ────────────────────────────────────────────────────────────
   // Only while it is on the screen, and not once the motor has been stopped and stands still.
   const tick = now => {
-    if (last) run(Math.min(.1, (now - last) / 1000));
+    if (last) owed += Math.min(.1, Math.max(0, now - last) / 1000);
+    for (; owed >= STEP; owed -= STEP) step();
     last = now; draw(); frame = motor.on || steady < 1 ? requestAnimationFrame(tick) : 0;
   };
   new ResizeObserver(draw).observe(plot);
