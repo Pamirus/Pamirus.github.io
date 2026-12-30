@@ -52,7 +52,7 @@ TEXT = {
                      "is drawn again only when the view moves.")],
         "gcs_alt": "mini-gcs during a simulated flight: mission list on the left, the route on the map, an artificial "
                    "horizon and battery, link and speed readouts on the right.",
-        "px_title": "Photo filters, rewritten and measured in twelve stages",
+        "px_title": "Photo filters, rewritten and measured stage by stage",
         "px_1": "It starts as plain C with <code>malloc</code> and <code>free</code> and arrives at C++20 with "
                 "concepts, ranges and threads. Every stage has a git tag, tests and a benchmark on the same "
                 "3840 × 2160 photo.",
@@ -61,10 +61,12 @@ TEXT = {
         "px_why": [("Why brightness got faster", "The first version widened every byte to 32 bits, so one instruction handled 4 "
                     "values. In 8-bit arithmetic it handles 16. I had blamed the memory; the measurement and the assembly "
                     "showed otherwise.")],
-        "px_gain": "How much faster some of the variants ran, on an Apple A18 Pro",
-        "px_rows": [("Brightness in 8-bit arithmetic", "3.6×", 3.6), ("Blur on six threads", "2.8×", 2.8),
-                    ("Histogram with counters per thread", "2.6×", 2.6), ("Grayscale on planar pixels", "2.4×", 2.4)],
-        "px_but": "And one that went the other way: atomic counters made the histogram up to 16 times slower.",
+        "px_gain": "How much faster the last stage, v12, made the program's filters than the stage before (Apple A18 Pro; blur at radius 2)",
+        "px_rows": [("Vertical flip in 64-byte pieces", "9.9×", 9.9), ("Horizontal flip with NEON", "8.6×", 8.6),
+                    ("Blur with running sums", "7.8×", 7.8), ("Brightness in 8-bit arithmetic", "4.5×", 4.5),
+                    ("Grayscale, vectorized loop", "4.1×", 4.1), ("Rotation in 16 × 16 blocks", "2.4×", 2.4)],
+        "px_but": "Threads can go either way: on six of them, a histogram with counters per thread ran 2.9 times faster, "
+                  "and one with atomic counters up to 33 times slower.",
         "px_alt": "One photo of a cat in five slanted strips: the original, grayscale, negative, threshold and edges.",
         "px_cap": "One photo through pixelforge's own filters: original, grayscale, negative, threshold, edges. "
                   "Photo by W.carter, CC0.",
@@ -152,7 +154,7 @@ TEXT = {
                      "görünüm değişince yeniden çiziliyor.")],
         "gcs_alt": "mini-gcs, simülasyon uçuşu sırasında: solda görev listesi, ortada haritadaki rota, sağda yapay ufuk ile "
                    "batarya, bağlantı ve hız göstergeleri.",
-        "px_title": "On iki aşamada yeniden yazılıp ölçülen fotoğraf filtreleri",
+        "px_title": "Aşama aşama yeniden yazılıp ölçülen fotoğraf filtreleri",
         "px_1": "<code>malloc</code> ve <code>free</code> kullanan düz C ile başlıyor; concept, range ve thread "
                 "kullanan C++20'ye varıyor. Her aşamanın bir git etiketi, testleri ve aynı 3840 × 2160 fotoğraf "
                 "üzerinde bir ölçümü var.",
@@ -160,10 +162,14 @@ TEXT = {
                 "çıkan tahminlerim de duruyor.",
         "px_why": [("Parlaklık neden hızlandı?", "İlk sürüm her baytı 32 bite genişletiyordu, bir komut 4 değer işliyordu. 8 bit "
                     "aritmetikte 16 değer işliyor. Ben suçu bellekte aramıştım; ölçüm ve assembly çıktısı öyle olmadığını gösterdi.")],
-        "px_gain": "Denenen sürümlerden bazıları kaç kat hızlandı (Apple A18 Pro)",
-        "px_rows": [("8 bit aritmetikle parlaklık", "3,6 kat", 3.6), ("Altı thread ile bulanıklaştırma", "2,8 kat", 2.8),
-                    ("Thread başına sayaçla histogram", "2,6 kat", 2.6), ("Düzlemsel pikselle gri tonlama", "2,4 kat", 2.4)],
-        "px_but": "Tersi de var: atomik sayaçlar histogramı 16 kata kadar yavaşlattı.",
+        "px_gain": "Son aşama olan v12, programın filtrelerini bir önceki aşamaya göre kaç kat hızlandırdı (Apple A18 Pro; "
+                   "bulanıklaştırmada yarıçap 2)",
+        "px_rows": [("Parça parça dikey çevirme", "9,9 kat", 9.9), ("NEON ile yatay çevirme", "8,6 kat", 8.6),
+                    ("Kayan toplamla bulanıklaştırma", "7,8 kat", 7.8), ("8 bit aritmetikle parlaklık", "4,5 kat", 4.5),
+                    ("Vektörleşen gri tonlama", "4,1 kat", 4.1),
+                    ("16 × 16 bloklarla döndürme", "2,4 kat", 2.4)],
+        "px_but": "Thread'ler iki yöne de götürebiliyor: altı thread'de thread başına sayaçlı histogram 2,9 kat hızlandı, "
+                  "atomik sayaçlı olan 33 kata kadar yavaşladı.",
         "px_alt": "Bir kedi fotoğrafı beş eğik şerit hâlinde: özgün hâli, gri tonlama, negatif, eşikleme ve kenarlar.",
         "px_cap": "Tek fotoğraf, pixelforge'un kendi filtreleriyle: özgün hâli, gri tonlama, negatif, eşikleme, kenarlar. "
                   "Fotoğraf: W.carter, CC0.",
