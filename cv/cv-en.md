@@ -52,7 +52,7 @@ Ground control station prototype and a separate UAV simulator that talk over UDP
 
 ### [pixelforge](https://github.com/Pamirus/pixelforge) | C++20, CMake
 
-Command-line photo filters, rewritten from plain C to C++20 in twelve tagged stages, each measured on the same 4K photo. Among the results: planar pixels made grayscale 2.4 times faster, 8-bit arithmetic made brightness 3.6 times faster, per-thread counters made the histogram 2.6 times faster while atomic counters made it up to 16 times slower. Google Benchmark, vectorization reports and assembly, GoogleTest, address, undefined behaviour and thread sanitizers; CI with GCC on Ubuntu and Clang on macOS.
+Command-line photo filters, rewritten from plain C to C++20 in tagged stages (v0 to v12), each measured on the same 4K photo. The last stage removed bottlenecks found through measurements and assembly, and made six filters 2.4 to 9.9 times faster than the version before: brightness 4.5 times with 8-bit arithmetic, blur (radius 2) 7.8 times with running sums, horizontal flip 8.6 times with NEON instructions. In the histogram on six threads, per-thread counters gave a 2.9 times speedup, while atomic counters made it up to 33 times slower. Google Benchmark, vectorization reports and assembly, GoogleTest, address, undefined behaviour and thread sanitizers; CI with GCC on Ubuntu and Clang on macOS.
 
 ### [mini-job-scheduler](https://github.com/Pamirus/mini-job-scheduler) | C++14, CMake
 

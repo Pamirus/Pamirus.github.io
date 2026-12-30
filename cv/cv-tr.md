@@ -52,7 +52,7 @@ UDP üzerinden haberleşen bir yer kontrol istasyonu prototipi ve ayrı bir İHA
 
 ### [pixelforge](https://github.com/Pamirus/pixelforge) | C++20, CMake
 
-Komut satırında çalışan fotoğraf filtreleri; düz C'den C++20'ye, her biri git etiketiyle işaretli on iki aşamada yeniden yazıldı ve her aşama aynı 4K fotoğrafta ölçüldü. Sonuçlardan bazıları: düzlemsel piksel düzeni gri tonlamayı 2,4 kat, 8 bit aritmetik parlaklığı 3,6 kat, thread başına sayaçlar histogramı 2,6 kat hızlandırdı; atomik sayaçlar ise histogramı 16 kata kadar yavaşlattı. Google Benchmark, vektörleştirme raporları ve assembly, GoogleTest, adres, tanımsız davranış ve thread sanitizer'ları; Ubuntu'da GCC, macOS'ta Clang ile CI.
+Komut satırında çalışan fotoğraf filtreleri; düz C'den C++20'ye, her biri git etiketiyle işaretli aşamalarla (v0-v12) yeniden yazıldı ve her aşama aynı 4K fotoğrafta ölçüldü. Son aşamada, ölçümler ve assembly ile bulunan darboğazlar giderildi ve altı filtre bir önceki sürüme göre 2,4 ile 9,9 kat arasında hızlandı: parlaklık 8 bit aritmetikle 4,5 kat, bulanıklaştırma (yarıçap 2) kayan toplamla 7,8 kat, yatay çevirme NEON komutlarıyla 8,6 kat. Altı thread'li histogramda thread başına sayaçlar 2,9 kat hız kazandırdı, atomik sayaçlar ise işi 33 kata kadar yavaşlattı. Google Benchmark, vektörleştirme raporları ve assembly, GoogleTest, adres, tanımsız davranış ve thread sanitizer'ları; Ubuntu'da GCC, macOS'ta Clang ile CI.
 
 ### [mini-job-scheduler](https://github.com/Pamirus/mini-job-scheduler) | C++14, CMake
 
