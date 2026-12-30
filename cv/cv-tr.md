@@ -15,7 +15,7 @@ Elektrik-elektronik mühendisi. C++, Qt ve QML, Linux. İstanbul.
 - [github.com/Pamirus](https://github.com/Pamirus)
 - [pamirus.github.io](https://pamirus.github.io/tr/)
 
-Dört yıldır C++ ve Qt (Widgets ve QML) ile çalışan bir mühendisim. Çoğunlukla Linux üzerinde, grafik arayüzü olan, çok thread'li ve ağ üzerinden haberleşen masaüstü ve gömülü yazılımlar geliştiriyorum. Biri 40 milyon satırı aşan büyük C++ kod tabanlarında özellik geliştirdim, refactoring yaptım, birim testleri yazdım ve CI otomasyonunda çalıştım. Yüksek lisans derslerim görüntü işleme, derin öğrenme ve sayısal işaret işleme üzerine. En çok ilgi duyduğum ve severek yaptığım iş, C++ ve Qt ile temiz kod yazmak ve iyi bir kullanıcı deneyimi sunan arayüzler tasarlamak.
+Dört yıldır C++ ve Qt (Widgets ve QML) ile çalışan bir mühendisim. Çoğunlukla Linux üzerinde, grafik arayüzü olan, çok thread'li ve ağ üzerinden haberleşen masaüstü ve gömülü yazılımlar geliştiriyorum. Biri 40 milyon satırı aşan büyük C++ kod tabanlarında özellik geliştirdim, refactoring yaptım, birim testleri yazdım ve CI otomasyonunda çalıştım. Yüksek lisans derslerim görüntü işleme, derin öğrenme ve sayısal işaret işleme üzerine.
 
 ## Deneyim
 
