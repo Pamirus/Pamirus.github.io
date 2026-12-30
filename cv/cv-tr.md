@@ -15,7 +15,7 @@ Elektrik-elektronik mühendisi. C++, Qt ve QML, Linux. İstanbul.
 - [github.com/Pamirus](https://github.com/Pamirus)
 - [pamirus.github.io](https://pamirus.github.io/tr/)
 
-Dört yıldır C++ ve Qt (Widgets ve QML) ile çalışan bir mühendisim. Çoğunlukla Linux üzerinde, grafik arayüzü olan, çok thread'li ve ağ üzerinden haberleşen masaüstü ve gömülü yazılımlar geliştiriyorum. Biri 40 milyon satırı aşan büyük C++ kod tabanlarında özellik geliştirdim, refactoring yaptım, birim testleri yazdım ve CI otomasyonunda çalıştım. Yüksek lisans derslerim görüntü işleme, derin öğrenme ve sayısal işaret işleme üzerine. İlgi alanlarım otonom platformlar, yer kontrol yazılımları ve faydalı yük kontrolü; Qt ve QML ile yazdığım yer kontrol istasyonu prototipi [mini-gcs](https://github.com/Pamirus/mini-gcs) bu ilgiden doğdu.
+Dört yıldır C++ ve Qt (Widgets ve QML) ile çalışan bir mühendisim. Çoğunlukla Linux üzerinde, grafik arayüzü olan, çok thread'li ve ağ üzerinden haberleşen masaüstü ve gömülü yazılımlar geliştiriyorum. Biri 40 milyon satırı aşan büyük C++ kod tabanlarında özellik geliştirdim, refactoring yaptım, birim testleri yazdım ve CI otomasyonunda çalıştım. Yüksek lisans derslerim görüntü işleme, derin öğrenme ve sayısal işaret işleme üzerine. En çok ilgi duyduğum ve severek yaptığım iş, C++ ve Qt ile temiz kod yazmak ve iyi bir kullanıcı deneyimi sunan arayüzler tasarlamak.
 
 ## Deneyim
 
@@ -52,7 +52,7 @@ UDP üzerinden haberleşen bir yer kontrol istasyonu prototipi ve ayrı bir İHA
 
 ### [pixelforge](https://github.com/Pamirus/pixelforge) | C++20, CMake
 
-Komut satırında çalışan fotoğraf filtreleri; düz C'den C++20'ye, her biri git etiketiyle işaretli aşamalarla (v0-v12) yeniden yazıldı ve her aşama aynı 4K fotoğrafta ölçüldü. Son aşamada, ölçümler ve assembly ile bulunan darboğazlar giderildi ve altı filtre bir önceki sürüme göre 2,4 ile 9,9 kat arasında hızlandı: parlaklık 8 bit aritmetikle 4,5 kat, bulanıklaştırma (yarıçap 2) kayan toplamla 7,8 kat, yatay çevirme NEON komutlarıyla 8,6 kat. Altı thread'li histogramda thread başına sayaçlar 2,9 kat hız kazandırdı, atomik sayaçlar ise işi 33 kata kadar yavaşlattı. Google Benchmark, vektörleştirme raporları ve assembly, GoogleTest, adres, tanımsız davranış ve thread sanitizer'ları; Ubuntu'da GCC, macOS'ta Clang ile CI.
+Fotoğraflara komut satırından bulanıklaştırma, keskinleştirme, kenar bulma, döndürme gibi filtreler uygulayan bir program. Düz C ile başladım, adım adım C++20'ye geçtim ve her adımda süreleri aynı 4K fotoğrafla ölçtüm. Yavaş kalan yerleri ölçerek ve assembly çıktısına bakarak buldum. Bulanıklaştırmayı, her pikselde toplamı baştan almak yerine öncekinin toplamını kaydırarak 7,8 kat; yatay çevirmeyi, NEON komutlarıyla 16 pikseli birden taşıyarak 8,6 kat; parlaklık ayarını, 32 yerine 8 bitlik hesapla 4,5 kat hızlandırdım. Google Benchmark, GoogleTest, sanitizer'lar; GitHub Actions'ta GCC ve Clang ile CI.
 
 ### [mini-job-scheduler](https://github.com/Pamirus/mini-job-scheduler) | C++14, CMake
 

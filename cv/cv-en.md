@@ -15,7 +15,7 @@ Electrical and electronics engineer. C++, Qt and QML, Linux. Istanbul, Türkiye.
 - [github.com/Pamirus](https://github.com/Pamirus)
 - [pamirus.github.io](https://pamirus.github.io/)
 
-Engineer with four years of professional C++ and Qt (Widgets and QML). I build multithreaded, networked desktop and embedded software with graphical interfaces, mostly on Linux. I have added features, refactored, written unit tests and worked on CI automation in large C++ code bases, one of them with more than 40 million lines. My master's courses are on image processing, deep learning and digital signal processing. My interests are autonomous platforms, ground control software and payload control; [mini-gcs](https://github.com/Pamirus/mini-gcs), a ground control station prototype in Qt and QML, comes from there.
+Engineer with four years of professional C++ and Qt (Widgets and QML). I build multithreaded, networked desktop and embedded software with graphical interfaces, mostly on Linux. I have added features, refactored, written unit tests and worked on CI automation in large C++ code bases, one of them with more than 40 million lines. My master's courses are on image processing, deep learning and digital signal processing. What I enjoy most is writing clean code in C++ and Qt and designing interfaces that give the user a good experience.
 
 ## Experience
 
@@ -52,7 +52,7 @@ Ground control station prototype and a separate UAV simulator that talk over UDP
 
 ### [pixelforge](https://github.com/Pamirus/pixelforge) | C++20, CMake
 
-Command-line photo filters, rewritten from plain C to C++20 in tagged stages (v0 to v12), each measured on the same 4K photo. The last stage removed bottlenecks found through measurements and assembly, and made six filters 2.4 to 9.9 times faster than the version before: brightness 4.5 times with 8-bit arithmetic, blur (radius 2) 7.8 times with running sums, horizontal flip 8.6 times with NEON instructions. In the histogram on six threads, per-thread counters gave a 2.9 times speedup, while atomic counters made it up to 33 times slower. Google Benchmark, vectorization reports and assembly, GoogleTest, address, undefined behaviour and thread sanitizers; CI with GCC on Ubuntu and Clang on macOS.
+A command-line program that applies filters such as blur, sharpening, edge detection and rotation to photos. It began in plain C and moved to C++20 step by step, and I timed every step on the same 4K photo. I found what was still slow by measuring and by reading the assembly. I made blur 7.8 times faster by sliding the previous pixel's sum along instead of adding it up again, horizontal flip 8.6 times faster by moving 16 pixels at once with NEON instructions, and brightness 4.5 times faster with 8-bit instead of 32-bit arithmetic. Google Benchmark, GoogleTest, sanitizers; CI on GitHub Actions with GCC and Clang.
 
 ### [mini-job-scheduler](https://github.com/Pamirus/mini-job-scheduler) | C++14, CMake
 
