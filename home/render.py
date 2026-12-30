@@ -37,10 +37,11 @@ TEXT = {
         "see": "C++ projects",
         "projects": "C++ and Qt projects",
         "code": "Code on GitHub",
-        "gcs_title": "A ground control station for drones",
-        "gcs_1": "The station shows the aircraft's attitude, battery, link and position while it flies. You draw a "
-                 "mission or a survey pattern on the map, upload it and watch it being flown. Flights can be recorded "
-                 "and replayed.",
+        # Each project is headed by its name; its first line says what it is for.
+        "gcs_1": "A ground control station for drones: you watch the aircraft from a computer while it flies and send it "
+                 "on missions.",
+        "gcs_how": "The screen shows its attitude, battery, link and position live. You draw a mission or a survey pattern "
+                   "on the map and upload it. Flights can be recorded and replayed.",
         "gcs_2": "The aircraft is a simulator that runs as a separate program. The two talk over UDP with a binary "
                  "protocol of my own: CRC checks, sequence numbers, and commands that are sent again until they are "
                  "acknowledged. The tests also run it with 30% of the packets dropped.",
@@ -52,31 +53,33 @@ TEXT = {
                      "is drawn again only when the view moves.")],
         "gcs_alt": "mini-gcs during a simulated flight: mission list on the left, the route on the map, an artificial "
                    "horizon and battery, link and speed readouts on the right.",
-        "px_title": "Photo filters, rewritten and measured stage by stage",
-        "px_1": "It starts as plain C with <code>malloc</code> and <code>free</code> and arrives at C++20 with "
-                "concepts, ranges and threads. Every stage has a git tag, tests and a benchmark on the same "
-                "3840 × 2160 photo.",
-        "px_2": "The <a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">write-up</a> also "
-                "lists the guesses that turned out wrong.",
-        "px_why": [("Why brightness got faster", "The first version widened every byte to 32 bits, so one instruction handled 4 "
-                    "values. In 8-bit arithmetic it handles 16. I had blamed the memory; the measurement and the assembly "
-                    "showed otherwise.")],
-        "px_gain": "How much faster the last stage, v12, made the program's filters than the stage before (Apple A18 Pro; blur at radius 2)",
-        "px_rows": [("Vertical flip in 64-byte pieces", "9.9×", 9.9), ("Horizontal flip with NEON", "8.6×", 8.6),
-                    ("Blur with running sums", "7.8×", 7.8), ("Brightness in 8-bit arithmetic", "4.5×", 4.5),
-                    ("Grayscale, vectorized loop", "4.1×", 4.1), ("Rotation in 16 × 16 blocks", "2.4×", 2.4)],
-        "px_but": "Threads can go either way: on six of them, a histogram with counters per thread ran 2.9 times faster, "
-                  "and one with atomic counters up to 33 times slower.",
+        "px_1": "A command-line program that applies filters to photos: grayscale, brightness, blur, sharpening, edge "
+                "detection, flips and rotation.",
+        "px_2": "I wrote it to measure what modern C++ techniques do to speed. It began in plain C and moved to C++20 step "
+                "by step, and I timed every step on the same 4K photo.",
+        "px_3": "All the measurements, and the guesses that turned out wrong, are in the "
+                "<a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">write-up</a>.",
+        "px_fast": "What I made faster",
+        "px_fast_1": "How long a filter takes on a 4K photo, before and now (Apple A18 Pro).",
+        "px_times": ("before", "now"),
+        "px_rows": {"blur": ("Blur: {n} times faster", "Each pixel takes the average of the 5&nbsp;×&nbsp;5 square around it. Before, "
+                             "those 25 values were added up from scratch for every pixel. Now the sum of the previous pixel "
+                             "is reused: the column that enters is added, the one that leaves is subtracted."),
+                    "flip": ("Horizontal flip: {n} times faster", "Turns the photo into its mirror image. Before, pixels "
+                             "changed places one by one. Now 16 move at a time, with the NEON instructions of ARM processors."),
+                    "brightness": ("Brightness: {n} times faster", "Adds the same number to every colour value. Before, the "
+                                   "arithmetic was 32-bit and one instruction handled 4 values. Now it is 8-bit and one "
+                                   "instruction handles 16.")},
         "px_alt": "One photo of a cat in five slanted strips: the original, grayscale, negative, threshold and edges.",
         "px_cap": "One photo through pixelforge's own filters: original, grayscale, negative, threshold, edges. "
                   "Photo by W.carter, CC0.",
-        "js_title": "A job scheduler for the command line",
-        "js_1": "Jobs wait in a thread-safe priority queue. Two worker threads take them in order and run them side by "
-                "side, and you can list, follow and cancel jobs meanwhile.",
+        "js_1": "A job scheduler for the command line: it sorts jobs by priority and runs two of them at the same time.",
+        "js_2": "You add a job with a name, a duration and a priority. Jobs wait in a thread-safe queue, and two worker "
+                "threads take them in order. You can follow them, and cancel the ones still waiting.",
         "js_why": [("How it waits", "Workers with nothing to do sleep on a condition variable instead of asking the queue "
                     "again and again. The queue is not locked while a job runs, so jobs can be added and cancelled meanwhile.")],
-        "fb_title": "Flappy Bird in Qt Widgets",
-        "fb_1": "A clone of the arcade game, with textures I made myself.",
+        "fb_1": "A clone of the arcade game Flappy Bird, written with Qt Widgets: you steer the bird between the pipes and "
+                "collect points. I made the textures myself.",
         "fb_why": [("Why Qt Widgets", "A game this small needs no engine. <code>QPainter</code> draws the scene, a "
                     "<code>QTimer</code> moves it on every 16 ms, and signals carry the score and the end of the game to the window.")],
         "fb_video": "Watch it on YouTube",
@@ -107,8 +110,8 @@ TEXT = {
                 "one card that you can share.",
         "nc_alt": "Netçe's first screen: days left to the exam, today's study time and the last seven days (in Turkish).",
         "nc_alt2": "The day's card in Netçe: three hours of study, a five-day streak and the days left (in Turkish).",
-        "pt_1": "Stories, poems and essays written under pen names. A human editor reads every one before it is "
-                "published.",
+        "pt_1": "An app for reading and writing stories, poems and essays. Everyone writes under a pen name, and a human "
+                "editor reads each work before it is published.",
         "pt_alt": "Pamir Tales: the list of new stories and poems (in Turkish).",
         "pt_alt2": "A poem open for reading in Pamir Tales (in Turkish).",
         "store": "App Store (Turkey)",
@@ -140,10 +143,9 @@ TEXT = {
         "see": "C++ projeleri",
         "projects": "C++ ve Qt projeleri",
         "code": "Kod GitHub'da",
-        "gcs_title": "İHA'lar için yer kontrol istasyonu",
-        "gcs_1": "İstasyon, uçuş sırasında aracın yönelimini, bataryasını, bağlantısını ve konumunu gösterir. Haritada bir "
-                 "görev ya da tarama rotası çizilir, araca yüklenir, uçuş canlı izlenir. Uçuşlar kaydedilip yeniden "
-                 "oynatılabilir.",
+        "gcs_1": "İHA'lar için yer kontrol istasyonu: uçan aracı bilgisayardan izlemeye ve ona görev göndermeye yarar.",
+        "gcs_how": "Aracın yönelimi, bataryası, bağlantısı ve konumu ekranda canlı görünür. Haritada bir görev ya da tarama "
+                   "rotası çizilip araca yüklenir. Uçuşlar kaydedilip yeniden oynatılabilir.",
         "gcs_2": "Araç, ayrı bir program olarak çalışan bir simülatör. İkisi UDP üzerinden kendi yazdığım ikili bir "
                  "protokolle haberleşiyor: CRC denetimi, sıra numaraları ve onay gelene kadar yeniden gönderilen "
                  "komutlar. Testler bunu paketlerin %30'u düşerken de çalıştırıyor.",
@@ -154,32 +156,34 @@ TEXT = {
                      "görünüm değişince yeniden çiziliyor.")],
         "gcs_alt": "mini-gcs, simülasyon uçuşu sırasında: solda görev listesi, ortada haritadaki rota, sağda yapay ufuk ile "
                    "batarya, bağlantı ve hız göstergeleri.",
-        "px_title": "Aşama aşama yeniden yazılıp ölçülen fotoğraf filtreleri",
-        "px_1": "<code>malloc</code> ve <code>free</code> kullanan düz C ile başlıyor; concept, range ve thread "
-                "kullanan C++20'ye varıyor. Her aşamanın bir git etiketi, testleri ve aynı 3840 × 2160 fotoğraf "
-                "üzerinde bir ölçümü var.",
-        "px_2": "<a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">Sonuç yazısında</a> yanlış "
-                "çıkan tahminlerim de duruyor.",
-        "px_why": [("Parlaklık neden hızlandı?", "İlk sürüm her baytı 32 bite genişletiyordu, bir komut 4 değer işliyordu. 8 bit "
-                    "aritmetikte 16 değer işliyor. Ben suçu bellekte aramıştım; ölçüm ve assembly çıktısı öyle olmadığını gösterdi.")],
-        "px_gain": "Son aşama olan v12, programın filtrelerini bir önceki aşamaya göre kaç kat hızlandırdı (Apple A18 Pro; "
-                   "bulanıklaştırmada yarıçap 2)",
-        "px_rows": [("Parça parça dikey çevirme", "9,9 kat", 9.9), ("NEON ile yatay çevirme", "8,6 kat", 8.6),
-                    ("Kayan toplamla bulanıklaştırma", "7,8 kat", 7.8), ("8 bit aritmetikle parlaklık", "4,5 kat", 4.5),
-                    ("Vektörleşen gri tonlama", "4,1 kat", 4.1),
-                    ("16 × 16 bloklarla döndürme", "2,4 kat", 2.4)],
-        "px_but": "Thread'ler iki yöne de götürebiliyor: altı thread'de thread başına sayaçlı histogram 2,9 kat hızlandı, "
-                  "atomik sayaçlı olan 33 kata kadar yavaşladı.",
+        "px_1": "Fotoğraflara komut satırından filtre uygulayan bir program: gri tonlama, parlaklık, bulanıklaştırma, "
+                "keskinleştirme, kenar bulma, çevirme ve döndürme.",
+        "px_2": "Modern C++ tekniklerinin hıza etkisini ölçmek için yazdım. Düz C ile başladım, adım adım C++20'ye geçtim; "
+                "her adımda süreleri aynı 4K fotoğrafla ölçtüm.",
+        "px_3": "Bütün ölçümler ve yanlış çıkan tahminlerim "
+                "<a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">özet yazısında</a> (İngilizce).",
+        "px_fast": "Neyi hızlandırdım?",
+        "px_fast_1": "4K bir fotoğrafta filtrenin süresi, önce ve şimdi (Apple A18 Pro).",
+        "px_times": ("önce", "şimdi"),
+        "px_rows": {"blur": ("Bulanıklaştırma {n} kat hızlandı", "Her piksel, çevresindeki 5&nbsp;×&nbsp;5'lik karenin ortalamasını alır. "
+                             "Önceden bu 25 değer her piksel için baştan toplanıyordu. Şimdi bir önceki pikselin toplamı "
+                             "kullanılıyor: yeni giren sütun ekleniyor, çıkan sütun düşülüyor."),
+                    "flip": ("Yatay çevirme {n} kat hızlandı", "Fotoğrafı ayna görüntüsüne çevirir. Önceden pikseller tek tek "
+                             "yer değiştiriyordu. Şimdi ARM işlemcilerin NEON komutlarıyla 16 piksel birden yer değiştiriyor."),
+                    "brightness": ("Parlaklık ayarı {n} kat hızlandı", "Her renk değerine aynı sayıyı ekler. Önceden hesap 32 "
+                                   "bitle yapılıyor, işlemci bir komutta 4 değer işliyordu. Şimdi 8 bitle yapılıyor, bir "
+                                   "komutta 16 değer işleniyor.")},
         "px_alt": "Bir kedi fotoğrafı beş eğik şerit hâlinde: özgün hâli, gri tonlama, negatif, eşikleme ve kenarlar.",
         "px_cap": "Tek fotoğraf, pixelforge'un kendi filtreleriyle: özgün hâli, gri tonlama, negatif, eşikleme, kenarlar. "
                   "Fotoğraf: W.carter, CC0.",
-        "js_title": "Komut satırı için iş zamanlayıcı",
-        "js_1": "İşler, thread güvenli bir öncelik kuyruğunda bekler. İki işçi thread bunları sırayla alıp yan yana "
-                "çalıştırır; bu sırada işler listelenebilir, izlenebilir, iptal edilebilir.",
+        "js_1": "Komut satırında çalışan bir iş zamanlayıcı: işleri önceliğe göre sıralar ve aynı anda iki işi birden "
+                "çalıştırır.",
+        "js_2": "Bir iş eklerken adı, süresi ve önceliği verilir. İşler thread güvenli bir kuyrukta bekler, iki işçi thread "
+                "onları sırayla alır. Durumları izlenebilir, bekleyenler iptal edilebilir.",
         "js_why": [("Nasıl bekliyor?", "İşi olmayan thread, kuyruğu sürekli yoklamak yerine condition variable üzerinde uyuyor. "
                     "Kuyruk iş çalışırken kilitli kalmıyor; o sırada yeni iş eklenebiliyor, bekleyen iptal edilebiliyor.")],
-        "fb_title": "Qt Widgets ile Flappy Bird",
-        "fb_1": "Klasik oyunun bir kopyası. Görsellerini kendim yaptım.",
+        "fb_1": "Flappy Bird oyununun Qt Widgets ile yazılmış bir kopyası: kuşu boruların arasından geçirip puan topluyorsun. "
+                "Görsellerini kendim yaptım.",
         "fb_why": [("Neden Qt Widgets?", "Bu kadar küçük bir oyun için oyun motoru gerekmiyor. Sahneyi <code>QPainter</code> çiziyor, "
                     "<code>QTimer</code> 16 ms'de bir ilerletiyor; skor ve oyunun bitişi pencereye sinyalle gidiyor.")],
         "fb_video": "YouTube'da izle",
@@ -210,7 +214,8 @@ TEXT = {
                 "kartta toplanır.",
         "nc_alt": "Netçe'nin ilk ekranı: sınava kalan gün, bugünkü çalışma süresi ve son yedi gün.",
         "nc_alt2": "Netçe'de günün kartı: üç saat çalışma, beş günlük seri ve sınava kalan gün.",
-        "pt_1": "Mahlasla yazılan hikâyeler, şiirler ve denemeler. Her birini yayımlanmadan önce bir editör okur.",
+        "pt_1": "Hikâye, şiir ve deneme okuyup yazmak için bir uygulama. Herkes mahlasla yazar; her eseri yayımlanmadan "
+                "önce bir editör okur.",
         "pt_alt": "Pamir Tales: yeni hikâyelerin ve şiirlerin listesi.",
         "pt_alt2": "Pamir Tales'te okumak için açılmış bir şiir.",
         "store": "App Store",
@@ -343,15 +348,34 @@ def phone(img, up, alt):
             f'<img class="phone" loading="lazy" src="{img}{up}-light.webp" width="560" height="1217" alt="{alt}"></picture>')
 
 
-def job(kind, name, title, body, tools, links, picture):
+# pixelforge: milliseconds for one filter on the 3840 × 2160 photo, before and after its last version
+# (v11 and v12 in its README, "Follow-ups"; the blur at radius 2).
+RAN = {"blur": (169, 21.6), "flip": (4.15, .485), "brightness": (1.84, .41)}
+
+
+def faster(lang):
+    """What was made faster: the time before and now, and what changed."""
+    t = TEXT[lang]
+    number = (lambda n: f"{n:g}") if lang == "en" else (lambda n: f"{n:g}".replace(".", ","))
+    cards = ""
+    for name, (title, how) in t["px_rows"].items():
+        times = "".join(f'<span>{when}</span><i style="width:{ms / RAN[name][0] * 100:.3g}%"></i><b>{number(ms)} ms</b>'
+                        for when, ms in zip(t["px_times"], RAN[name]))
+        gain = number(round(RAN[name][0] / RAN[name][1], 1))
+        cards += f'<div><dt>{title.format(n=gain)}</dt><dd class="ran">{times}</dd><dd>{how}</dd></div>'
+    return f'<div class="gain"><h4>{t["px_fast"]}</h4><p>{t["px_fast_1"]}</p><dl class="why">{cards}</dl></div>'
+
+
+def job(kind, name, body, tools, links, picture, below=""):
     links = "".join(f'<a href="{href}">{label}</a>' for href, label in links)
+    title = f'<h3 lang="en">{name}</h3>'
     return f"""<article class="job {kind}">
 <figure class="pic">{picture}</figure>
-<div class="say"><p class="name">{name}</p><h3>{title}</h3>{body[0]}</div>
+<div class="say">{title}{body[0]}</div>
 <div class="say">{body[1]}<p class="tools">{tools}</p><p class="links">{links}</p></div>
 </article>""" if kind == "a" else f"""<article class="job {kind}">
 <div class="pic">{picture}</div>
-<div class="say"><p class="name">{name}</p><h3>{title}</h3>{body[0]}{body[1]}<p class="tools">{tools}</p><p class="links">{links}</p></div>
+<div class="say">{title}{body[0]}{body[1]}<p class="tools">{tools}</p><p class="links">{links}</p></div>{below}
 </article>"""
 
 
@@ -378,10 +402,6 @@ def page(lang):
     img = up + "home/img/"
     nav = "".join(f'<a href="{href}">{label}</a>' for href, label in t["nav"])
     other = t["other"]
-    top = max(row[2] for row in t["px_rows"])
-    gains = "".join(
-        f'<div style="--w:{value / top * 100:.0f}%"><dt>{label}</dt><dd>{shown}</dd></div>' for label, shown, value in t["px_rows"]
-    )
     rows = "".join(f"<li><span>{when}</span><b>{what}</b><em>{where}</em></li>" for when, what, where in t["cv_rows"])
 
     store = f'href="{t["store_url"]}6842891669">{t["store"]}</a>'
@@ -389,22 +409,19 @@ def page(lang):
     tales = f'<a class="go main" href="{t["pt_href"]}">{t["pt_open"]}</a><a class="go" {store}'
 
     projects = [
-        job("a", "mini-gcs", t["gcs_title"], (f'<p>{t["gcs_1"]}</p>', f'<p>{t["gcs_2"]}</p>{why(t["gcs_why"])}'),
+        job("a", "mini-gcs", (f'<p>{t["gcs_1"]}</p><p>{t["gcs_how"]}</p>', f'<p>{t["gcs_2"]}</p>{why(t["gcs_why"])}'),
             "Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions", [(GITHUB + "/mini-gcs", t["code"])],
             f'<picture><source media="(max-width: 640px)" srcset="{img}mini-gcs-s.webp" width="910" height="863">'
             f'<img class="shot" src="{img}mini-gcs.webp" width="1600" height="863" alt="{t["gcs_alt"]}"></picture>'),
-        job("b", "pixelforge", t["px_title"],
-            (f'<p>{t["px_1"]}</p><p>{t["px_2"]}</p>',
-             why(t["px_why"])),
+        job("b", "pixelforge", (f'<p>{t["px_1"]}</p><p>{t["px_2"]}</p>', f'<p>{t["px_3"]}</p>'),
             "C++20, CMake, GoogleTest, Google Benchmark, sanitizers, GitHub Actions", [(GITHUB + "/pixelforge", t["code"])],
             f'<figure><img class="shot" loading="lazy" src="{img}pixelforge.webp" srcset="{img}pixelforge-s.webp 760w, {img}pixelforge.webp 1400w" '
             f'sizes="(max-width: 860px) 90vw, 700px" width="1400" height="788" alt="{t["px_alt"]}">'
-            f'<figcaption>{t["px_cap"]}</figcaption></figure>'
-            f'<div class="gain"><p>{t["px_gain"]}</p><dl>{gains}</dl><p>{t["px_but"]}</p></div>'),
-        job("c", "mini-job-scheduler", t["js_title"], (f'<p>{t["js_1"]}</p>', why(t["js_why"])),
+            f'<figcaption>{t["px_cap"]}</figcaption></figure>', faster(lang)),
+        job("c", "mini-job-scheduler", (f'<p>{t["js_1"]}</p><p>{t["js_2"]}</p>', why(t["js_why"])),
             "C++14, std::thread, PIMPL, CMake", [(GITHUB + "/mini-job-scheduler", t["code"])],
             f'<pre class="term" tabindex="0" lang="en">{TERMINAL}</pre>'),
-        job("d", "flappy-bird", t["fb_title"], (f'<p>{t["fb_1"]}</p>', why(t["fb_why"])),
+        job("d", "flappy-bird", (f'<p>{t["fb_1"]}</p>', why(t["fb_why"])),
             "Qt 5, Qt Widgets, C++, CMake", [(GITHUB + "/flappy-bird", t["code"]), ("https://youtube.com/shorts/xDpE3ET5EFU", t["fb_video"])],
             f'<div class="pair"><img loading="lazy" src="{img}flappy-play.webp" width="401" height="631" alt="{t["fb_alt"][0]}">'
             f'<img loading="lazy" src="{img}flappy-over.webp" width="400" height="630" alt="{t["fb_alt"][1]}"></div>'),
