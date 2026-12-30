@@ -57,8 +57,7 @@ TEXT = {
                 "detection, flips and rotation.",
         "px_2": "I wrote it to measure what modern C++ techniques do to speed. It began in plain C and moved to C++20 step "
                 "by step, and I timed every step on the same 4K photo.",
-        "px_3": "All the measurements, and the guesses that turned out wrong, are in the "
-                "<a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">write-up</a>.",
+        "px_3": "The measurement results are in the <a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">write-up</a>.",
         "px_fast": "What I made faster",
         "px_fast_1": "How long a filter takes on a 4K photo, before and now (Apple A18 Pro).",
         "px_times": ("before", "now"),
@@ -160,8 +159,7 @@ TEXT = {
                 "keskinleştirme, kenar bulma, çevirme ve döndürme.",
         "px_2": "Modern C++ tekniklerinin hıza etkisini ölçmek için yazdım. Düz C ile başladım, adım adım C++20'ye geçtim; "
                 "her adımda süreleri aynı 4K fotoğrafla ölçtüm.",
-        "px_3": "Bütün ölçümler ve yanlış çıkan tahminlerim "
-                "<a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">özet yazısında</a> (İngilizce).",
+        "px_3": "Ölçüm sonuçları <a href=\"https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md\">özet yazısında</a> (İngilizce).",
         "px_fast": "Neyi hızlandırdım?",
         "px_fast_1": "4K bir fotoğrafta filtrenin süresi, önce ve şimdi (Apple A18 Pro).",
         "px_times": ("önce", "şimdi"),
