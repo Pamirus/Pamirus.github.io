@@ -2,7 +2,8 @@
 
 My personal site and the web pages of my apps, served by GitHub Pages at https://pamirus.github.io/.
 
-- `index.html`, `tr/index.html` and `404.html` are written by `home/render.py`; the texts are in that script, the style
+- `index.html`, `tr/index.html`, `404.html` and `sitemap.xml` (every page of the site that search engines may show; run
+  it again when a page is added) are written by `home/render.py`; the texts are in that script, the style
   and pictures in `home/`. The small working interface on the first screen is `home/panel.js`, the lines behind it `home/signal.js`, the light and dark choice `home/theme.js`. The Station Shift picture and video come from `station-shift/img/video/`.
 - `cv/cv-en.md` and `cv/cv-tr.md`: my CV in English and Turkish. Only these two are edited: a workflow
   (`.github/workflows/cv.yml`) then writes the pages (`cv/`, `tr/cv/`) and prints their PDFs with `cv/render.py`. By hand:

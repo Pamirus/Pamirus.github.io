@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Writes the home page (index.html in English, tr/index.html in Turkish) and 404.html.
+"""Writes the home page (index.html in English, tr/index.html in Turkish), 404.html and sitemap.xml.
 
     python3 home/render.py
 
@@ -8,6 +8,7 @@ script, cv/render.py: run that too after a change in home.css or theme.js.
 """
 
 import hashlib
+import re
 from pathlib import Path
 
 from theme import theme_button, theme_script
@@ -19,8 +20,8 @@ LINKEDIN = "https://www.linkedin.com/in/zekipamir"
 
 TEXT = {
     "en": {
-        "title": "Pamir Fesçioğlu",
-        "description": "C++ and Qt engineer in Istanbul: projects, CV and phone apps.",
+        "title": "Pamir Fesçioğlu, C++ and Qt engineer",
+        "description": "I build desktop interfaces in C++ and Qt, in Istanbul. My projects, my CV and the phone apps I make.",
         "skip": "Skip to the content",
         "nav": [("#home", "Home"), ("#cpp", "Projects"), ("#resume", "CV"), ("#phone", "Apps")],
         "other": ("tr/", "tr", "Türkçe"),
@@ -42,15 +43,13 @@ TEXT = {
                  "on missions.",
         "gcs_how": "The screen shows its attitude, battery, link and position live. You draw a mission or a survey pattern "
                    "on the map and upload it. Flights can be recorded and replayed.",
-        "gcs_2": "The aircraft is a simulator that runs as a separate program. The two talk over UDP with a binary "
-                 "protocol of my own: CRC checks, sequence numbers, and commands that are sent again until they are "
-                 "acknowledged. The tests also run it with 30% of the packets dropped.",
-        "gcs_why": [("Why Qt", "The UDP socket, the timers, the network thread and the screen all come from one library. "
-                     "Decoded packets cross from the network thread to the interface as queued signals, so the code "
-                     "needs no locks of its own."),
-                    ("What I made faster", "A packet only marks the data as changed. The telemetry on the screen is refreshed "
-                     "at most 30 times a second, however fast packets arrive. The map has two layers: the terrain "
-                     "is drawn again only when the view moves.")],
+        "gcs_2": "The aircraft is not a real one but a simulator: a separate program that talks to the station over the "
+                 "network. A bad connection does not stop the work: a command that gets lost on the way is sent again, "
+                 "and if no answer comes at all, the screen says so.",
+        "gcs_why": [("Why Qt", "The network, the timers and the screen come from one library. A separate thread receives the "
+                     "data and hands it to the interface with Qt's signals, so the screen never waits for the network."),
+                    ("What I made faster", "However fast the data comes in, the readouts are refreshed at most 30 times a "
+                     "second. The ground of the map is drawn again only when the map is moved or zoomed.")],
         "gcs_alt": "mini-gcs during a simulated flight: mission list on the left, the route on the map, an artificial "
                    "horizon and battery, link and speed readouts on the right.",
         "px_1": "A command-line program that applies filters to photos: grayscale, brightness, blur, sharpening, edge "
@@ -73,14 +72,10 @@ TEXT = {
         "px_cap": "One photo through pixelforge's own filters: original, grayscale, negative, threshold, edges. "
                   "Photo by W.carter, CC0.",
         "js_1": "A job scheduler for the command line: it sorts jobs by priority and runs two of them at the same time.",
-        "js_2": "You add a job with a name, a duration and a priority. Jobs wait in a thread-safe queue, and two worker "
-                "threads take them in order. You can follow them, and cancel the ones still waiting.",
-        "js_why": [("How it waits", "Workers with nothing to do sleep on a condition variable instead of asking the queue "
-                    "again and again. The queue is not locked while a job runs, so jobs can be added and cancelled meanwhile.")],
-        "fb_1": "A clone of the arcade game Flappy Bird, written with Qt Widgets: you steer the bird between the pipes and "
-                "collect points. I made the textures myself.",
-        "fb_why": [("Why Qt Widgets", "A game this small needs no engine. <code>QPainter</code> draws the scene, a "
-                    "<code>QTimer</code> moves it on every 16 ms, and signals carry the score and the end of the game to the window.")],
+        "js_2": "Jobs wait in a thread-safe queue. A worker with nothing to do sleeps instead of asking the queue again and again.",
+        "fb_1": "A clone of the arcade game Flappy Bird, written with Qt Widgets. I made the textures myself.",
+        "fb_2": "A game this small needs no engine: <code>QPainter</code> draws the scene and a <code>QTimer</code> moves it on "
+                "every 16 ms.",
         "fb_video": "Watch it on YouTube",
         "fb_alt": ("The bird flying between two green pipes.", "The game over screen after the bird hit a pipe."),
         "cv": "CV",
@@ -124,8 +119,8 @@ TEXT = {
         "source": "Source of this site",
     },
     "tr": {
-        "title": "Pamir Fesçioğlu",
-        "description": "İstanbul'da C++ ve Qt mühendisi: projeler, CV ve telefon uygulamaları.",
+        "title": "Pamir Fesçioğlu, C++ ve Qt mühendisi",
+        "description": "İstanbul'da C++ ve Qt ile masaüstü arayüzleri yapıyorum. Projelerim, CV'm ve telefon uygulamalarım.",
         "skip": "İçeriğe geç",
         "nav": [("#home", "Ana sayfa"), ("#cpp", "Projeler"), ("#resume", "CV"), ("#phone", "Uygulamalar")],
         "other": ("../", "en", "English"),
@@ -145,14 +140,13 @@ TEXT = {
         "gcs_1": "İHA'lar için yer kontrol istasyonu: uçan aracı bilgisayardan izlemeye ve ona görev göndermeye yarar.",
         "gcs_how": "Aracın yönelimi, bataryası, bağlantısı ve konumu ekranda canlı görünür. Haritada bir görev ya da tarama "
                    "rotası çizilip araca yüklenir. Uçuşlar kaydedilip yeniden oynatılabilir.",
-        "gcs_2": "Araç, ayrı bir program olarak çalışan bir simülatör. İkisi UDP üzerinden kendi yazdığım ikili bir "
-                 "protokolle haberleşiyor: CRC denetimi, sıra numaraları ve onay gelene kadar yeniden gönderilen "
-                 "komutlar. Testler bunu paketlerin %30'u düşerken de çalıştırıyor.",
-        "gcs_why": [("Neden Qt?", "UDP soketi, zamanlayıcılar, ağ thread'i ve ekran tek kütüphaneden geliyor. Çözülen paketler "
-                     "ağ thread'inden arayüze kuyruklu sinyalle geçiyor; bu yüzden kendi kodumda tek bir kilit yok."),
-                    ("Neyi hızlandırdım?", "Gelen paket yalnız verinin değiştiğini işaretliyor. Ekrandaki telemetri, paketler ne "
-                     "kadar hızlı gelirse gelsin saniyede en çok 30 kez yenileniyor. Harita iki katman: zemin yalnız "
-                     "görünüm değişince yeniden çiziliyor.")],
+        "gcs_2": "Uçan araç gerçek değil, bir simülatör: ayrı bir program olarak çalışıyor ve istasyonla ağ üzerinden "
+                 "haberleşiyor. Bağlantı kötüyken de iş yürüyor: yolda kaybolan komut yeniden gönderiliyor, hiç yanıt "
+                 "gelmezse ekranda yazıyor.",
+        "gcs_why": [("Neden Qt?", "Ağ, zamanlayıcılar ve ekran tek kütüphaneden geliyor. Veriyi ayrı bir thread alıyor ve "
+                     "Qt'nin sinyalleriyle arayüze iletiyor; ekran ağı hiç beklemiyor."),
+                    ("Neyi hızlandırdım?", "Veri ne kadar hızlı gelirse gelsin göstergeler saniyede en çok 30 kez yenileniyor. "
+                     "Haritanın zemini de yalnız harita kaydırılınca ya da yakınlaştırılınca yeniden çiziliyor.")],
         "gcs_alt": "mini-gcs, simülasyon uçuşu sırasında: solda görev listesi, ortada haritadaki rota, sağda yapay ufuk ile "
                    "batarya, bağlantı ve hız göstergeleri.",
         "px_1": "Fotoğraflara komut satırından filtre uygulayan bir program: gri tonlama, parlaklık, bulanıklaştırma, "
@@ -176,14 +170,10 @@ TEXT = {
                   "Fotoğraf: W.carter, CC0.",
         "js_1": "Komut satırında çalışan bir iş zamanlayıcı: işleri önceliğe göre sıralar ve aynı anda iki işi birden "
                 "çalıştırır.",
-        "js_2": "Bir iş eklerken adı, süresi ve önceliği verilir. İşler thread güvenli bir kuyrukta bekler, iki işçi thread "
-                "onları sırayla alır. Durumları izlenebilir, bekleyenler iptal edilebilir.",
-        "js_why": [("Nasıl bekliyor?", "İşi olmayan thread, kuyruğu sürekli yoklamak yerine condition variable üzerinde uyuyor. "
-                    "Kuyruk iş çalışırken kilitli kalmıyor; o sırada yeni iş eklenebiliyor, bekleyen iptal edilebiliyor.")],
-        "fb_1": "Flappy Bird oyununun Qt Widgets ile yazılmış bir kopyası: kuşu boruların arasından geçirip puan topluyorsun. "
-                "Görsellerini kendim yaptım.",
-        "fb_why": [("Neden Qt Widgets?", "Bu kadar küçük bir oyun için oyun motoru gerekmiyor. Sahneyi <code>QPainter</code> çiziyor, "
-                    "<code>QTimer</code> 16 ms'de bir ilerletiyor; skor ve oyunun bitişi pencereye sinyalle gidiyor.")],
+        "js_2": "İşler thread güvenli bir kuyrukta bekler. İşi olmayan thread, kuyruğu sürekli yoklamak yerine uyur.",
+        "fb_1": "Flappy Bird oyununun Qt Widgets ile yazılmış bir kopyası. Görsellerini kendim yaptım.",
+        "fb_2": "Bu kadar küçük bir oyuna oyun motoru gerekmiyor: sahneyi <code>QPainter</code> çiziyor, <code>QTimer</code> "
+                "16 ms'de bir ilerletiyor.",
         "fb_video": "YouTube'da izle",
         "fb_alt": ("Kuş iki yeşil borunun arasında uçuyor.", "Kuş boruya çarptıktan sonra oyun bitti ekranı."),
         "cv": "CV",
@@ -364,6 +354,15 @@ def faster(lang):
     return f'<div class="gain"><h4>{t["px_fast"]}</h4><p>{t["px_fast_1"]}</p><dl class="why">{cards}</dl></div>'
 
 
+def small(name, body, tools, links, picture):
+    """A small project: a card half as wide as the page."""
+    links = "".join(f'<a href="{href}">{label}</a>' for href, label in links)
+    return f"""<article class="small">
+<div><h3 lang="en">{name}</h3>{body}<p class="tools">{tools}</p><p class="links">{links}</p></div>
+{picture}
+</article>"""
+
+
 def job(kind, name, body, tools, links, picture, below=""):
     links = "".join(f'<a href="{href}">{label}</a>' for href, label in links)
     title = f'<h3 lang="en">{name}</h3>'
@@ -385,13 +384,7 @@ Job cleanup added.
 Scheduler started with workers.
 
 <i>[Worker 1]</i> Started Job 1 (backup)
-<i>[Worker 2]</i> Started Job 2 (cleanup)
-<b>&gt; list</b>
-
-ID    NAME           PRIORITY  STATUS
--------------------------------------------
-1     backup         HIGH      RUNNING
-2     cleanup        LOW       RUNNING"""
+<i>[Worker 2]</i> Started Job 2 (cleanup)"""
 
 
 def page(lang):
@@ -416,13 +409,14 @@ def page(lang):
             f'<figure><img class="shot" loading="lazy" src="{img}pixelforge.webp" srcset="{img}pixelforge-s.webp 760w, {img}pixelforge.webp 1400w" '
             f'sizes="(max-width: 860px) 90vw, 700px" width="1400" height="788" alt="{t["px_alt"]}">'
             f'<figcaption>{t["px_cap"]}</figcaption></figure>', faster(lang)),
-        job("c", "mini-job-scheduler", (f'<p>{t["js_1"]}</p><p>{t["js_2"]}</p>', why(t["js_why"])),
-            "C++14, std::thread, PIMPL, CMake", [(GITHUB + "/mini-job-scheduler", t["code"])],
-            f'<pre class="term" tabindex="0" lang="en">{TERMINAL}</pre>'),
-        job("d", "flappy-bird", (f'<p>{t["fb_1"]}</p>', why(t["fb_why"])),
-            "Qt 5, Qt Widgets, C++, CMake", [(GITHUB + "/flappy-bird", t["code"]), ("https://youtube.com/shorts/xDpE3ET5EFU", t["fb_video"])],
+        '<div class="smalls">' + small(
+            "mini-job-scheduler", f'<p>{t["js_1"]}</p><p>{t["js_2"]}</p>', "C++14, std::thread, PIMPL, CMake",
+            [(GITHUB + "/mini-job-scheduler", t["code"])], f'<pre class="term" tabindex="0" lang="en">{TERMINAL}</pre>')
+        + small(
+            "flappy-bird", f'<p>{t["fb_1"]}</p><p>{t["fb_2"]}</p>', "Qt 5, Qt Widgets, C++, CMake",
+            [(GITHUB + "/flappy-bird", t["code"]), ("https://youtube.com/shorts/xDpE3ET5EFU", t["fb_video"])],
             f'<div class="pair"><img loading="lazy" src="{img}flappy-play.webp" width="401" height="631" alt="{t["fb_alt"][0]}">'
-            f'<img loading="lazy" src="{img}flappy-over.webp" width="400" height="630" alt="{t["fb_alt"][1]}"></div>'),
+            f'<img loading="lazy" src="{img}flappy-over.webp" width="400" height="630" alt="{t["fb_alt"][1]}"></div>') + "</div>",
     ]
 
     return f"""{head(lang, t, "" if lang == "en" else "tr/", up)}
@@ -518,12 +512,25 @@ def not_found():
 """
 
 
+def sitemap():
+    """Every page of the whole site that search engines may show; robots.txt points here."""
+    addresses = []
+    for page in ROOT.rglob("*.html"):
+        head = page.read_text(encoding="utf-8").split("</head>")[0]
+        if re.search(r'<meta name="robots"[^>]*noindex|http-equiv="refresh"', head, re.I):
+            continue
+        addresses.append(SITE + page.relative_to(ROOT).as_posix().removesuffix("index.html"))
+    rows = "\n".join(f"<url><loc>{address}</loc></url>" for address in sorted(addresses))
+    return (f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{rows}\n</urlset>\n')
+
+
 def main():
     (ROOT / "tr").mkdir(exist_ok=True)
     (ROOT / "index.html").write_text(page("en"), encoding="utf-8")
     (ROOT / "tr/index.html").write_text(page("tr"), encoding="utf-8")
     (ROOT / "404.html").write_text(not_found(), encoding="utf-8")
-    print("wrote index.html, tr/index.html, 404.html")
+    (ROOT / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
+    print("wrote index.html, tr/index.html, 404.html, sitemap.xml")
 
 
 if __name__ == "__main__":

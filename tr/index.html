@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pamir Fesçioğlu</title>
-<meta name="description" content="İstanbul'da C++ ve Qt mühendisi: projeler, CV ve telefon uygulamaları.">
+<title>Pamir Fesçioğlu, C++ ve Qt mühendisi</title>
+<meta name="description" content="İstanbul'da C++ ve Qt ile masaüstü arayüzleri yapıyorum. Projelerim, CV'm ve telefon uygulamalarım.">
 <link rel="canonical" href="https://pamirus.github.io/tr/">
 <link rel="alternate" hreflang="en" href="https://pamirus.github.io/">
 <link rel="alternate" hreflang="tr" href="https://pamirus.github.io/tr/">
 <link rel="alternate" hreflang="x-default" href="https://pamirus.github.io/">
 <meta property="og:type" content="profile">
-<meta property="og:title" content="Pamir Fesçioğlu">
-<meta property="og:description" content="İstanbul'da C++ ve Qt mühendisi: projeler, CV ve telefon uygulamaları.">
+<meta property="og:title" content="Pamir Fesçioğlu, C++ ve Qt mühendisi">
+<meta property="og:description" content="İstanbul'da C++ ve Qt ile masaüstü arayüzleri yapıyorum. Projelerim, CV'm ve telefon uygulamalarım.">
 <meta property="og:url" content="https://pamirus.github.io/tr/">
 <meta property="og:image" content="https://pamirus.github.io/home/img/og.jpg">
 <meta property="og:image:width" content="1200">
@@ -24,7 +24,7 @@
 <script src="../home/theme.js?v=4777ca7c"></script>
 <noscript><style>.theme { display: none !important; }</style></noscript>
 <link rel="preload" href="../home/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home/home.css?v=bca5bfe2">
+<link rel="stylesheet" href="../home/home.css?v=636e4e52">
 </head>
 <body>
 <a class="skip" href="#cpp">İçeriğe geç</a>
@@ -50,14 +50,15 @@ connect(<i>motor</i>, &amp;<b>Motor::measured</b>,
 <article class="job a">
 <figure class="pic"><picture><source media="(max-width: 640px)" srcset="../home/img/mini-gcs-s.webp" width="910" height="863"><img class="shot" src="../home/img/mini-gcs.webp" width="1600" height="863" alt="mini-gcs, simülasyon uçuşu sırasında: solda görev listesi, ortada haritadaki rota, sağda yapay ufuk ile batarya, bağlantı ve hız göstergeleri."></picture></figure>
 <div class="say"><h3 lang="en">mini-gcs</h3><p>İHA'lar için yer kontrol istasyonu: uçan aracı bilgisayardan izlemeye ve ona görev göndermeye yarar.</p><p>Aracın yönelimi, bataryası, bağlantısı ve konumu ekranda canlı görünür. Haritada bir görev ya da tarama rotası çizilip araca yüklenir. Uçuşlar kaydedilip yeniden oynatılabilir.</p></div>
-<div class="say"><p>Araç, ayrı bir program olarak çalışan bir simülatör. İkisi UDP üzerinden kendi yazdığım ikili bir protokolle haberleşiyor: CRC denetimi, sıra numaraları ve onay gelene kadar yeniden gönderilen komutlar. Testler bunu paketlerin %30'u düşerken de çalıştırıyor.</p><dl class="why"><div><dt>Neden Qt?</dt><dd>UDP soketi, zamanlayıcılar, ağ thread'i ve ekran tek kütüphaneden geliyor. Çözülen paketler ağ thread'inden arayüze kuyruklu sinyalle geçiyor; bu yüzden kendi kodumda tek bir kilit yok.</dd></div><div><dt>Neyi hızlandırdım?</dt><dd>Gelen paket yalnız verinin değiştiğini işaretliyor. Ekrandaki telemetri, paketler ne kadar hızlı gelirse gelsin saniyede en çok 30 kez yenileniyor. Harita iki katman: zemin yalnız görünüm değişince yeniden çiziliyor.</dd></div></dl><p class="tools">Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/mini-gcs">Kod GitHub'da</a></p></div>
+<div class="say"><p>Uçan araç gerçek değil, bir simülatör: ayrı bir program olarak çalışıyor ve istasyonla ağ üzerinden haberleşiyor. Bağlantı kötüyken de iş yürüyor: yolda kaybolan komut yeniden gönderiliyor, hiç yanıt gelmezse ekranda yazıyor.</p><dl class="why"><div><dt>Neden Qt?</dt><dd>Ağ, zamanlayıcılar ve ekran tek kütüphaneden geliyor. Veriyi ayrı bir thread alıyor ve Qt'nin sinyalleriyle arayüze iletiyor; ekran ağı hiç beklemiyor.</dd></div><div><dt>Neyi hızlandırdım?</dt><dd>Veri ne kadar hızlı gelirse gelsin göstergeler saniyede en çok 30 kez yenileniyor. Haritanın zemini de yalnız harita kaydırılınca ya da yakınlaştırılınca yeniden çiziliyor.</dd></div></dl><p class="tools">Qt 6, QML, C++20, UDP, Qt Test, CMake, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/mini-gcs">Kod GitHub'da</a></p></div>
 </article>
 <article class="job b">
 <div class="pic"><figure><img class="shot" loading="lazy" src="../home/img/pixelforge.webp" srcset="../home/img/pixelforge-s.webp 760w, ../home/img/pixelforge.webp 1400w" sizes="(max-width: 860px) 90vw, 700px" width="1400" height="788" alt="Bir kedi fotoğrafı beş eğik şerit hâlinde: özgün hâli, gri tonlama, negatif, eşikleme ve kenarlar."><figcaption>Tek fotoğraf, pixelforge'un kendi filtreleriyle: özgün hâli, gri tonlama, negatif, eşikleme, kenarlar. Fotoğraf: W.carter, CC0.</figcaption></figure></div>
 <div class="say"><h3 lang="en">pixelforge</h3><p>Fotoğraflara komut satırından filtre uygulayan bir program: gri tonlama, parlaklık, bulanıklaştırma, keskinleştirme, kenar bulma, çevirme ve döndürme.</p><p>Modern C++ tekniklerinin hıza etkisini ölçmek için yazdım. Düz C ile başladım, adım adım C++20'ye geçtim; her adımda süreleri aynı 4K fotoğrafla ölçtüm.</p><p>Ölçüm sonuçları <a href="https://github.com/Pamirus/pixelforge/blob/main/docs/summary.md">özet yazısında</a> (İngilizce).</p><p class="tools">C++20, CMake, GoogleTest, Google Benchmark, sanitizers, GitHub Actions</p><p class="links"><a href="https://github.com/Pamirus/pixelforge">Kod GitHub'da</a></p></div><div class="gain"><h4>Neyi hızlandırdım?</h4><p>4K bir fotoğrafta filtrenin süresi, önce ve şimdi (Apple A18 Pro).</p><dl class="why"><div><dt>Bulanıklaştırma 7,8 kat hızlandı</dt><dd class="ran"><span>önce</span><i style="width:100%"></i><b>169 ms</b><span>şimdi</span><i style="width:12.8%"></i><b>21,6 ms</b></dd><dd>Her piksel, çevresindeki 5&nbsp;×&nbsp;5'lik karenin ortalamasını alır. Önceden bu 25 değer her piksel için baştan toplanıyordu. Şimdi bir önceki pikselin toplamı kullanılıyor: yeni giren sütun ekleniyor, çıkan sütun düşülüyor.</dd></div><div><dt>Yatay çevirme 8,6 kat hızlandı</dt><dd class="ran"><span>önce</span><i style="width:100%"></i><b>4,15 ms</b><span>şimdi</span><i style="width:11.7%"></i><b>0,485 ms</b></dd><dd>Fotoğrafı ayna görüntüsüne çevirir. Önceden pikseller tek tek yer değiştiriyordu. Şimdi ARM işlemcilerin NEON komutlarıyla 16 piksel birden yer değiştiriyor.</dd></div><div><dt>Parlaklık ayarı 4,5 kat hızlandı</dt><dd class="ran"><span>önce</span><i style="width:100%"></i><b>1,84 ms</b><span>şimdi</span><i style="width:22.3%"></i><b>0,41 ms</b></dd><dd>Her renk değerine aynı sayıyı ekler. Önceden hesap 32 bitle yapılıyor, işlemci bir komutta 4 değer işliyordu. Şimdi 8 bitle yapılıyor, bir komutta 16 değer işleniyor.</dd></div></dl></div>
 </article>
-<article class="job c">
-<div class="pic"><pre class="term" tabindex="0" lang="en"><b>&gt; add backup 3 high</b>
+<div class="smalls"><article class="small">
+<div><h3 lang="en">mini-job-scheduler</h3><p>Komut satırında çalışan bir iş zamanlayıcı: işleri önceliğe göre sıralar ve aynı anda iki işi birden çalıştırır.</p><p>İşler thread güvenli bir kuyrukta bekler. İşi olmayan thread, kuyruğu sürekli yoklamak yerine uyur.</p><p class="tools">C++14, std::thread, PIMPL, CMake</p><p class="links"><a href="https://github.com/Pamirus/mini-job-scheduler">Kod GitHub'da</a></p></div>
+<pre class="term" tabindex="0" lang="en"><b>&gt; add backup 3 high</b>
 Job backup added.
 <b>&gt; add cleanup 2 low</b>
 Job cleanup added.
@@ -65,19 +66,11 @@ Job cleanup added.
 Scheduler started with workers.
 
 <i>[Worker 1]</i> Started Job 1 (backup)
-<i>[Worker 2]</i> Started Job 2 (cleanup)
-<b>&gt; list</b>
-
-ID    NAME           PRIORITY  STATUS
--------------------------------------------
-1     backup         HIGH      RUNNING
-2     cleanup        LOW       RUNNING</pre></div>
-<div class="say"><h3 lang="en">mini-job-scheduler</h3><p>Komut satırında çalışan bir iş zamanlayıcı: işleri önceliğe göre sıralar ve aynı anda iki işi birden çalıştırır.</p><p>Bir iş eklerken adı, süresi ve önceliği verilir. İşler thread güvenli bir kuyrukta bekler, iki işçi thread onları sırayla alır. Durumları izlenebilir, bekleyenler iptal edilebilir.</p><dl class="why"><div><dt>Nasıl bekliyor?</dt><dd>İşi olmayan thread, kuyruğu sürekli yoklamak yerine condition variable üzerinde uyuyor. Kuyruk iş çalışırken kilitli kalmıyor; o sırada yeni iş eklenebiliyor, bekleyen iptal edilebiliyor.</dd></div></dl><p class="tools">C++14, std::thread, PIMPL, CMake</p><p class="links"><a href="https://github.com/Pamirus/mini-job-scheduler">Kod GitHub'da</a></p></div>
-</article>
-<article class="job d">
-<div class="pic"><div class="pair"><img loading="lazy" src="../home/img/flappy-play.webp" width="401" height="631" alt="Kuş iki yeşil borunun arasında uçuyor."><img loading="lazy" src="../home/img/flappy-over.webp" width="400" height="630" alt="Kuş boruya çarptıktan sonra oyun bitti ekranı."></div></div>
-<div class="say"><h3 lang="en">flappy-bird</h3><p>Flappy Bird oyununun Qt Widgets ile yazılmış bir kopyası: kuşu boruların arasından geçirip puan topluyorsun. Görsellerini kendim yaptım.</p><dl class="why"><div><dt>Neden Qt Widgets?</dt><dd>Bu kadar küçük bir oyun için oyun motoru gerekmiyor. Sahneyi <code>QPainter</code> çiziyor, <code>QTimer</code> 16 ms'de bir ilerletiyor; skor ve oyunun bitişi pencereye sinyalle gidiyor.</dd></div></dl><p class="tools">Qt 5, Qt Widgets, C++, CMake</p><p class="links"><a href="https://github.com/Pamirus/flappy-bird">Kod GitHub'da</a><a href="https://youtube.com/shorts/xDpE3ET5EFU">YouTube'da izle</a></p></div>
-</article>
+<i>[Worker 2]</i> Started Job 2 (cleanup)</pre>
+</article><article class="small">
+<div><h3 lang="en">flappy-bird</h3><p>Flappy Bird oyununun Qt Widgets ile yazılmış bir kopyası. Görsellerini kendim yaptım.</p><p>Bu kadar küçük bir oyuna oyun motoru gerekmiyor: sahneyi <code>QPainter</code> çiziyor, <code>QTimer</code> 16 ms'de bir ilerletiyor.</p><p class="tools">Qt 5, Qt Widgets, C++, CMake</p><p class="links"><a href="https://github.com/Pamirus/flappy-bird">Kod GitHub'da</a><a href="https://youtube.com/shorts/xDpE3ET5EFU">YouTube'da izle</a></p></div>
+<div class="pair"><img loading="lazy" src="../home/img/flappy-play.webp" width="401" height="631" alt="Kuş iki yeşil borunun arasında uçuyor."><img loading="lazy" src="../home/img/flappy-over.webp" width="400" height="630" alt="Kuş boruya çarptıktan sonra oyun bitti ekranı."></div>
+</article></div>
 </div></section>
 
 <section class="band cv" id="resume"><div class="in">
