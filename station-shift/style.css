@@ -392,6 +392,13 @@ details.job video.jobclip { display: block; width: 100%; max-width: 640px; heigh
 .gameplay { margin: 0 -16px; border-bottom: 3px solid #a3261f; background: #1b1a17; }
 .gameplay video, .gameplay img { display: block; width: 100%; height: auto; aspect-ratio: 20 / 9; background: #1b1a17; image-rendering: pixelated; image-rendering: crisp-edges; }
 .gameplay .still { display: none; }
+.gameplay { position: relative; }
+.gameplay .sound { position: absolute; right: 8px; bottom: 8px; width: 44px; height: 44px; padding: 0; display: flex; align-items: center; justify-content: center; color: #efe9da; background: rgba(27, 26, 23, 0.7); border: 1px solid rgba(239, 233, 218, 0.45); border-radius: 22px; cursor: pointer; }
+.gameplay .sound[hidden] { display: none; }
+.gameplay .sound .waves, .gameplay .sound[aria-pressed="true"] .off { display: none; }
+.gameplay .sound[aria-pressed="true"] .waves { display: inline; }
+.gameplay .soon { position: absolute; left: 0; right: 0; bottom: 11%; text-align: center; color: #efe9da; font-size: clamp(14px, 3.4vw, 26px); letter-spacing: 0.18em; text-transform: uppercase; text-shadow: 0 1px 3px #000; opacity: 0; pointer-events: none; transition: opacity 0.4s; }
+.gameplay .soon.shown { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { .gameplay .motion { display: none; } .gameplay .still { display: block; } }
 @media (min-width: 700px) { .gameplay { margin: 12px 0 0; border: 1px solid var(--line); border-bottom: 3px solid #a3261f; } }
 .getit { margin: 4px 0 0; font-size: 17px; }
