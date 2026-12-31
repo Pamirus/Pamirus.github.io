@@ -407,6 +407,10 @@ details.job video.jobclip { display: block; width: 100%; max-width: 640px; heigh
 footer .footlinks { margin-left: auto; }
 @media (min-width: 640px) { nav a { font-size: 15px; padding: 7px 8px; } nav { justify-content: flex-start; gap: 0 4px; } }
 @media (max-width: 430px) { nav a { font-size: 13px; padding: 7px 3px; letter-spacing: 0; } }
+/* D560: six links in one row on a phone, in Turkish too (they are wider there). */
+@media (max-width: 430px) { header nav { gap: 0; } header nav a { padding: 5px 1px; } }
+@media (max-width: 380px) { header nav a { font-size: 12.5px; } }
+@media (max-width: 365px) { header nav a { font-size: 12px; } }
 
 /* D424: the Directorate's notes (a .note card on paper): unfinished lines with parts struck out in solid black bars. */
 .dnote {
