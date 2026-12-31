@@ -4,7 +4,7 @@
 <defs><pattern id="caution" width=".42" height=".42" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width=".42" height=".42" fill="#d9b43a"/><rect width=".21" height=".42" fill="#1a1a1a"/></pattern></defs>
 <rect width="1508" height="2126" fill="#0b111b"/>
 <text x="24" y="38" font-size="26" font-weight="700" fill="#e8edf4">Cairn Station</text>
-<text x="24" y="62" font-size="13" fill="#a6b3c4">2 decks stacked, the top deck first. 77 rooms. Floors and doors are coloured by the department that holds the key.</text>
+<text x="24" y="62" font-size="13" fill="#a6b3c4">2 decks stacked, the top deck first. 78 rooms. Floors and doors are coloured by the department that holds the key.</text>
 <g id="deck-surface" data-deck="1">
 <rect x="24" y="84" width="1460" height="52" fill="#161f29"/>
 <rect x="24" y="84" width="8" height="52" fill="#f2a33a"/>
@@ -274,22 +274,23 @@
 <g transform="translate(24 1440)">
 <g transform="scale(20)">
 <g shape-rendering="crispEdges">
-<path fill="#7d8aa0" d="M12 1h33v1h-33zM53 1h6v1h-6zM12 2h1v20h-1zM45 2h7v1h-7zM53 2h1v2h-1zM58 2h1v20h-1zM14 3h22v1h-22zM37 3h7v1h-7zM52 3h1v1h-1zM14 4h1v8h-1zM27 4h1v7h-1zM35 4h1v7h-1zM38 4h1v7h-1zM44 4h7v1h-7zM44 5h1v6h-1zM50 5h5v1h-5zM54 6h1v5h-1zM50 7h1v4h-1zM39 9h1v2h-1zM43 9h1v2h-1zM15 10h4v1h-4zM20 10h7v1h-7zM28 10h7v1h-7zM37 10h1v1h-1zM41 10h2v1h-2zM45 10h3v1h-3zM49 10h1v1h-1zM51 10h3v1h-3zM56 10h1v2h-1zM14 13h1v9h-1zM56 13h1v9h-1zM15 14h1v1h-1zM17 14h1v1h-1zM19 14h5v1h-5zM25 14h8v1h-8zM34 14h6v1h-6zM41 14h5v1h-5zM47 14h9v1h-9zM20 15h1v1h-1zM30 15h1v6h-1zM37 15h1v6h-1zM44 15h1v6h-1zM52 15h1v6h-1zM20 17h1v4h-1zM38 19h6v1h-6zM51 19h1v2h-1zM15 20h5v1h-5zM21 20h9v1h-9zM31 20h6v1h-6zM45 20h6v1h-6zM53 20h3v1h-3zM57 20h1v2h-1zM13 21h1v1h-1z"/>
+<path fill="#7d8aa0" d="M12 1h33v1h-33zM53 1h6v1h-6zM12 2h1v20h-1zM45 2h7v1h-7zM53 2h1v2h-1zM58 2h1v20h-1zM14 3h22v1h-22zM37 3h7v1h-7zM52 3h1v1h-1zM14 4h1v8h-1zM27 4h1v7h-1zM35 4h1v7h-1zM38 4h1v7h-1zM44 4h7v1h-7zM44 5h1v6h-1zM50 5h5v1h-5zM54 6h1v5h-1zM50 7h1v4h-1zM39 9h1v2h-1zM43 9h1v2h-1zM15 10h4v1h-4zM20 10h7v1h-7zM28 10h7v1h-7zM37 10h1v1h-1zM41 10h2v1h-2zM45 10h3v1h-3zM49 10h1v1h-1zM51 10h3v1h-3zM56 10h1v2h-1zM14 13h1v9h-1zM56 13h1v9h-1zM15 14h1v1h-1zM17 14h1v1h-1zM19 14h5v1h-5zM25 14h8v1h-8zM34 14h6v1h-6zM41 14h5v1h-5zM47 14h8v1h-8zM20 15h1v1h-1zM30 15h1v6h-1zM37 15h1v6h-1zM44 15h1v6h-1zM52 15h1v6h-1zM20 17h1v4h-1zM55 17h1v1h-1zM38 19h6v1h-6zM51 19h1v2h-1zM15 20h5v1h-5zM21 20h9v1h-9zM31 20h6v1h-6zM45 20h6v1h-6zM53 20h3v1h-3zM57 20h1v2h-1zM13 21h1v1h-1z"/>
 <path fill="#2e2520" d="M13 2h32v1h-32zM54 2h4v3h-4zM13 3h1v18h-1zM36 3h1v7h-1zM44 3h8v1h-8zM37 4h1v6h-1zM51 4h3v1h-3zM55 5h3v5h-3zM57 10h1v10h-1z"/>
 <path fill="#52417c" d="M15 4h12v6h-12zM39 4h5v5h-5zM40 9h3v1h-3z"/>
 <path fill="#757e87" d="M45 5h5v5h-5zM51 6h3v4h-3z"/>
 <path fill="#5d6e86" d="M15 11h41v3h-41zM16 14h1v1h-1z"/>
-<path fill="#22303f" d="M15 15h5v5h-5z"/>
+<path fill="#22303f" d="M15 15h5v5h-5zM53 15h3v2h-3zM53 17h2v3h-2zM55 18h1v2h-1z"/>
 <path fill="#716b37" d="M21 15h9v5h-9z"/>
 <path fill="#745434" d="M31 15h6v5h-6zM38 15h6v4h-6z"/>
 <path fill="#2c664a" d="M45 15h7v4h-7zM45 19h6v1h-6z"/>
 </g>
-<path fill="#7fc4ea" d="M16.18 1.18h.64v.64h-.64zM17.18 1.18h.64v.64h-.64zM19.18 1.18h.64v.64h-.64zM20.18 1.18h.64v.64h-.64zM21.18 1.18h.64v.64h-.64zM22.18 1.18h.64v.64h-.64zM40.18 1.18h.64v.64h-.64zM41.18 1.18h.64v.64h-.64zM46.18 2.18h.64v.64h-.64zM47.18 2.18h.64v.64h-.64zM16.18 3.18h.64v.64h-.64zM17.18 3.18h.64v.64h-.64zM19.18 3.18h.64v.64h-.64zM20.18 3.18h.64v.64h-.64zM21.18 3.18h.64v.64h-.64zM22.18 3.18h.64v.64h-.64zM40.18 3.18h.64v.64h-.64zM41.18 3.18h.64v.64h-.64zM52.18 3.18h.64v.64h-.64zM46.18 4.18h.64v.64h-.64zM47.18 4.18h.64v.64h-.64zM27.18 5.18h.64v.64h-.64zM52.18 5.18h.64v.64h-.64zM12.18 6.18h.64v.64h-.64zM14.18 6.18h.64v.64h-.64zM27.18 6.18h.64v.64h-.64zM12.18 7.18h.64v.64h-.64zM14.18 7.18h.64v.64h-.64zM27.18 7.18h.64v.64h-.64zM15.18 10.18h.64v.64h-.64zM16.18 10.18h.64v.64h-.64zM20.18 10.18h.64v.64h-.64zM21.18 10.18h.64v.64h-.64zM22.18 10.18h.64v.64h-.64zM24.18 10.18h.64v.64h-.64zM31.18 10.18h.64v.64h-.64zM34.18 10.18h.64v.64h-.64zM41.18 10.18h.64v.64h-.64zM42.18 10.18h.64v.64h-.64zM12.18 11.18h.64v.64h-.64zM14.18 11.18h.64v.64h-.64zM56.18 11.18h.64v.64h-.64zM58.18 11.18h.64v.64h-.64zM12.18 13.18h.64v.64h-.64zM14.18 13.18h.64v.64h-.64zM56.18 13.18h.64v.64h-.64zM58.18 13.18h.64v.64h-.64zM15.18 14.18h.64v.64h-.64zM19.18 14.18h.64v.64h-.64zM21.18 14.18h.64v.64h-.64zM22.18 14.18h.64v.64h-.64zM23.18 14.18h.64v.64h-.64zM25.18 14.18h.64v.64h-.64zM26.18 14.18h.64v.64h-.64zM27.18 14.18h.64v.64h-.64zM28.18 14.18h.64v.64h-.64zM29.18 14.18h.64v.64h-.64zM31.18 14.18h.64v.64h-.64zM32.18 14.18h.64v.64h-.64zM34.18 14.18h.64v.64h-.64zM35.18 14.18h.64v.64h-.64zM36.18 14.18h.64v.64h-.64zM40.18 19.18h.64v.64h-.64zM41.18 19.18h.64v.64h-.64zM42.18 19.18h.64v.64h-.64zM17.18 20.18h.64v.64h-.64zM18.18 20.18h.64v.64h-.64zM25.18 20.18h.64v.64h-.64zM26.18 20.18h.64v.64h-.64zM27.18 20.18h.64v.64h-.64zM28.18 20.18h.64v.64h-.64zM32.18 20.18h.64v.64h-.64zM33.18 20.18h.64v.64h-.64zM34.18 20.18h.64v.64h-.64zM46.18 20.18h.64v.64h-.64zM47.18 20.18h.64v.64h-.64zM48.18 20.18h.64v.64h-.64zM54.18 20.18h.64v.64h-.64zM55.18 20.18h.64v.64h-.64z"/>
+<path fill="#7fc4ea" d="M16.18 1.18h.64v.64h-.64zM17.18 1.18h.64v.64h-.64zM19.18 1.18h.64v.64h-.64zM20.18 1.18h.64v.64h-.64zM21.18 1.18h.64v.64h-.64zM22.18 1.18h.64v.64h-.64zM40.18 1.18h.64v.64h-.64zM41.18 1.18h.64v.64h-.64zM46.18 2.18h.64v.64h-.64zM47.18 2.18h.64v.64h-.64zM16.18 3.18h.64v.64h-.64zM17.18 3.18h.64v.64h-.64zM19.18 3.18h.64v.64h-.64zM20.18 3.18h.64v.64h-.64zM21.18 3.18h.64v.64h-.64zM22.18 3.18h.64v.64h-.64zM40.18 3.18h.64v.64h-.64zM41.18 3.18h.64v.64h-.64zM52.18 3.18h.64v.64h-.64zM46.18 4.18h.64v.64h-.64zM47.18 4.18h.64v.64h-.64zM27.18 5.18h.64v.64h-.64zM52.18 5.18h.64v.64h-.64zM12.18 6.18h.64v.64h-.64zM14.18 6.18h.64v.64h-.64zM27.18 6.18h.64v.64h-.64zM12.18 7.18h.64v.64h-.64zM14.18 7.18h.64v.64h-.64zM27.18 7.18h.64v.64h-.64zM15.18 10.18h.64v.64h-.64zM16.18 10.18h.64v.64h-.64zM20.18 10.18h.64v.64h-.64zM21.18 10.18h.64v.64h-.64zM22.18 10.18h.64v.64h-.64zM24.18 10.18h.64v.64h-.64zM31.18 10.18h.64v.64h-.64zM34.18 10.18h.64v.64h-.64zM41.18 10.18h.64v.64h-.64zM42.18 10.18h.64v.64h-.64zM12.18 11.18h.64v.64h-.64zM14.18 11.18h.64v.64h-.64zM56.18 11.18h.64v.64h-.64zM58.18 11.18h.64v.64h-.64zM12.18 13.18h.64v.64h-.64zM14.18 13.18h.64v.64h-.64zM56.18 13.18h.64v.64h-.64zM58.18 13.18h.64v.64h-.64zM15.18 14.18h.64v.64h-.64zM19.18 14.18h.64v.64h-.64zM21.18 14.18h.64v.64h-.64zM22.18 14.18h.64v.64h-.64zM23.18 14.18h.64v.64h-.64zM25.18 14.18h.64v.64h-.64zM26.18 14.18h.64v.64h-.64zM27.18 14.18h.64v.64h-.64zM28.18 14.18h.64v.64h-.64zM29.18 14.18h.64v.64h-.64zM31.18 14.18h.64v.64h-.64zM32.18 14.18h.64v.64h-.64zM34.18 14.18h.64v.64h-.64zM35.18 14.18h.64v.64h-.64zM36.18 14.18h.64v.64h-.64zM40.18 19.18h.64v.64h-.64zM41.18 19.18h.64v.64h-.64zM42.18 19.18h.64v.64h-.64zM17.18 20.18h.64v.64h-.64zM18.18 20.18h.64v.64h-.64zM25.18 20.18h.64v.64h-.64zM26.18 20.18h.64v.64h-.64zM27.18 20.18h.64v.64h-.64zM28.18 20.18h.64v.64h-.64zM32.18 20.18h.64v.64h-.64zM33.18 20.18h.64v.64h-.64zM34.18 20.18h.64v.64h-.64zM46.18 20.18h.64v.64h-.64zM47.18 20.18h.64v.64h-.64zM48.18 20.18h.64v.64h-.64z"/>
 <path fill="#b9cbdc" stroke="#0b111b" stroke-width=".1" d="M50.05 6.05h.9v.9h-.9zM40.05 10.05h.9v.9h-.9zM48.05 10.05h.9v.9h-.9zM46.05 14.05h.9v.9h-.9z"/>
 <path fill="#9a5ad8" stroke="#0b111b" stroke-width=".1" d="M19.05 10.05h.9v.9h-.9z"/>
 <path fill="url(#caution)" stroke="#0b111b" stroke-width=".1" d="M36.05 10.05h.9v.9h-.9zM55.05 10.05h.9v.9h-.9zM14.05 12.05h.9v.9h-.9zM56.05 12.05h.9v.9h-.9zM18.05 14.05h.9v.9h-.9z"/>
 <path fill="#e8c32a" stroke="#0b111b" stroke-width=".1" d="M24.05 14.05h.9v.9h-.9zM20.05 16.05h.9v.9h-.9z"/>
 <path fill="#f08a24" stroke="#0b111b" stroke-width=".1" d="M33.05 14.05h.9v.9h-.9zM40.05 14.05h.9v.9h-.9z"/>
+<path fill="#8a8f9c" stroke="#0b111b" stroke-width=".1" d="M55.05 14.05h.9v.9h-.9z"/>
 </g>
 <g font-weight="600" text-anchor="middle" fill="#f4f7fb" stroke="#0b111b" stroke-linejoin="round" paint-order="stroke">
 <text x="840.0" y="55.2" font-size="15.0" stroke-width="4.5">Ice Crawlways</text>
@@ -302,6 +303,7 @@
 <text font-size="15.0" stroke-width="4.5"><title>Geothermal Tap</title><tspan x="680.0" y="337.0">Geothermal</tspan><tspan x="680.0" y="353.5">Tap</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Fuel Store</title><tspan x="820.0" y="337.0">Fuel</tspan><tspan x="820.0" y="353.5">Store</tspan></text>
 <text x="970.0" y="355.2" font-size="15.0" stroke-width="4.5">Seed Vault</text>
+<text font-size="14.1" stroke-width="4.2"><title>Service Passage</title><tspan x="1090.0" y="317.2">Service</tspan><tspan x="1090.0" y="332.7">Passage</tspan></text>
 <text font-size="15.0" stroke-width="4.5"><title>Cold Store</title><tspan x="1050.0" y="157.0">Cold</tspan><tspan x="1050.0" y="173.5">Store</tspan></text>
 </g>
 <g class="sign"><title>Core-Lab</title><rect x="340" y="205" width="40" height="10" rx="1" fill="#1b2f5a" stroke="#0b111b" stroke-width=".6"/><text x="360" y="212" font-size="7" font-weight="700" text-anchor="middle" fill="#dbe6ff" textLength="37" lengthAdjust="spacingAndGlyphs">Core-Lab</text></g>
@@ -323,6 +325,7 @@
 <rect x="627" y="367" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="847" y="307" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="1147" y="347" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
+<rect x="1147" y="327" width="6" height="6" rx="1" fill="#58d68d" stroke="#0b111b" stroke-width=".8"/>
 <rect x="681.5" y="365.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="690.0" y="372.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">GEO</text>
 <rect x="961.5" y="105.0" width="16.9" height="10" rx="2" fill="#f2a33a" stroke="#0b111b" stroke-width=".8"/><text x="970.0" y="112.4" font-size="6.6" font-weight="700" text-anchor="middle" fill="#0b111b">THM</text>
 <g transform="translate(542.0 262.0)"><rect width="16" height="16" rx="3" fill="#e6c45c" stroke="#0b111b"/><path d="M3 13h4v-4h4v-4h3" fill="none" stroke="#0b111b" stroke-width="1.9"/></g>
