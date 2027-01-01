@@ -1,5 +1,5 @@
-/* Home page, CV and 404 of pamirus.github.io. The apps under netce-site/,
-   pamir-tales/ and station-shift/ have their own styles. */
+/* Home page, CV and 404 of pamirus.github.io. The apps under pamir-tales/
+   and station-shift/ have their own styles. */
 
 @font-face { font-family: Geist; font-weight: 400; font-display: swap; src: url(fonts/geist-latin-400-normal.woff2) format("woff2"); unicode-range: U+0-FF, U+131, U+152-153, U+2BB-2BC, U+2C6, U+2DA, U+2DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215; }
 @font-face { font-family: Geist; font-weight: 400; font-display: swap; src: url(fonts/geist-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+100-130, U+132-151, U+154-17E; }
