@@ -1,0 +1,124 @@
+<!doctype html>
+<!-- The page the game runs in (docs/WEB.md): export_presets.cfg, preset "Web", html/custom_html_shell. The words with a dollar sign are filled in by Godot's export.
+     It shows the site's look until the game's first screen is up (src/boot.gd calls gameShown); then the game's picture is the whole window. Nothing is loaded
+     from outside. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1b1a17">
+<title>Station Shift</title>
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+<style>
+html, body { margin: 0; height: 100%; overflow: hidden; touch-action: none; background: #1b1a17; color: #e9e1ca; }
+body { font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; }
+#canvas { display: block; }
+#canvas:focus { outline: none; }
+.wall { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; padding: 16px; text-align: center; background: #232220 linear-gradient(180deg, #2e2d29, #232220 60%); }
+.seal { color: #d9584a; }
+.seal .ghost { stroke: #5e1310; opacity: 0.9; }
+.seal .inkmark { stroke: currentColor; }
+.name { margin: 0; font: 400 44px/1.1 Impact, Haettenschweiler, "Arial Narrow Bold", "Franklin Gothic Medium", "Arial Black", system-ui, sans-serif; font-synthesis: none; letter-spacing: 0.08em; text-transform: uppercase; text-shadow: 3px 2px 0 rgba(163, 38, 31, 0.9); }
+#bar { width: min(360px, 70vw); height: 14px; padding: 3px; border: 1px solid #8c836c; background: #141311; }
+#done { width: 0; height: 100%; background: #a3261f; }
+/* The game starts for some seconds in which the page's script stands still; only what the browser moves by itself (a transform) goes on. */
+.starting #done { width: 30%; will-change: transform; animation: toandfro 1.3s ease-in-out infinite alternate; }
+@keyframes toandfro { to { transform: translateX(233.3%); } }
+@media (prefers-reduced-motion: reduce) { .starting #done { width: 100%; animation: none; } }
+#said { margin: 0; max-width: 34em; }
+a { color: #f2b6a6; }
+[hidden] { display: none !important; }
+#turn { display: none; z-index: 2; }
+@media (orientation: portrait) and (max-width: 600px) { #turn { display: flex; } }
+</style>
+</head>
+<body>
+<canvas id="canvas"></canvas>
+<div class="wall" id="wall">
+<svg class="seal" viewBox="-52 -52 104 104" width="84" height="84" aria-hidden="true" focusable="false" fill="none" stroke-linecap="round" stroke-linejoin="round"><defs><g id="mark"><circle r="44" stroke-width="6.5"/><path d="M0 -32v64" stroke-width="5"/><path d="M-27 -16q6.75-6 13.5 0t13.5 0t13.5 0t13.5 0M-27 0q6.75-6 13.5 0t13.5 0t13.5 0t13.5 0M-27 16q6.75-6 13.5 0t13.5 0t13.5 0t13.5 0" stroke-width="4"/></g></defs><g class="ghost" transform="translate(3.5 2.5)"><use href="#mark"/></g><g class="inkmark"><use href="#mark"/></g></svg>
+<p class="name" lang="en">Station Shift</p>
+<div id="bar" role="progressbar" aria-valuemin="0" aria-valuemax="100"><div id="done"></div></div>
+<p id="said" aria-live="polite"><noscript>This page needs JavaScript. Bu sayfa JavaScript ister.</noscript></p>
+<a id="again" href="" hidden></a>
+<a id="back" href="../try.html" hidden></a>
+</div>
+<div class="wall" id="turn"><p id="turnsaid"></p></div>
+<script>
+// A page in the background stands still, its server with it: the music waits too. The engine makes its sound through this class.
+(function () {
+  const Sound = window.AudioContext || window.webkitAudioContext;
+  if (!Sound) return;
+  const made = [];
+  window.AudioContext = class extends Sound {
+    constructor(options) { super(options); made.push(this); }
+  };
+  document.addEventListener('visibilitychange', function () {
+    made.forEach(function (sound) { (document.hidden ? sound.suspend() : sound.resume()).catch(function () {}); });
+  });
+}());
+</script>
+<script src="index.js"></script>
+<script>
+(function () {
+  const WORDS = {
+    en: { loading: 'Loading', starting: 'Starting. This takes a few seconds.', again: 'Try again', back: 'Back to the website', turn: 'Turn your phone sideways.',
+      old: 'This browser cannot run the game: it needs WebGL 2. A recent Safari, Chrome, Edge or Firefox has it.', failed: 'The game could not be loaded.' },
+    tr: { loading: 'Yükleniyor', starting: 'Başlatılıyor. Birkaç saniye sürer.', again: 'Yeniden dene', back: 'Siteye dön', turn: 'Telefonunu yan çevir.',
+      old: 'Bu tarayıcı oyunu çalıştıramıyor: WebGL 2 gerekiyor. Safari, Chrome, Edge ve Firefox\'un yeni sürümlerinde var.', failed: 'Oyun yüklenemedi.' }
+  };
+  const address = new URLSearchParams(window.location.search);
+  const asked = address.get('lang');
+  const lang = WORDS.hasOwnProperty(asked) ? asked : ((navigator.language || '').toLowerCase().startsWith('tr') ? 'tr' : 'en');
+  const words = WORDS[lang];
+  const at = function (id) { return document.getElementById(id); };
+  document.documentElement.lang = lang;
+  at('turnsaid').textContent = words.turn;
+  at('back').textContent = words.back;
+  at('back').href = '../' + (lang === 'tr' ? 'tr/' : '') + 'try.html';
+  at('back').hidden = address.has('server');   // the trial on one's own Mac has no website around it
+  at('again').textContent = words.again;
+  at('again').href = window.location.href;
+
+  function stop(text, error) {
+    console.error(error);
+    at('bar').hidden = true;
+    at('said').textContent = text;
+    at('again').hidden = false;
+  }
+
+  // The game calls this when its first screen is up; a game that has not called after a minute is shown as it is.
+  function shown() {
+    if (at('wall')) at('wall').remove();
+  }
+  window.gameShown = shown;
+
+  const CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":13039800,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+  const missing = Engine.getMissingFeatures({ threads: false });
+  if (missing.length !== 0) {
+    stop(words.old, missing.join('\n'));
+    return;
+  }
+  at('said').textContent = words.loading;
+  new Engine(CONFIG).startGame({
+    onProgress: function (loaded, all) {
+      if (!(loaded > 0 && all > 0)) return;
+      const percent = Math.min(100, Math.floor(100 * loaded / all));
+      at('bar').setAttribute('aria-valuenow', percent);
+      if (percent < 100) {
+        at('done').style.width = percent + '%';
+        at('said').textContent = words.loading + ' · ' + percent + '%';
+      } else if (!at('bar').classList.contains('starting')) {
+        at('done').style.width = '';
+        at('bar').classList.add('starting');
+        at('said').textContent = words.starting;
+      }
+    }
+  }).then(function () { setTimeout(shown, 60000); }, function (error) { stop(words.failed, error); });
+}());
+</script>
+</body>
+</html>
+

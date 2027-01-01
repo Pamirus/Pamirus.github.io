@@ -402,6 +402,13 @@ details.job video.jobclip { display: block; width: 100%; max-width: 640px; heigh
 @media (prefers-reduced-motion: reduce) { .gameplay .motion { display: none; } .gameplay .still { display: block; } }
 @media (min-width: 700px) { .gameplay { margin: 12px 0 0; border: 1px solid var(--line); border-bottom: 3px solid #a3261f; } }
 .getit { margin: 4px 0 0; font-size: 17px; }
+/* D565: the way into the browser's game: the red key, on the home page alone and on the try page over its picture (one link for both). */
+.trygo { margin: 14px 0 0; }
+.startkey { display: inline-block; padding: 10px 20px 11px; color: #f5f0e1; background: #a3261f; border: 2px solid #5e1310; border-bottom-width: 6px; border-radius: 2px; font: 400 20px/1.1 var(--display); font-synthesis: none; letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; }
+.startkey:hover, .startgame:hover .startkey { background: #b52c24; }
+.startgame { position: relative; display: block; margin: 16px 0; background: #1b1a17; border: 1px solid var(--line); border-bottom: 3px solid #a3261f; }
+.startgame img { display: block; width: 100%; height: auto; }
+.startgame .startkey { position: absolute; left: 50%; bottom: 9%; transform: translateX(-50%); white-space: nowrap; font-size: clamp(18px, 4vw, 30px); box-shadow: 0 0 0 6px rgba(27, 26, 23, 0.6); }
 .encyclopedia { padding-left: 20px; }
 .encyclopedia li { margin: 8px 0; }
 footer .footlinks { margin-left: auto; }
