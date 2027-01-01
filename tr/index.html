@@ -24,7 +24,7 @@
 <script src="../home/theme.js?v=4777ca7c"></script>
 <noscript><style>.theme { display: none !important; }</style></noscript>
 <link rel="preload" href="../home/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home/home.css?v=c3783797">
+<link rel="stylesheet" href="../home/home.css?v=dbbcf6c1">
 </head>
 <body>
 <a class="skip" href="#cpp">İçeriğe geç</a>
@@ -34,7 +34,7 @@
 <div class="hello">
 <h1>Pamir Fesçioğlu</h1>
 <p>İstanbul'da yazılım mühendisiyim. C++ ve Qt ile masaüstü arayüzleri yapıyorum: cihazları kontrol eden, canlı veri çizen ve ağ üzerinden konuşan yazılımlar.</p>
-<p>İş dışında <a href="#mobile">bir telefon uygulaması</a> ve <a href="#station-shift">bir oyun</a> yapıyorum.</p>
+<p>İş dışında bir telefon uygulaması ve bir oyun yapıyorum.</p>
 <div class="row"><a class="go main" href="#cpp">C++ projeleri</a><a class="go" href="cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
 </div>
 <section class="panel" aria-label="Motor paneli" data-unit="dev/dk" data-stop="Durdur" data-start="Başlat" data-aimed="Hedef {n} dev/dk" data-reached="{n} saniyede ulaştı" data-loaded="Yük {n}" data-stopped="Durduruldu" data-started="Başlatıldı" data-status="Sanal motor, saniyede 50 ölçüm" data-halted="Motor durduruldu"><p class="intro"><b>Bu tür ekranlar yazıyorum.</b> Ekran bir cihazı yönetir, verisini canlı çizer. Kaydırıcıyı oynat, motor ona uysun.</p><div class="win "><div class="bar"><span>Motor paneli</span><svg viewBox="0 0 74 12" width="74" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h10M32.500 1.500h9v9h-9zM63 1l10 10M73 1L63 11"/></svg></div><div class="work"><div class="knobs"><div class="w rpm" data-qt="QLabel" style="--i:0"><b data-is="rpm">1800</b> dev/dk</div><div class="w " data-qt="QSlider" style="--i:1"><label for="speed">Hedef hız</label><span class="now" data-is="speed-value" aria-hidden="true"></span><input type="range" id="speed" data-is="speed" min="0" max="3000" step="50" value="1800"></div><div class="w " data-qt="QSlider" style="--i:2"><label for="load">Yük</label><span class="now" data-is="load-value" aria-hidden="true"></span><input type="range" id="load" data-is="load" min="0" max="100" step="5" value="20"></div><div class="w " data-qt="QPushButton" style="--i:3"><button type="button" data-is="power">Durdur</button></div></div><div class="w plot" data-qt="Plot : QWidget" style="--i:4"><canvas data-is="plot" role="img" aria-label="Grafik: motorun son 12 saniyedeki hızı ve hedefi"></canvas><p class="key"><i></i>ölçülen<i class="dash"></i>hedef</p></div><div class="w log" data-qt="QListView" style="--i:5"><ul data-is="log" aria-label="Olaylar"></ul></div></div><div class="w status" data-qt="QStatusBar" style="--i:6"><i></i><span data-is="status" role="status">Sanal motor, saniyede 50 ölçüm</span></div></div><div class="under"><p class="hint">Motor sanal, bu örnek de tarayıcında çalışıyor. Qt satırları böyle bir ekranın nasıl bağlandığını gösteriyor.</p><pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,

@@ -24,7 +24,7 @@
 <script src="home/theme.js?v=4777ca7c"></script>
 <noscript><style>.theme { display: none !important; }</style></noscript>
 <link rel="preload" href="home/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home/home.css?v=c3783797">
+<link rel="stylesheet" href="home/home.css?v=dbbcf6c1">
 </head>
 <body>
 <a class="skip" href="#cpp">Skip to the content</a>
@@ -34,7 +34,7 @@
 <div class="hello">
 <h1>Pamir Fesçioğlu</h1>
 <p>I am a software engineer in Istanbul. I build desktop interfaces in C++ and Qt: software that controls devices, draws live data and talks over the network.</p>
-<p>Outside work I make <a href="#mobile">a phone app</a> and <a href="#station-shift">a game</a>.</p>
+<p>Outside work I make a phone app and a game.</p>
 <div class="row"><a class="go main" href="#cpp">C++ projects</a><a class="go" href="cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
 </div>
 <section class="panel" aria-label="Motor panel" data-unit="rpm" data-stop="Stop" data-start="Start" data-aimed="Target {n} rpm" data-reached="Reached in {n} s" data-loaded="Load {n}" data-stopped="Stopped" data-started="Started" data-status="Simulated motor, 50 samples a second" data-halted="Motor stopped"><p class="intro"><b>I build screens like this one.</b> It controls a device and draws its data live. Move a slider and the motor follows.</p><div class="win "><div class="bar"><span>Motor panel</span><svg viewBox="0 0 74 12" width="74" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h10M32.500 1.500h9v9h-9zM63 1l10 10M73 1L63 11"/></svg></div><div class="work"><div class="knobs"><div class="w rpm" data-qt="QLabel" style="--i:0"><b data-is="rpm">1800</b> rpm</div><div class="w " data-qt="QSlider" style="--i:1"><label for="speed">Target</label><span class="now" data-is="speed-value" aria-hidden="true"></span><input type="range" id="speed" data-is="speed" min="0" max="3000" step="50" value="1800"></div><div class="w " data-qt="QSlider" style="--i:2"><label for="load">Load</label><span class="now" data-is="load-value" aria-hidden="true"></span><input type="range" id="load" data-is="load" min="0" max="100" step="5" value="20"></div><div class="w " data-qt="QPushButton" style="--i:3"><button type="button" data-is="power">Stop</button></div></div><div class="w plot" data-qt="Plot : QWidget" style="--i:4"><canvas data-is="plot" role="img" aria-label="Chart: the motor's speed over the last 12 seconds, next to its target"></canvas><p class="key"><i></i>measured<i class="dash"></i>target</p></div><div class="w log" data-qt="QListView" style="--i:5"><ul data-is="log" aria-label="Events"></ul></div></div><div class="w status" data-qt="QStatusBar" style="--i:6"><i></i><span data-is="status" role="status">Simulated motor, 50 samples a second</span></div></div><div class="under"><p class="hint">The motor is simulated, and this copy runs in your browser. The Qt lines show how such a screen is wired.</p><pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,

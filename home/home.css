@@ -88,7 +88,6 @@ h3 { font-size: clamp(25px, 2.6vw, 33px); letter-spacing: -.028em; }
 .hello h1 { font-weight: 600; font-size: clamp(44px, 5.9vw, 80px); line-height: 1; letter-spacing: -.05em; }
 .hello p { max-width: 28em; font-size: clamp(17px, 1.45vw, 19.5px); line-height: 1.5; margin-top: 20px; color: var(--soft); }
 .hello p + p { margin-top: 12px; }
-.hello p a { color: var(--ink); }
 .hello .row { margin-top: 28px; }
 @media (min-width: 861px) { .first { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
 @media (min-width: 861px) and (max-width: 1240px) { .hello .row { display: grid; grid-template-columns: auto auto; justify-content: start; } .hello .go { justify-content: center; } }
