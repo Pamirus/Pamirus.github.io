@@ -34,7 +34,7 @@ TEXT = {
                   "started": "Started",
                   "intro": "<b>I build screens like this one.</b> It controls a device and draws its data live. Move a slider and the motor follows.",
                   "hint": "The motor is simulated, and this copy runs in your browser. The Qt lines show how such a screen is wired."},
-        "also": "Outside work I make <a href=\"#mobile\">phone apps</a> and <a href=\"#station-shift\">a game</a>.",
+        "also": "Outside work I make <a href=\"#mobile\">a phone app</a> and <a href=\"#station-shift\">a game</a>.",
         "see": "C++ projects",
         "projects": "C++ and Qt projects",
         "code": "Code on GitHub",
@@ -100,20 +100,14 @@ TEXT = {
         "ss_href": "station-shift/",
         "ss_alt": "Station Shift gameplay: a crew member works in the station's botanics room, with the buttons for the "
                   "next tasks at the right.",
-        "nc_1": "A study timer that knows your exam date. The hours you studied, your streak and the days left end up on "
-                "one card that you can share.",
-        "nc_alt": "Netçe's first screen: days left to the exam, today's study time and the last seven days (in Turkish).",
-        "nc_alt2": "The day's card in Netçe: three hours of study, a five-day streak and the days left (in Turkish).",
         "pt_1": "An app for reading and writing stories, poems and essays. Everyone writes under a pen name, and a human "
                 "editor reads each work before it is published.",
         "pt_alt": "Pamir Tales: the list of new stories and poems (in Turkish).",
         "pt_alt2": "A poem open for reading in Pamir Tales (in Turkish).",
         "store": "App Store (Turkey)",
-        "about": "About the app",
         "pt_open": "Open Pamir Tales",
-        "nc_href": "netce-site/en/",
         "pt_href": "pamir-tales/",
-        # Both apps are sold in Turkey only: without /tr/ the link is a 404 abroad.
+        # Pamir Tales is in the Turkish store only: without /tr/ the link is a 404 abroad.
         "store_url": "https://apps.apple.com/tr/app/id",
         "foot": "Pamir Fesçioğlu, Istanbul. This site sets no cookies and has no trackers.",
         "source": "Source of this site",
@@ -133,7 +127,7 @@ TEXT = {
                   "started": "Başlatıldı",
                   "intro": "<b>Bu tür ekranlar yazıyorum.</b> Ekran bir cihazı yönetir, verisini canlı çizer. Kaydırıcıyı oynat, motor ona uysun.",
                   "hint": "Motor sanal, bu örnek de tarayıcında çalışıyor. Qt satırları böyle bir ekranın nasıl bağlandığını gösteriyor."},
-        "also": "İş dışında <a href=\"#mobile\">telefon uygulamaları</a> ve <a href=\"#station-shift\">bir oyun</a> yapıyorum.",
+        "also": "İş dışında <a href=\"#mobile\">bir telefon uygulaması</a> ve <a href=\"#station-shift\">bir oyun</a> yapıyorum.",
         "see": "C++ projeleri",
         "projects": "C++ ve Qt projeleri",
         "code": "Kod GitHub'da",
@@ -198,18 +192,12 @@ TEXT = {
         "ss_href": "../station-shift/tr/",
         "ss_alt": "Station Shift'ten oynanış: istasyonun botanik odasında çalışan bir mürettebat üyesi, sağda sıradaki "
                   "işlerin düğmeleri.",
-        "nc_1": "Sınav tarihini bilen çalışma sayacı. Çalıştığın süre, serin ve sınava kalan gün, paylaşabileceğin tek bir "
-                "kartta toplanır.",
-        "nc_alt": "Netçe'nin ilk ekranı: sınava kalan gün, bugünkü çalışma süresi ve son yedi gün.",
-        "nc_alt2": "Netçe'de günün kartı: üç saat çalışma, beş günlük seri ve sınava kalan gün.",
         "pt_1": "Hikâye, şiir ve deneme okuyup yazmak için bir uygulama. Herkes mahlasla yazar; her eseri yayımlanmadan "
                 "önce bir editör okur.",
         "pt_alt": "Pamir Tales: yeni hikâyelerin ve şiirlerin listesi.",
         "pt_alt2": "Pamir Tales'te okumak için açılmış bir şiir.",
         "store": "App Store",
-        "about": "Uygulamayı tanı",
         "pt_open": "Pamir Tales'i aç",
-        "nc_href": "../netce-site/",
         "pt_href": "../pamir-tales/",
         "store_url": "https://apps.apple.com/tr/app/id",
         "foot": "Pamir Fesçioğlu, İstanbul. Bu sitede çerez ve izleyici yok.",
@@ -458,16 +446,10 @@ def page(lang):
 <div><h3 lang="en">Station Shift</h3><p>{t["ss_1"]}</p><p>{t["ss_2"]}</p><a class="go" href="{t["ss_href"]}">{t["ss_go"]}</a></div>
 <video class="film" muted loop playsinline preload="none" width="1280" height="576" poster="{up}station-shift/img/video/poster.jpg" aria-label="{t["ss_alt"]}"><source src="{up}station-shift/img/video/gameplay.mp4" type="video/mp4"></video>
 </div></article>
-<div class="two" id="mobile">
-<article class="app netce">
-<div><h3 lang="tr">Netçe</h3><p>{t["nc_1"]}</p><div class="row"><a class="go main" href="{t["store_url"]}6834457137">{t["store"]}</a><a class="go" href="{t["nc_href"]}">{t["about"]}</a></div></div>
-<div class="phones">{phone(img, "netce", t["nc_alt"])}<img class="phone" loading="lazy" src="{img}netce-card.webp" width="560" height="1217" alt="{t["nc_alt2"]}"></div>
-</article>
-<article class="app tales">
+<article class="app tales" id="mobile">
 <div><h3 lang="en">Pamir Tales</h3><p>{t["pt_1"]}</p><div class="row">{tales}</div></div>
 <div class="phones">{phone(img, "pamir-tales", t["pt_alt"])}{phone(img, "pamir-tales-read", t["pt_alt2"])}</div>
 </article>
-</div>
 </section>
 </main>
 

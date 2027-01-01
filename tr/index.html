@@ -24,7 +24,7 @@
 <script src="../home/theme.js?v=4777ca7c"></script>
 <noscript><style>.theme { display: none !important; }</style></noscript>
 <link rel="preload" href="../home/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home/home.css?v=636e4e52">
+<link rel="stylesheet" href="../home/home.css?v=f1364e86">
 </head>
 <body>
 <a class="skip" href="#cpp">İçeriğe geç</a>
@@ -34,7 +34,7 @@
 <div class="hello">
 <h1>Pamir Fesçioğlu</h1>
 <p>İstanbul'da yazılım mühendisiyim. C++ ve Qt ile masaüstü arayüzleri yapıyorum: cihazları kontrol eden, canlı veri çizen ve ağ üzerinden konuşan yazılımlar.</p>
-<p>İş dışında <a href="#mobile">telefon uygulamaları</a> ve <a href="#station-shift">bir oyun</a> yapıyorum.</p>
+<p>İş dışında <a href="#mobile">bir telefon uygulaması</a> ve <a href="#station-shift">bir oyun</a> yapıyorum.</p>
 <div class="row"><a class="go main" href="#cpp">C++ projeleri</a><a class="go" href="cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
 </div>
 <section class="panel" aria-label="Motor paneli" data-unit="dev/dk" data-stop="Durdur" data-start="Başlat" data-aimed="Hedef {n} dev/dk" data-reached="{n} saniyede ulaştı" data-loaded="Yük {n}" data-stopped="Durduruldu" data-started="Başlatıldı" data-status="Sanal motor, saniyede 50 ölçüm" data-halted="Motor durduruldu"><p class="intro"><b>Bu tür ekranlar yazıyorum.</b> Ekran bir cihazı yönetir, verisini canlı çizer. Kaydırıcıyı oynat, motor ona uysun.</p><div class="win "><div class="bar"><span>Motor paneli</span><svg viewBox="0 0 74 12" width="74" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h10M32.500 1.500h9v9h-9zM63 1l10 10M73 1L63 11"/></svg></div><div class="work"><div class="knobs"><div class="w rpm" data-qt="QLabel" style="--i:0"><b data-is="rpm">1800</b> dev/dk</div><div class="w " data-qt="QSlider" style="--i:1"><label for="speed">Hedef hız</label><span class="now" data-is="speed-value" aria-hidden="true"></span><input type="range" id="speed" data-is="speed" min="0" max="3000" step="50" value="1800"></div><div class="w " data-qt="QSlider" style="--i:2"><label for="load">Yük</label><span class="now" data-is="load-value" aria-hidden="true"></span><input type="range" id="load" data-is="load" min="0" max="100" step="5" value="20"></div><div class="w " data-qt="QPushButton" style="--i:3"><button type="button" data-is="power">Durdur</button></div></div><div class="w plot" data-qt="Plot : QWidget" style="--i:4"><canvas data-is="plot" role="img" aria-label="Grafik: motorun son 12 saniyedeki hızı ve hedefi"></canvas><p class="key"><i></i>ölçülen<i class="dash"></i>hedef</p></div><div class="w log" data-qt="QListView" style="--i:5"><ul data-is="log" aria-label="Olaylar"></ul></div></div><div class="w status" data-qt="QStatusBar" style="--i:6"><i></i><span data-is="status" role="status">Sanal motor, saniyede 50 ölçüm</span></div></div><div class="under"><p class="hint">Motor sanal, bu örnek de tarayıcında çalışıyor. Qt satırları böyle bir ekranın nasıl bağlandığını gösteriyor.</p><pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,
@@ -90,16 +90,10 @@ Scheduler started with workers.
 <div><h3 lang="en">Station Shift</h3><p>Telefonlar için bir mürettebat oyunu. Arkadaşlarınla bir istasyonu 25 dakikalık bir vardiya boyunca ayakta tutuyorsun; istasyon yörüngede ya da denizin altında. Gövde incelir, kablolar bozulur ve biri gidip düzeltmedikçe hiçbir şey düzelmez.</p><p>Erken bir prototip; iPhone'larda TestFlight ile oynanıyor.</p><a class="go" href="../station-shift/tr/">Station Shift'in sitesi</a></div>
 <video class="film" muted loop playsinline preload="none" width="1280" height="576" poster="../station-shift/img/video/poster.jpg" aria-label="Station Shift'ten oynanış: istasyonun botanik odasında çalışan bir mürettebat üyesi, sağda sıradaki işlerin düğmeleri."><source src="../station-shift/img/video/gameplay.mp4" type="video/mp4"></video>
 </div></article>
-<div class="two" id="mobile">
-<article class="app netce">
-<div><h3 lang="tr">Netçe</h3><p>Sınav tarihini bilen çalışma sayacı. Çalıştığın süre, serin ve sınava kalan gün, paylaşabileceğin tek bir kartta toplanır.</p><div class="row"><a class="go main" href="https://apps.apple.com/tr/app/id6834457137">App Store</a><a class="go" href="../netce-site/">Uygulamayı tanı</a></div></div>
-<div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../home/img/netce-dark.webp"><img class="phone" loading="lazy" src="../home/img/netce-light.webp" width="560" height="1217" alt="Netçe'nin ilk ekranı: sınava kalan gün, bugünkü çalışma süresi ve son yedi gün."></picture><img class="phone" loading="lazy" src="../home/img/netce-card.webp" width="560" height="1217" alt="Netçe'de günün kartı: üç saat çalışma, beş günlük seri ve sınava kalan gün."></div>
-</article>
-<article class="app tales">
+<article class="app tales" id="mobile">
 <div><h3 lang="en">Pamir Tales</h3><p>Hikâye, şiir ve deneme okuyup yazmak için bir uygulama. Herkes mahlasla yazar; her eseri yayımlanmadan önce bir editör okur.</p><div class="row"><a class="go main" href="../pamir-tales/">Pamir Tales'i aç</a><a class="go" href="https://apps.apple.com/tr/app/id6842891669">App Store</a></div></div>
 <div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../home/img/pamir-tales-dark.webp"><img class="phone" loading="lazy" src="../home/img/pamir-tales-light.webp" width="560" height="1217" alt="Pamir Tales: yeni hikâyelerin ve şiirlerin listesi."></picture><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="../home/img/pamir-tales-read-dark.webp"><img class="phone" loading="lazy" src="../home/img/pamir-tales-read-light.webp" width="560" height="1217" alt="Pamir Tales'te okumak için açılmış bir şiir."></picture></div>
 </article>
-</div>
 </section>
 </main>
 

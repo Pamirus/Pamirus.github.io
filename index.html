@@ -24,7 +24,7 @@
 <script src="home/theme.js?v=4777ca7c"></script>
 <noscript><style>.theme { display: none !important; }</style></noscript>
 <link rel="preload" href="home/fonts/geist-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="home/home.css?v=636e4e52">
+<link rel="stylesheet" href="home/home.css?v=f1364e86">
 </head>
 <body>
 <a class="skip" href="#cpp">Skip to the content</a>
@@ -34,7 +34,7 @@
 <div class="hello">
 <h1>Pamir Fesçioğlu</h1>
 <p>I am a software engineer in Istanbul. I build desktop interfaces in C++ and Qt: software that controls devices, draws live data and talks over the network.</p>
-<p>Outside work I make <a href="#mobile">phone apps</a> and <a href="#station-shift">a game</a>.</p>
+<p>Outside work I make <a href="#mobile">a phone app</a> and <a href="#station-shift">a game</a>.</p>
 <div class="row"><a class="go main" href="#cpp">C++ projects</a><a class="go" href="cv/">CV</a><a class="go" href="https://github.com/Pamirus">GitHub</a><a class="go" href="https://www.linkedin.com/in/zekipamir">LinkedIn</a></div>
 </div>
 <section class="panel" aria-label="Motor panel" data-unit="rpm" data-stop="Stop" data-start="Start" data-aimed="Target {n} rpm" data-reached="Reached in {n} s" data-loaded="Load {n}" data-stopped="Stopped" data-started="Started" data-status="Simulated motor, 50 samples a second" data-halted="Motor stopped"><p class="intro"><b>I build screens like this one.</b> It controls a device and draws its data live. Move a slider and the motor follows.</p><div class="win "><div class="bar"><span>Motor panel</span><svg viewBox="0 0 74 12" width="74" height="12" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M1 6h10M32.500 1.500h9v9h-9zM63 1l10 10M73 1L63 11"/></svg></div><div class="work"><div class="knobs"><div class="w rpm" data-qt="QLabel" style="--i:0"><b data-is="rpm">1800</b> rpm</div><div class="w " data-qt="QSlider" style="--i:1"><label for="speed">Target</label><span class="now" data-is="speed-value" aria-hidden="true"></span><input type="range" id="speed" data-is="speed" min="0" max="3000" step="50" value="1800"></div><div class="w " data-qt="QSlider" style="--i:2"><label for="load">Load</label><span class="now" data-is="load-value" aria-hidden="true"></span><input type="range" id="load" data-is="load" min="0" max="100" step="5" value="20"></div><div class="w " data-qt="QPushButton" style="--i:3"><button type="button" data-is="power">Stop</button></div></div><div class="w plot" data-qt="Plot : QWidget" style="--i:4"><canvas data-is="plot" role="img" aria-label="Chart: the motor's speed over the last 12 seconds, next to its target"></canvas><p class="key"><i></i>measured<i class="dash"></i>target</p></div><div class="w log" data-qt="QListView" style="--i:5"><ul data-is="log" aria-label="Events"></ul></div></div><div class="w status" data-qt="QStatusBar" style="--i:6"><i></i><span data-is="status" role="status">Simulated motor, 50 samples a second</span></div></div><div class="under"><p class="hint">The motor is simulated, and this copy runs in your browser. The Qt lines show how such a screen is wired.</p><pre class="code" data-is="code" aria-hidden="true"><span class="hot">connect(<i data-is="from">speed</i>, &amp;<b data-is="signal">QSlider::valueChanged</b>,
@@ -90,16 +90,10 @@ Scheduler started with workers.
 <div><h3 lang="en">Station Shift</h3><p>A crew game for phones. You and your friends keep a station running for one 25-minute shift, in orbit or under the sea. The hull wears thin, the wiring fails, and nothing gets fixed unless somebody goes and fixes it.</p><p>It is an early prototype, played on iPhones through TestFlight.</p><a class="go" href="station-shift/">Visit Station Shift</a></div>
 <video class="film" muted loop playsinline preload="none" width="1280" height="576" poster="station-shift/img/video/poster.jpg" aria-label="Station Shift gameplay: a crew member works in the station's botanics room, with the buttons for the next tasks at the right."><source src="station-shift/img/video/gameplay.mp4" type="video/mp4"></video>
 </div></article>
-<div class="two" id="mobile">
-<article class="app netce">
-<div><h3 lang="tr">Netçe</h3><p>A study timer that knows your exam date. The hours you studied, your streak and the days left end up on one card that you can share.</p><div class="row"><a class="go main" href="https://apps.apple.com/tr/app/id6834457137">App Store (Turkey)</a><a class="go" href="netce-site/en/">About the app</a></div></div>
-<div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="home/img/netce-dark.webp"><img class="phone" loading="lazy" src="home/img/netce-light.webp" width="560" height="1217" alt="Netçe's first screen: days left to the exam, today's study time and the last seven days (in Turkish)."></picture><img class="phone" loading="lazy" src="home/img/netce-card.webp" width="560" height="1217" alt="The day's card in Netçe: three hours of study, a five-day streak and the days left (in Turkish)."></div>
-</article>
-<article class="app tales">
+<article class="app tales" id="mobile">
 <div><h3 lang="en">Pamir Tales</h3><p>An app for reading and writing stories, poems and essays. Everyone writes under a pen name, and a human editor reads each work before it is published.</p><div class="row"><a class="go main" href="pamir-tales/">Open Pamir Tales</a><a class="go" href="https://apps.apple.com/tr/app/id6842891669">App Store (Turkey)</a></div></div>
 <div class="phones"><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="home/img/pamir-tales-dark.webp"><img class="phone" loading="lazy" src="home/img/pamir-tales-light.webp" width="560" height="1217" alt="Pamir Tales: the list of new stories and poems (in Turkish)."></picture><picture><source data-dark media="(prefers-color-scheme: dark)" srcset="home/img/pamir-tales-read-dark.webp"><img class="phone" loading="lazy" src="home/img/pamir-tales-read-light.webp" width="560" height="1217" alt="A poem open for reading in Pamir Tales (in Turkish)."></picture></div>
 </article>
-</div>
 </section>
 </main>
 
