@@ -47,7 +47,8 @@ a { color: #f2b6a6; }
 </div>
 <div class="wall" id="turn"><p id="turnsaid"></p></div>
 <script>
-// A page in the background stands still, its server with it: the music waits too. The engine makes its sound through this class.
+// A page in the background stands still, its server with it: the music waits too. The engine makes its sound through this class. A browser lets a page be
+// heard only from a press or a touch on, some of them only as the finger lifts: each of these asks again while the sound still waits.
 (function () {
   const Sound = window.AudioContext || window.webkitAudioContext;
   if (!Sound) return;
@@ -55,8 +56,13 @@ a { color: #f2b6a6; }
   window.AudioContext = class extends Sound {
     constructor(options) { super(options); made.push(this); }
   };
+  function wake() {
+    made.forEach(function (sound) { if (!document.hidden && sound.state !== 'running') sound.resume().catch(function () {}); });
+  }
+  ['pointerup', 'touchend', 'click', 'keydown'].forEach(function (what) { window.addEventListener(what, wake, true); });
   document.addEventListener('visibilitychange', function () {
-    made.forEach(function (sound) { (document.hidden ? sound.suspend() : sound.resume()).catch(function () {}); });
+    if (document.hidden) made.forEach(function (sound) { sound.suspend().catch(function () {}); });
+    else wake();
   });
 }());
 </script>
@@ -95,7 +101,7 @@ a { color: #f2b6a6; }
   }
   window.gameShown = shown;
 
-  const CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":13039800,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+  const CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":13046504,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
   const missing = Engine.getMissingFeatures({ threads: false });
   if (missing.length !== 0) {
     stop(words.old, missing.join('\n'));
